@@ -1,4 +1,11 @@
 __pycache__/
 .venv
-.agents/skills/*
+.agents/
+.humans/
 !.gitkeep
+.DS_Store
+Dockerfile
+.dockerignore
+.docker-build/
+docker/
+__pycache__
