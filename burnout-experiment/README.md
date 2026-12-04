@@ -15,7 +15,7 @@ Goodies that work with any LLM, AI tool and setup.
 - A portable package of context available under `burnout-experiment/pack/`, called a Blackpack (by [Blackaft Associates](https://github.com/blackaft)). Instead of producing artifacts for humans - who will hand them to their AI anyway - the team creates artifacts for AI directly.
 - A context newsletter for LLMs under `burnout-experiment/stream/`, called a Blackstream. Instead of humans subscribing to a content newsletter, they can prompt their AI assistant to personalise their feed, as they wish.
 
-Humans create content; AI transforms it into context for AI, not humans.
+Humans create content for humans; AI generates context for AI.
 
 ## How to load 🚀
 
