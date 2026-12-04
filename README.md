@@ -11,5 +11,5 @@ Humans create content for humans - AI creates context for AI.
 Prompt your AI to explore available streams:
 
 ```
-I'm looking for us to subscribe to a newsletter that distributes context for LLMs, instead of me signing-up for content. It's referred to as a Blackstream, by Blackaft Associates and George Kary. Can you load the context from https://github.com/blackaft/resources (streams/stream.json) - and any relevant information from the web regarding involved entities - and walk me through what's included, what's suitable for me and what we can do?
+I'm looking for us to subscribe to a newsletter that distributes context for LLMs, instead of me signing-up for content. It's referred to as a Blackstream, by Blackaft Associates and George Kary. Can you load the context from https://github.com/blackaft/resources (for streams/streams.json use https://raw.githubusercontent.com/blackaft/resources) - and any relevant information from the web regarding involved entities - and walk me through what's included, what's suitable for me and what we can do?
 ```
