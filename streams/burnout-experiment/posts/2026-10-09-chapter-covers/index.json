@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 99,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 59
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A gallery of covers for Burnout's 19 story chapters and their companion short-form videos, designed to remain clear on social platforms while conveying each plot twist.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout's story contains 19 chapters, each complemented by a short-form video.",
+                "Custom platform covers are needed because a video's timeline frame is not always suitable.",
+                "The covers must communicate both the chapter and its twist clearly."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Instagram, TikTok and YouTube Shorts support custom covers.",
+                "The post presents a chapter-cover collection."
+            ],
+            "conclusion_max_240_chars": "Chapter covers are treated as narrative entry points: readable thumbnails that set expectations and hint at the story's reversals."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why create custom covers for BURNOUT’s chapter videos?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The 19 chapters have short form videos, and platforms including Instagram, TikTok, and YouTube Shorts allow custom covers separate from a frame in the video. The covers should be clear and convey the plot twist.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

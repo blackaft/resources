@@ -1,0 +1,88 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 191,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT initially started on Substack with various explanatory pages, but it eventually settled on a singular about page. This page needed to encapsulate all three of the experiment’s aspects (story, experience, project) in a layout and styling that is a story in itself."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Sections",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Burnout is a story about a guy who backpacked to heal, failed and began spiralling from denial; but it’s also a build-in-public project, created by George Kary.",
+                            "It includes updates, author’s notes, behind the scenes, a podcast, an AI companion, raw materials and lots of audiovisuals.",
+                            "But you can just go with the story.",
+                            "Continue with the story >",
+                            "Set your mood on Instagram >",
+                            "TikTok >",
+                            "YouTube >",
+                            "Act 2: Experience",
+                            "Explore Burnout with AI",
+                            "Burnout also publishes context for LLMs. Enjoy a personalised reader companion with ChatGPT, or any other tool."
+                        ]
+                    },
+                    {
+                        "key": 192,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Explore Burnout on ChatGPT >",
+                            "GitHub >",
+                            "Podcast",
+                            "Coming soon on Substack, Spotify, YouTube and more.",
+                            "Store",
+                            "Coming soon with merchandise and the book.",
+                            "Discover the merchandise >",
+                            "Purchase the e-book from Amazon >",
+                            "Order the paperback >",
+                            "Goodreads >",
+                            "Act 3: Project",
+                            "Burnout is a multidisciplinary experiment in storytelling.",
+                            "It was born out of George Kary’s own 3-month backpacking trip across Malta, Italy and Greece back in the summer of 2025, when he bought the DJI Neo and began messing around with videography.",
+                            "Over the course of a year, it steadily transitioned from random and sporadic posts on social media to the intentional project it is today, launching on Substack in May 2026. At the same time, videography and creative services had embedded into actual multidisciplinary services delivered to clients.",
+                            "Turns out, making the story was the actual story.",
+                            "[IMAGE]",
+                            "The core premise is deconstruction.",
+                            "Looking back on a journey, constructing assumptions from memories of the past and shocking them with the reality of the present.",
+                            "A travel layer at the surface ~ the story. A guy backpacking and a journey that’s admittedly not your average holiday break.",
+                            "A conflict layer in the middle ~ the storyline. As raw, authentic and sometimes uncomfortable as possible to effectively merge the story and the project into a unified meta-experience of deconstruction.",
+                            "An identity layer at the core ~ the project. And a plot twist to the story tied explicitly to the project’s manifestation through this layer.",
+                            "So, each layer is peeled back as both project and story progress, with points revealed steadily as part of the storyline’s intentional build-up.",
+                            "While iterating everything.",
+                            "Meet the creator >",
+                            "In association with Flownest >",
+                            "By Blackaft >",
+                            "Resolution",
+                            "By default, your subscription with Burnout only includes chapters and updates, which summarise changes, author’s notes and behind the scenes.",
+                            "Manage your preferences here, if you want more (i.e. podcast episodes).",
+                            "[SUBSCRIBE PROMPT BY SUBSTACK]",
+                            "[PEOPLE]"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

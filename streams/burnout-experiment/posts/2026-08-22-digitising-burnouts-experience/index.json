@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 29,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 546
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Describes BURNOUT as a launch case study using Substack as its CMS, showcase and distribution hub for content, context and chapters.",
+            "key_takeaways_max_5_140_chars": [
+                "Substack provides publishing, email and audiovisual distribution.",
+                "Posts are modular pieces of a larger branded experience.",
+                "Distribution separates human content from AI context."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Metrics inform optimisation but do not define success.",
+                "The book solved the limits of short- and long-form video."
+            ],
+            "conclusion_max_240_chars": "BURNOUT uses a publication platform as the operating system for a progressively assembled multimedia launch."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT primarily a case study of?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is a case study in figuring out a multidisciplinary launch rather than a bid to create a bestseller or master every creative discipline.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was Substack chosen?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Substack combines content management, distribution, email, audiovisual publishing, podcasts and a flexible website editor.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How do Substack posts function in the project?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They are modular chunks of the wider experience, progressively releasing parts of the About, Services, story and project ecosystem.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the project’s distribution model?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Substack is central; other platforms are complementary. Distribution covers both human-facing content and context for audience AI systems.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why did the story move from video to a book?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Short-form footage lacked enough quality, quantity and context, while a full long-form video was impractical. The written book solved those constraints.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

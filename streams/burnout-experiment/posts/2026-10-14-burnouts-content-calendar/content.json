@@ -1,0 +1,119 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 224,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT may be a build-in-public project and up-skilling experiment pursued by George Kary, but it’s after all a story. He has casually been posting seemingly random travel carousels on Instagram since January 2026; the carousels contain photos and videos from the backpacking trip that inspired Burnout, but they’re also in reverse, like a countdown.",
+                            "Cause, you know, the story begins on January, too."
+                        ]
+                    },
+                    {
+                        "key": 225,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "diagram"
+                    }
+                ]
+            },
+            {
+                "heading": "Playlists on YouTube",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Chapters, to host chapter intro videos (landscape).",
+                            "Teasers, to host short-form chapter teaser videos.",
+                            "Summaries",
+                            "Building-in-public, to host the podcast episodes distributed via Substack.",
+                            "Soundtrack",
+                            "Materials"
+                        ]
+                    },
+                    {
+                        "key": 226,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Release of the book",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The book containing all 3 parts, 19 chapters, epilogue, prologue and intro with the dedication will be released as an e-book and on paperback on Tuesday, 26 October 2027. Platforms (i.e. Amazon) will be announced in due time.",
+                            "But the chapters themselves will begin releasing way sooner than that."
+                        ]
+                    },
+                    {
+                        "key": 227,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Chapters on Substack",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Excluding an excerpt at the top, they will only be available with a paid subscription. All dates marked below are Tuesdays."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Epilogue\n(Plot twist reveal) - September 14, 2027",
+                            "Chapter 19\nOrigins of delusion - August 31",
+                            "Chapter 18\nEchoes of our selves - August 17",
+                            "Chapter 17\nEchoes from our choices - August 3",
+                            "Chapter 16\nEchoes in our lives - July 20",
+                            "Chapter 15 / Part Three: Convergence\nOrigins of truth - July 6",
+                            "Chapter 14\nHappiness of the pursuit - June 22",
+                            "Chapter 13\nLifetime of an adventure - June 8",
+                            "Chapter 12\nStillness of motion - May 25",
+                            "Chapter 11\nPurposeful purposelessness - May 11",
+                            "Chapter 10 / Part Two: Resonance\nComfortable discomfort - April 27",
+                            "Chapter 9\nRipples of resonance - April 13",
+                            "Chapter 8\nCracks of dissonance - March 30",
+                            "Chapter 7\nFallacies of the future - March 16",
+                            "Chapter 6\nConvictions of the present - March 2",
+                            "Chapter 5\nWounds of the past - February 16",
+                            "Chapter 4\nDreams of reality - February 2",
+                            "Chapter 3\nLeap into faith - January 19",
+                            "Chapter 2\nLost at your destination - January 7",
+                            "Chapter 1 / Part One: Dissonance\nCircle back to the beginning - January 5",
+                            "Prologue\n(Character setting) - December 22, 2026",
+                            "Intro\n(Story setting) - December 8"
+                        ]
+                    },
+                    {
+                        "key": 228,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "meta": {
+        "cover_key": 60,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 351
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Sets repeatable editorial and layout rules for BURNOUT posts, from titles and headers to content placement, captions and the footer.",
+            "key_takeaways_max_5_140_chars": [
+                "Titles follow type-specific length and naming rules.",
+                "Headers use audio, cover, intro and media unlocks.",
+                "Body content uses consistent headings, placement and captions."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "BTS titles begin with a verb and include Burnout.",
+                "Every post uses a standard footer."
+            ],
+            "conclusion_max_240_chars": "BURNOUT’s structure reduces production friction while keeping its multimedia experience coherent."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is the purpose of BURNOUT’s post templates?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They support repeatability, easier production and intentional updates within the project’s build-in-public workflow.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What title rules apply to BURNOUT posts?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Titles generally use three or four words. Author’s Notes and BTS include “Burnout,” while BTS titles begin with a verb.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What must status and feature titles follow?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Status updates use an “X new posts, Y scheduled” pattern with month and year; feature updates use “X, now available” or a close variant.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the required header order?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The header uses the audio welcome, wide cover, structured introductory paragraph, optional curiosity copy and an audience-specific media unlock.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How are body visuals and captions handled?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Visuals appear at the end of a content section below audio thoughts; wide layouts are used for flowcharts and mockups, and non-video assets need captions.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What footer rule is specified?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Posts should use the footer template, although the curated related link may be omitted.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

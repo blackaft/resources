@@ -1,0 +1,67 @@
+{
+    "meta": {
+        "cover_key": 224,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 329
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Burnout's content calendar maps YouTube playlists, the 2027 book release and the Tuesday-by-Tuesday Substack rollout for the intro, prologue, 19 chapters, three parts and epilogue.",
+            "key_takeaways_max_5_140_chars": [
+                "Travel posts on Instagram work as a reverse countdown because the story begins in January.",
+                "YouTube playlists separate chapter intros, teasers, summaries, building-in-public episodes and soundtrack material.",
+                "The complete book is planned for ebook and paperback release on 26 October 2027.",
+                "Paid Substack chapters begin with the intro on 8 December 2026 and culminate in the epilogue's plot-twist reveal."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The prologue is scheduled for 22 December 2026.",
+                "Part One is Dissonance.",
+                "Part Two is Resonance.",
+                "Part Three is Convergence.",
+                "The epilogue is scheduled for 14 September 2027."
+            ],
+            "conclusion_max_240_chars": "The calendar turns Burnout's long-running experiment into a deliberate release path, using travel content, playlists and paid chapters to build toward the book and its final reveal."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why are George Kary’s Instagram travel carousels posted in reverse?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They contain material from the backpacking trip that inspired BURNOUT and work like a countdown, since the story begins in January.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "When is the complete BURNOUT book scheduled for release?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The ebook and paperback are scheduled for Tuesday, October 26, 2027. The post says platforms such as Amazon will be announced later; chapters begin releasing earlier.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "How will the chapters be released on Substack?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The schedule runs from the intro on December 8, 2026 through the epilogue on September 14, 2027. Chapters require a paid subscription, apart from an excerpt at the top.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What kinds of videos are planned for BURNOUT’s YouTube playlists?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The listed playlists cover chapter introductions, short chapter teasers, summaries, building in public podcast episodes, soundtrack, and raw materials.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

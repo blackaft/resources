@@ -1,0 +1,136 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 70,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has been undergoing a major BTS overhaul, but it’s part of a larger scope beyond the project itself. A couple of iterations would have done the job, but what was experimented and practised were reusability, repeatability and consistency, not the deliverables themselves.",
+                            "So, let’s take a look at the results."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Direction",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "After a couple of iterations, it was clear that the initial brief required more workload than possible to sustain for an experimental project. More emphasis was needed towards reusability and speed.",
+                            "So, the creative direction for the compositions was changed into:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Blue, red, warm lamp and the globe for Author’s Notes. Prop creates direct association with the story, as the main character holds it.",
+                            "Blue, red, warm lamp but the drone for Behind the Scenes.",
+                            "Warm lamp and both props for Updates on new/scheduled content.",
+                            "Nothing for Updates on the project’s changelog. Ideally these materials should offer the ability for use outside Burnout.",
+                            "Office setup with screens for Updates on new features. No issues with showing equipment, this is a speedy composition."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Samples",
+                "elements": [
+                    {
+                        "key": 71,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 72,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 73,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 74,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 75,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 76,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            },
+            {
+                "heading": "Design",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Since the new graphics focus almost exclusively on the photo itself, the category title and the watermark with the logo were significantly decreased in size.",
+                            "These elements are now secondary, subconscious identifiers.",
+                            "Emphasis was given to the cover’s top part, ensuring that they are visible enough even as thumbnails on post grids.",
+                            "Color grading remains intentionally dark(er) towards cinematic."
+                        ]
+                    },
+                    {
+                        "key": 77,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Social",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Generally speaking, plenty of creators have continuously advised to maintain a few pinned carousels on social media profiles. Sort of like “about” stacks, helping visitors understand what’s up, should they tap on a profile to view more.",
+                            "In fact, George Kary had experimented quite a lot with this, even using green screens to evoke a feeling akin to opening a movie trailer.",
+                            "But embracing Burnout’s audiovisual aspects meant replacing still images with static shots, or at least semi-static, to gauge curiosity more effectively."
+                        ]
+                    },
+                    {
+                        "key": 78,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 79,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            }
+        ]
+    }
+}

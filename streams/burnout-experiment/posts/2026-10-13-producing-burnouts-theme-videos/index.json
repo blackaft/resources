@@ -1,0 +1,61 @@
+{
+    "meta": {
+        "cover_key": 222,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 600
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Behind the scenes of Burnout's character-driven logo sequence for short-form mood videos, from House M.D. inspiration through a three-act pattern interrupt and curiosity loop.",
+            "key_takeaways_max_5_140_chars": [
+                "The logo sequence sits at the midpoint of each mood-setting video and represents the characters' interference.",
+                "Early work drew on House M.D.; later work made the logo the central sequence, informed by World War Z's opening credits.",
+                "The sequence follows exposition, rising action, pre-climax and climax across the Ego, Id and Superego.",
+                "A final memory, title notice and meta-experience layer hint at Burnout's plot twist."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Ego opens as a ridiculous talking head.",
+                "The Id's OUT reveals more of the Superego.",
+                "The Superego's BURN begins the final act.",
+                "A white logo flash marks the climax.",
+                "Chapter notices echo HBO-style trailers."
+            ],
+            "conclusion_max_240_chars": "Burnout's theme videos turn a brand logo into a compressed story engine, using timing, character overlap and pattern interruption to make the conflict feel cinematic."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Where does the logo sequence appear in BURNOUT’s mood setting videos, and why?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It appears around the midpoint of each chapter video, interrupting the opening sequence and creating a curiosity loop. Its progression reflects the characters’ interference within the story’s three act structure.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "How does the logo sequence move through the story’s three acts?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It begins with the Ego, introduces the other characters, lets the Id’s OUT reveal the Superego, then moves BURN inside the box. A white logo flashes at the climax, followed by a journey memory and black screen.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What influenced the evolving BURNOUT logo sequence?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The early version drew on House M.D.’s clinical theme. Later work made the logo central, using World War Z as a reference for building conflict without showing story scenes; the chapter notice also drew on The Last of Us trailers.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

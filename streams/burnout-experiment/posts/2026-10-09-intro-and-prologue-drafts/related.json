@@ -1,0 +1,19 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-14-burnouts-content-calendar",
+                "reason_to_use": "Shows when the intro and prologue are planned to appear in the chapter rollout."
+            },
+            {
+                "slug": "2026-10-10-about-the-project",
+                "reason_to_use": "Summarizes the project context surrounding the story’s opening materials."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

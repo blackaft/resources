@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Describes the earlier cover upgrade that this production pass develops."
+            },
+            {
+                "slug": "2026-09-22-covers-now-updated",
+                "reason_to_use": "Shows the resulting refreshed covers on Substack."
+            },
+            {
+                "slug": "2026-10-13-evolution-of-covers",
+                "reason_to_use": "Follows the cover experiments across Instagram and TikTok profile grids."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 70,
+                "reason_to_use": "Cover image for the behind-the-scenes cover production post."
+            },
+            {
+                "key": 71,
+                "reason_to_use": "Collage of cover composition samples."
+            },
+            {
+                "key": 72,
+                "reason_to_use": "Additional examples of the revised cover direction."
+            },
+            {
+                "key": 73,
+                "reason_to_use": "Further samples showing the repeatable photographic approach."
+            },
+            {
+                "key": 77,
+                "reason_to_use": "Mockup showing the updated cover design in context."
+            }
+        ],
+        "external_max_5": []
+    }
+}

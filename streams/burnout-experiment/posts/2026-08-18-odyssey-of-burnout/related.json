@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-17-burnout-begins",
+                "reason_to_use": "Provides the overall backpacking premise and reverse-chronological story frame."
+            },
+            {
+                "slug": "2026-07-22-burnouts-story-construct",
+                "reason_to_use": "Explains how the real journey was transformed into the three-part narrative."
+            },
+            {
+                "slug": "2026-08-20-burnouts-memories-are-lies",
+                "reason_to_use": "Adds the memory and interpretation layer to the journey's dramatisation."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Connects the journey's character conflict to the Id's interventions."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 23,
+                "reason_to_use": "Italy route map directly depicts the journey footprint."
+            },
+            {
+                "key": 24,
+                "reason_to_use": "Greece route map directly depicts the journey footprint."
+            },
+            {
+                "key": 22,
+                "reason_to_use": "Travel-themed cover supports the conversion of a trip into story material."
+            }
+        ],
+        "external_max_5": []
+    }
+}

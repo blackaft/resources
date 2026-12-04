@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 10,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 499
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains that BURNOUT’s final plot twist redefines the meaning of its characters, memories and meta-story.",
+            "key_takeaways_max_5_140_chars": [
+                "The twist is reserved for the final chapter.",
+                "The Ego is a MacGuffin and unreliable narrator.",
+                "The Id misdirects; the Superego foreshadows."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Breadcrumbs make sense on a second read.",
+                "The project’s deconstruction hints at the twist."
+            ],
+            "conclusion_max_240_chars": "BURNOUT’s misdirection is interpretive: the clues are visible, but the reveal changes what audiences think they understood."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "When is BURNOUT’s plot twist revealed?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is revealed in the final moments of the “Origins of Delusion” chapter in Part Three: Convergence.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What kind of twist does the story use?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It redefines what earlier events mean rather than simply adding a superficial surprise. Earlier breadcrumbs become meaningful on a second read.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which characters are narrative devices?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Ego is a MacGuffin and unreliable narrator; the Id is a red herring; the Superego is a foreshadowing device.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How does the story contrast memory and events?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Ego’s self-congratulatory recollection conflicts with objective third-person reporting of what actually happened.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the project’s meta-story reveal?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The act of deconstructing and creating the story is itself part of the story, offering a major clue to its intentional design.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

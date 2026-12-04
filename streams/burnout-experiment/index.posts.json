@@ -1,0 +1,226 @@
+{
+    "meta": {
+        "summary": "Index of available posts for the Burnout Experiment"
+    },
+    "data": {
+        "dir": "posts/",
+        "manifest": [
+            {
+                "path": "2026-05-17-burnout-begins/",
+                "reason_to_use": "Introduction: BURNOUT as a human-made, AI-augmented multimedia experiment about an Ego confronting Id and Superego through distorted backpacking memories."
+            },
+            {
+                "path": "2026-05-17-planning-burnouts-bts/",
+                "reason_to_use": "Review: planned Behind the Scenes episodes covering narrative theory, character design, audiovisual craft, publishing and metrics."
+            },
+            {
+                "path": "2026-05-19-crafting-burnouts-stance/",
+                "reason_to_use": "Explanation: BURNOUT’s human-made, AI-augmented creative stance and its repository workflow for testing launches, pivots and AI adoption."
+            },
+            {
+                "path": "2026-05-26-burnouts-characters/",
+                "reason_to_use": "Definitions: BURNOUT’s Ego, Id and Superego as dramatic characters and narrative devices, including their emotional states and visual language."
+            },
+            {
+                "path": "2026-07-19-burnout-is-delayed/",
+                "reason_to_use": "Update: BURNOUT’s delay, expanded release plan and private testing of a storytelling tool, while confirming a one-go book release."
+            },
+            {
+                "path": "2026-07-22-burnouts-story-construct/",
+                "reason_to_use": "Description: how BURNOUT evolved from a superficial travel story into an absurd, layered conflict between Ego, Id and Superego."
+            },
+            {
+                "path": "2026-07-24-augmenting-burnout-with-ai/",
+                "reason_to_use": "Explanation: how a custom GPT helps audiences explore BURNOUT’s layered story and meta-story without spoilers."
+            },
+            {
+                "path": "2026-07-24-github-now-available/",
+                "reason_to_use": "Repository context: BURNOUT’s GitHub repository as an AI-agnostic workflow for distributing current project context."
+            },
+            {
+                "path": "2026-07-26-planning-burnouts-phases/",
+                "reason_to_use": "Map: BURNOUT’s four phases—Setup, Build-up, Story and Retrospective—and their content, formats and learning goals."
+            },
+            {
+                "path": "2026-07-28-audio-now-available/",
+                "reason_to_use": "Announcement: BURNOUT’s listen-to-the-post feature and explains how audio supports upskilling in mixing and American English."
+            },
+            {
+                "path": "2026-07-29-you-got-burnout-wrong/",
+                "reason_to_use": "Explanation: that BURNOUT’s final plot twist redefines the meaning of its characters, memories and meta-story."
+            },
+            {
+                "path": "2026-08-05-spreading-burnout/",
+                "reason_to_use": "Explanation: BURNOUT’s platform ecosystem, updated logline and distribution of human content alongside machine-readable context."
+            },
+            {
+                "path": "2026-08-08-making-burnout-audiovisual/",
+                "reason_to_use": "Details: BURNOUT’s move into multimedia through raw audio thoughts, video summaries, social hooks and a refined logo sequence."
+            },
+            {
+                "path": "2026-08-12-manage-your-burnout/",
+                "reason_to_use": "Explanation: BURNOUT’s subscription choices, separating spoiler-free updates from optional notes, BTS and guides."
+            },
+            {
+                "path": "2026-08-16-cleaning-up-burnouts-mess/",
+                "reason_to_use": "Lessons: five lessons from BURNOUT’s first year: choose the right metric, learn craft basics, build structure and accept your on-camera self."
+            },
+            {
+                "path": "2026-08-17-1-new-5-scheduled-memories-id-and-the-mess/",
+                "reason_to_use": "Announcement: five scheduled posts and one new BTS post about the journey, memory, digital experience, Id and project lessons."
+            },
+            {
+                "path": "2026-08-18-odyssey-of-burnout/",
+                "reason_to_use": "Explanation: how a backpacking route was dramatised into BURNOUT’s three-act, mostly reverse-chronological journey."
+            },
+            {
+                "path": "2026-08-20-burnouts-memories-are-lies/",
+                "reason_to_use": "Explanation: how BURNOUT’s artwork and mood videos visualise the gap between objective events and the Ego’s selective recollection."
+            },
+            {
+                "path": "2026-08-22-digitising-burnouts-experience/",
+                "reason_to_use": "Description: BURNOUT as a launch case study using Substack as its CMS, showcase and distribution hub for content, context and chapters."
+            },
+            {
+                "path": "2026-08-24-meet-burnouts-raw-instinct/",
+                "reason_to_use": "Introduction: the Id, BURNOUT’s primal supporting character, and explains its dramatic function, misdirection and blue-toned visual identity."
+            },
+            {
+                "path": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct/",
+                "reason_to_use": "Update: BURNOUT’s second phase with scheduled posts, five releases, video summaries and refreshed navigation."
+            },
+            {
+                "path": "2026-09-06-back-from-your-burnout/",
+                "reason_to_use": "Recap: BURNOUT’s third build-up phase, listing new and upcoming posts, story drafts and refreshed project pages."
+            },
+            {
+                "path": "2026-09-12-mockups-now-available/",
+                "reason_to_use": "Announcement: redesigned UI mockups and a standardised footer with curated, onboarding and AI-companion calls to action."
+            },
+            {
+                "path": "2026-09-14-releasing-burnout-jointly/",
+                "reason_to_use": "Explanation: the public collaboration model between George Kary, Thanos Doumas and Flownest across audiovisual work and selected short-form releases."
+            },
+            {
+                "path": "2026-09-14-upgrading-burnouts-covers/",
+                "reason_to_use": "Details: a continuous-improvement pass on BURNOUT’s covers, with reusable visual concepts, update categories and an AI-agent asset archive."
+            },
+            {
+                "path": "2026-09-17-scripting-burnouts-welcome/",
+                "reason_to_use": "Definitions: a reusable script structure for BURNOUT’s audio welcomes, including categories, one-line summaries, introductions and media hooks."
+            },
+            {
+                "path": "2026-09-17-structuring-burnouts-posts/",
+                "reason_to_use": "Editorial rules: repeatable editorial and layout rules for BURNOUT posts, from titles and headers to content placement, captions and the footer."
+            },
+            {
+                "path": "2026-09-18-reviewing-burnouts-content/",
+                "reason_to_use": "A 60-day review of Burnout's evolving content system, covering post phases, updated covers and mockups, audience-specific Substack blocks, and the planned rollout of video summaries."
+            },
+            {
+                "path": "2026-09-22-covers-now-updated/",
+                "reason_to_use": "A short update showing how Burnout's Substack covers now use stills from the upcoming video summaries and podcast as part of the project's intentional multimedia build-up."
+            },
+            {
+                "path": "2026-09-22-producing-burnouts-covers/",
+                "reason_to_use": "Behind the scenes of redesigning Burnout's cover system around reusable, repeatable and consistent photographic compositions for different content categories and social profiles."
+            },
+            {
+                "path": "2026-09-23-7-new-7-scheduled-production-revamp-and-the-moral-judge/",
+                "reason_to_use": "A production update listing seven scheduled and seven new Burnout posts, while explaining the shift toward a story-led scratchpad and a three-way classification of updates."
+            },
+            {
+                "path": "2026-09-26-meet-burnouts-moral-judge/",
+                "reason_to_use": "An introduction to Burnout's Superego: the moral judge opposing the Ego and Id, exposing cracks in the protagonist's self-story and driving the search for painful truth."
+            },
+            {
+                "path": "2026-09-28-10k-on-substack/",
+                "reason_to_use": "A celebratory note marking 10,000 Substack views since Burnout's May launch, with gratitude for quiet readers and a reminder that the project is already underway despite no release date."
+            },
+            {
+                "path": "2026-10-09-brand-logos/",
+                "reason_to_use": "A collection of Burnout logo designs built to visualise the internal conflict among its three characters, loosely inspired by Freud's Id, Superego and Ego."
+            },
+            {
+                "path": "2026-10-09-changelog-migration/",
+                "reason_to_use": "The changelog is moving from Substack's About page into dedicated Studio newsletter posts, creating a more flexible record of Burnout's additions, fixes, removals and experiments."
+            },
+            {
+                "path": "2026-10-09-chapter-covers/",
+                "reason_to_use": "A gallery of covers for Burnout's 19 story chapters and their companion short-form videos, designed to remain clear on social platforms while conveying each plot twist."
+            },
+            {
+                "path": "2026-10-09-graphics-for-the-storys-three-parts-on-substack/",
+                "reason_to_use": "Visual assets for Burnout's three Substack story-part pages, using the secondary characters' reactions and coming-soon posters to deepen the landing-page experience."
+            },
+            {
+                "path": "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip/",
+                "reason_to_use": "A visual record of the real locations behind Burnout's story, tracing the fictional interview flashbacks through Italy, Malta, western Greece and Athens."
+            },
+            {
+                "path": "2026-10-09-intro-and-prologue-drafts/",
+                "reason_to_use": "Draft versions of Burnout's intro and prologue, reintroduced as coming-soon placeholders after proofreading, audience testing and iterative work on the story's opening."
+            },
+            {
+                "path": "2026-10-09-photos-of-the-projects-diy-nature/",
+                "reason_to_use": "A raw photo set documenting Burnout's DIY, improvised production approach, where learning the equipment and process matters more than achieving polished output."
+            },
+            {
+                "path": "2026-10-09-progressive-photos-for-the-storys-secondary-characters/",
+                "reason_to_use": "Progressive photo studies for Burnout's Id and Superego, exploring expressions, clothing layers, colour, lighting and composition to portray subconscious characters inside one mind."
+            },
+            {
+                "path": "2026-10-09-snapshot-of-substacks-about-page/",
+                "reason_to_use": "A snapshot of Burnout's unified Substack About page, which frames the story, reader experience and multidisciplinary project as three connected acts of one meta-experience."
+            },
+            {
+                "path": "2026-10-09-teaser-graphics-for-video-summaries-on-substack/",
+                "reason_to_use": "Cinematic teaser graphics for Burnout's Substack video summaries, extending the project's earlier green-screen experiments and preparing visuals that will also serve the Burnout Experience podcast."
+            },
+            {
+                "path": "2026-10-10-about-the-project/",
+                "reason_to_use": "The stable project blurb for Burnout's About page, describing how a backpacking trip became a build-in-public experiment in storytelling, videography and multidisciplinary delivery."
+            },
+            {
+                "path": "2026-10-10-sitemap-updates/",
+                "reason_to_use": "A navigation and information-architecture update establishing Substack as Burnout's source of truth while preparing the ecosystem for multimedia expansion."
+            },
+            {
+                "path": "2026-10-11-16-new-10-scheduled-superego-studio-and-10k/",
+                "reason_to_use": "A major Burnout construction update announcing 16 new and 10 scheduled items, from Studio and site architecture to character, cover, story, video and creator materials."
+            },
+            {
+                "path": "2026-10-11-snapshot-of-the-creators-page/",
+                "reason_to_use": "A snapshot of Burnout's creator page for George Kary, tracing his path from poverty and delivery management to digital nomadism and the multidisciplinary experiment behind the story."
+            },
+            {
+                "path": "2026-10-12-symbolism-of-burnouts-logo/",
+                "reason_to_use": "An analysis of Burnout's four-part logo—box, underscore, OUT and BURN—and how each element embodies control, instinct, identity and the internal moral judge."
+            },
+            {
+                "path": "2026-10-13-covers-for-youtube-playlists/",
+                "reason_to_use": "A set of YouTube playlist covers for Burnout's soundtrack, raw materials, story shorts, podcast episodes and other multimedia distributed beyond Substack."
+            },
+            {
+                "path": "2026-10-13-evolution-of-covers/",
+                "reason_to_use": "A visual history of Burnout's reel-cover experiments across Instagram and TikTok, focused on how carousels and reels appear together in profile grids over time."
+            },
+            {
+                "path": "2026-10-13-producing-burnouts-theme-videos/",
+                "reason_to_use": "Behind the scenes of Burnout's character-driven logo sequence for short-form mood videos, from House M.D. inspiration through a three-act pattern interrupt and curiosity loop."
+            },
+            {
+                "path": "2026-10-14-burnouts-content-calendar/",
+                "reason_to_use": "Burnout's content calendar maps YouTube playlists, the 2027 book release and the Tuesday-by-Tuesday Substack rollout for the intro, prologue, 19 chapters, three parts and epilogue."
+            },
+            {
+                "path": "2026-10-14-evolving-burnouts-videos/",
+                "reason_to_use": "A history of Burnout's video evolution, from a DJI Neo bought before a backpacking trip to a wedding mini-series, social experiments and the deliberate pause before proper storytelling."
+            },
+            {
+                "path": "2026-10-18-6-new-videos-calendar-and-logo/",
+                "reason_to_use": "A roundup of six new Burnout materials covering the content calendar, video evolution, theme-video production, logo symbolism and two audiovisual cover collections."
+            }
+        ]
+    }
+}

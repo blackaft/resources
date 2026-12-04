@@ -1,0 +1,57 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 91,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT, just like any other brand, includes logo designs, but the logo itself is specifically styled to accommodate a sequence. The story includes three characters, which interfere on each other, loosely representing Freud’s proposed interactions on our Id, Superego and Ego.",
+                            "The logo is a vehicle used to visualise that internal conflict."
+                        ]
+                    },
+                    {
+                        "type": "media",
+                        "variation": "carousel",
+                        "items": [
+                            {
+                                "key": 91,
+                                "category": "cover"
+                            },
+                            {
+                                "key": 92,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 93,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 94,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 95,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 96,
+                                "category": "carousel"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

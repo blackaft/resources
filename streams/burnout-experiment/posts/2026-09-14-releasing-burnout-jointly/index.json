@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 47,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 247
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains the public collaboration model between George Kary, Thanos Doumas and Flownest across audiovisual work and selected short-form releases.",
+            "key_takeaways_max_5_140_chars": [
+                "The collaboration grew from creative and commercial alignment.",
+                "Work spans pre-production through post-production.",
+                "Only selected short-form variations receive collaboration markings."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Substack supports asynchronous build-in-public alignment.",
+                "The logo sequence has 46 short-form variations."
+            ],
+            "conclusion_max_240_chars": "The post formalises BURNOUT as a jointly released case study with selective, repeatable collaboration."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why was BURNOUT released jointly?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project’s creative and commercial alignment led to organic involvement from Thanos Doumas and Flownest.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the open alignment post accomplish?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It documents the collaboration asynchronously and publicly as part of BURNOUT’s build-in-public approach.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which audiovisual areas involve the collaborators?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They include pre-production, case-study mockups, project management, production, post-production, the Id and audiovisual finishing work.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How will short-form variations be handled?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Multiple versions will appear across Instagram, YouTube and TikTok, but only one relevant variation will be marked as a platform collaboration.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How many logo-sequence variations are collaboration-marked?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Two are marked: one introduction to the meta-experience and one showcase of the glitch effect.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

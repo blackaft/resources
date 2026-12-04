@@ -1,0 +1,91 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 229,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has a history before its official launch on Substack in May of 2026, tracing back to the summer of 2025. The initial phase planted the idea of making a story out of solo travel, the second phase solidified the concept of a continues stream of content (series) and the third turned into flat experimentation focused on practising specific areas.",
+                            "But the entire lesson of this multidisciplinary experiment is intent: creating a trail to pick up later, despite not knowing the destination at the start."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "DJI's self-flying drone",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It all started on a hill in Athens, Greece, with Thanos Doumas. In anticipation of a 3-month backpacking trip, George Kary purchased the DJI Neo.",
+                            "But do keep in mind the story also contains a different hill in Athens.",
+                            "It’s where the plot twist was hatched."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=k3fZPB-KhXQ"
+                    }
+                ]
+            },
+            {
+                "heading": "14 days to a wedding",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Burnout’s second part (Resonance), where the Ego attempts to prove it fixed burnout, was initially an actual ridiculous stunt pulled by George Kary. Dubbing it The Shortcut, the mini-series was the first attempt in a continuous storyline.",
+                            "Of course, it continued to expand upon the up-skilling stream, including talking head scenes and sequencing (videography).",
+                            "But by far, the most important ingredient practiced was build-up."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=waRngyRI6E8"
+                    }
+                ]
+            },
+            {
+                "heading": "More experiments",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Two of the next phase’s major learning components were rather intentional. By this point, Burnout had already began solidifying as a structured concept and the publication of its platform on Substack was put in place (May 2026).",
+                            "But after months and months of experimenting with pushing short-form content on Instagram and TikTok the time came to step back.",
+                            "And learn the art of patience."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=CJtaWvbMAkY"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "What’s the next component you ask? Storytelling. Actual, proper storytelling. And thus, Burnout in its current form was born.",
+                            "And rushing videos stopped, on purpose; at least for a while."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

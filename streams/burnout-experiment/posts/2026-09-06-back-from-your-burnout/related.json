@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Recaps the preceding phase update and its scheduled/new content."
+            },
+            {
+                "slug": "2026-08-18-odyssey-of-burnout",
+                "reason_to_use": "Represents one of the recent journey-focused posts listed in the recap."
+            },
+            {
+                "slug": "2026-08-20-burnouts-memories-are-lies",
+                "reason_to_use": "Represents one of the recent memory-focused posts listed in the recap."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Represents the Id post listed in the recap."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Provides context for the refreshed page layouts and presentation system."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 43,
+                "reason_to_use": "Story mockup supports the updated intro, prologue and part layouts."
+            },
+            {
+                "key": 44,
+                "reason_to_use": "Project mockup supports the updated homepage and centralised ecosystem."
+            },
+            {
+                "key": 39,
+                "reason_to_use": "Content cover supports the build-up recap and release navigation."
+            }
+        ],
+        "external_max_5": []
+    }
+}

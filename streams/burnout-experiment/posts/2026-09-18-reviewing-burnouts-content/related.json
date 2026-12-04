@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-22-covers-now-updated",
+                "reason_to_use": "Shows the updated Substack covers using stills from the planned video summaries and podcast."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Provides the editorial and layout rules referenced in this review of the evolving content system."
+            },
+            {
+                "slug": "2026-09-23-7-new-7-scheduled-production-revamp-and-the-moral-judge",
+                "reason_to_use": "Continues the post schedule and production changes described here."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 61,
+                "reason_to_use": "Cover image for the 60-day content review."
+            },
+            {
+                "key": 62,
+                "reason_to_use": "Mockup illustrating the planned post phases and content."
+            },
+            {
+                "key": 63,
+                "reason_to_use": "Mockup supporting the cover update discussion."
+            },
+            {
+                "key": 64,
+                "reason_to_use": "Mockup showing Substack’s audience-specific content feature."
+            }
+        ],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "cover_key": 98,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 380
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "The changelog is moving from Substack's About page into dedicated Studio newsletter posts, creating a more flexible record of Burnout's additions, fixes, removals and experiments.",
+            "key_takeaways_max_5_140_chars": [
+                "Future changelog posts will begin with a short BURNOUT-prefixed summary.",
+                "The migration records site, content, audience-feature and layout changes across September and October 2026.",
+                "The new format supports intentional temporary experiments as well as permanent updates."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Studio was added on 2026-10-09.",
+                "Audience-specific post footers were upgraded.",
+                "Broken links and newsletter layouts were repaired.",
+                "The watermark changed for SEO keyword matching."
+            ],
+            "conclusion_max_240_chars": "Changelog migration turns delivery history into a regular publication stream, making Burnout's ongoing product and content evolution easier to follow."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Where will BURNOUT publish changelog updates going forward?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They will appear as dedicated studio newsletter posts, collecting additions, fixes, removals, and temporary experimental features. Each post’s opening paragraph will summarize what changed and begin with “BURNOUT.”",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

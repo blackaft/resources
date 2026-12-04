@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-14-burnouts-content-calendar",
+                "reason_to_use": "Lists the YouTube playlists these covers are designed to identify."
+            },
+            {
+                "slug": "2026-10-09-chapter-covers",
+                "reason_to_use": "Provides related visual work for chapters and companion short-form videos."
+            },
+            {
+                "slug": "2026-10-13-evolution-of-covers",
+                "reason_to_use": "Adds context on cover design across Burnout’s other distribution channels."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-26-burnouts-characters",
+                "reason_to_use": "Introduces the Ego, Id and Superego as dramatic characters and defines their roles."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Explains the Id, the other supporting character contrasted with the Superego."
+            },
+            {
+                "slug": "2026-10-09-progressive-photos-for-the-storys-secondary-characters",
+                "reason_to_use": "Shows visual studies of the Id and Superego as characters inside one mind."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 83,
+                "reason_to_use": "Cover image for the introduction to Burnout’s Superego."
+            }
+        ],
+        "external_max_5": []
+    }
+}

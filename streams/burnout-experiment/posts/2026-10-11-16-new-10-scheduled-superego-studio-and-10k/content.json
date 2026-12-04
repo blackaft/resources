@@ -1,0 +1,93 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 199,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT continues its behind the scenes construction round, but it doubles-down on the publication of raw materials. As an intentional experiment, the project’s assets have already been used in service offerings completely outside the scope of Burnout itself.",
+                            "Plastering an image of a guy with a drone and a globe on his face on a corporate training specification apparently lands B2B deals."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Scheduled 🗓️",
+                "elements": [
+                    {
+                        "key": 200,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "1 year of Burnout, a PU celebration.",
+                            "100+ on ChatGPT, another milestone but with a twist.",
+                            "Fixing Burnout’s production and solidifying Burnout’s presence, all-around and multidisciplinary BTS.",
+                            "Building Burnout’s home, about, three parts, post layouts and sitemap pages for the product development minds.",
+                            "Studio now available, a FU on the release of raw materials."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New ☕",
+                "elements": [
+                    {
+                        "key": 201,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Snapshot of the creator’s page, as part of the new Studio collection with a backstory, photo and collage ft. George Kary.",
+                            "10K on Substack, a quick celebratory PU with ridiculous party props.",
+                            "Changelog migration; after all, this is an exercise in delivery management.",
+                            "Teaser graphics for video summaries on Substack.",
+                            "Photos of the project’s DIY nature, raw photos with Thanos Doumas.",
+                            "Brand logos, just a collection for the AI-first infrastructure; more soon.",
+                            "Meet Burnout’s moral judge, AN with Prodromos Aivatidis.",
+                            "Graphics for the story’s three parts on Substack, with visual storytelling on the secondary characters’s reactions to the main’s absurdity.",
+                            "Progressive photos for the story’s secondary characters, more technical for portfolio showcasing purposes.",
+                            "Chapter covers.",
+                            "Graphics of locations from the creator’s backpacking trip.",
+                            "About the project, with a collage ft. George Kary’s up-skilling progression, accompanied by Snapshot of Substack’s about page for versioning.",
+                            "Sitemap updates, in anticipation of the multimedia rollout.",
+                            "Intro and prologue drafts, in case you want to spoiler yourself.",
+                            "And Scripts for the audio welcome of already published posts in case you’re interested in audio storytelling."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Sidenote",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Unfortunately, Burnout’s AI reader companion is under maintenance, having to migrate to a plugin by December, as per OpenAI’s announcement regarding the deprecation of CustomGPTs.",
+                            "It’s an opportunity, of course, to release skills/blackpack and the Aft spec."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

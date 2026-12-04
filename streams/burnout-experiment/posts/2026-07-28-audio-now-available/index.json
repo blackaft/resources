@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 9,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 288
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Announces BURNOUT’s listen-to-the-post feature and explains how audio supports upskilling in mixing and American English.",
+            "key_takeaways_max_5_140_chars": [
+                "George Kary now narrates posts.",
+                "Audio sits below the cover and before text.",
+                "The feature leads toward summary videos and a podcast."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Past posts will be updated.",
+                "Covers were also revised to reduce logo prominence."
+            ],
+            "conclusion_max_240_chars": "Audio expands BURNOUT’s reading experience and creates a practical path toward audiovisual distribution."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What audio feature was added to BURNOUT’s Substack posts?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Posts now include a “listen to the post” recording by George Kary.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was audio added?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It supports the project’s upskilling goals, especially practice in audio mixing and American English.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Where are the audio snippets placed?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They sit beneath the cover and before the drop cap, allowing the visual introduction to come first and the text to follow.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the drop cap signify in these posts?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is the capitalised opening letter of the text. Meta-story posts intentionally begin with “BURNOUT.”",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What future audio development is mentioned?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The listen-to-post feature is expected to become a podcast series after all chapters are released on Substack.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

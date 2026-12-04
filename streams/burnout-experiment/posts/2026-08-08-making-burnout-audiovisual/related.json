@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Maps audiovisual production and post-production collaboration roles."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Explains the continuous improvement of the project's visual assets."
+            },
+            {
+                "slug": "2026-09-17-scripting-burnouts-welcome",
+                "reason_to_use": "Connects audiovisual posts to the structured audio-welcome process."
+            },
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Describes the executive video-summary format and second content cycle."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 14,
+                "reason_to_use": "Behind-the-scenes cover directly supports the audiovisual production context."
+            },
+            {
+                "key": 40,
+                "reason_to_use": "Graphic teaser supports the transition from written posts to audiovisual summaries."
+            },
+            {
+                "key": 41,
+                "reason_to_use": "Pipeline diagram supports the production and distribution workflow."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports the visual-system and asset-presentation context."
+            }
+        ],
+        "external_max_5": []
+    }
+}

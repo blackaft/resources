@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-17-burnout-begins",
+                "reason_to_use": "Introduces the project’s original premise as a human-made, AI-augmented multimedia experiment."
+            },
+            {
+                "slug": "2026-10-09-snapshot-of-substacks-about-page",
+                "reason_to_use": "Shows the About page where the project description is presented."
+            },
+            {
+                "slug": "2026-10-11-snapshot-of-the-creators-page",
+                "reason_to_use": "Provides the creator background behind the multidisciplinary project."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

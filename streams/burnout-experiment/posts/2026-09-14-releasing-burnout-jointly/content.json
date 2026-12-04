@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 47,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT is a multidisciplinary experiment created by George Kary to help force up-skilling on various complementary areas related to delivery management cases tackled by Blackaft (i.e. AI training). Owing to the project’s deeply creative nature and commercial alignment in regards to services offered to clients, an association with and involvement of Thanos Doumas & Flownest on key parts of the experiment was organically introduced.",
+                            "This post serves as an asynchronous alignment, conducted openly on Substack, as part of the project’s build-in-public approach."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Audiovisual",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Included in the byline of Substack posts, podcast summaries for posts and podcast versions of posts (marked as co-creators on YouTube):"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Pre-production w/ Meet Burnout’s raw instinct",
+                            "Case study element w/ Mockups now available",
+                            "Project management w/ Burnout’s production pickle",
+                            "Production w/ Burnout’s hardware and software",
+                            "Post-production w/ Making Burnout’s logo sequence",
+                            "Post-release (BTS) on the Id character, using glitches and clothes in the story, lighting, color balancing and grading, sound design and audio mixing, video editing and metrics & social media"
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Short-form variations",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Burnout’s video summaries for posts, podcast versions of posts and materials for the story itself (i.e. the logo sequence) will also be released in multiple variations across Instagram, YouTube and TikTok.",
+                            "But only one variation of relevant short-form videos will be marked for collaboration on these platforms.",
+                            "For instance, for the logo sequence:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "1 initial introduction to the meta-experience, providing a complete showcase of the entire production.",
+                            "1 showcase of the glitch effect."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "So, just 2 of the logo sequence’s 46 short-form variations."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

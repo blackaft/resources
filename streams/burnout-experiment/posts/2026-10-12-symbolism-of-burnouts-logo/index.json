@@ -1,0 +1,67 @@
+{
+    "meta": {
+        "cover_key": 205,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 493
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "An analysis of Burnout's four-part logo—box, underscore, OUT and BURN—and how each element embodies control, instinct, identity and the internal moral judge.",
+            "key_takeaways_max_5_140_chars": [
+                "The logo intentionally reads as 'burn out' and reflects the story's psychological conflict.",
+                "The box represents the Ego's controlled, self-justifying worldview.",
+                "The underscore grounds fears and pleasures associated with the Id.",
+                "OUT sits outside the box as subconscious instinct, while BURN contains the Superego's moral judge.",
+                "The Superego tries to break the control that contains it."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The box responds through conflict.",
+                "Narcissism and nihilism frame the story's extremes.",
+                "The Id is primal and pleasure-driven.",
+                "The Superego is controlled but disruptive."
+            ],
+            "conclusion_max_240_chars": "Burnout's logo is a compact map of the mind: control encloses identity, instinct escapes it and the moral judge works from within to break the box."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why does the logo read “burn out” rather than simply “burnout”?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The separation is intentional. The logo emerged from constructing the story and carries its central conflict through four elements: the box, underscore, OUT, and BURN.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the box symbolize in the BURNOUT logo?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It represents the Ego’s internal control and protective framework of self justification and certainty. It responds to conflict and sits between narcissism and the sought after states of ego death or persistent non symbolic experience.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What do the underscore and OUT represent?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The underscore represents attempts to control or ground primal fears and pleasures. OUT sits beyond the box because the Id’s instinctive drives can be subconscious or unconscious and defy logic or social norms.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does BURN represent in the logo?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "BURN represents the Superego, the internal moral judge. It is controlled within the logical mind yet continually tries to break free of the box that contains it.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

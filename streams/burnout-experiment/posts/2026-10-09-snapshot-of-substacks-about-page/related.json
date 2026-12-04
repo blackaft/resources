@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-10-about-the-project",
+                "reason_to_use": "Provides the stable project description used to explain the About page."
+            },
+            {
+                "slug": "2026-10-10-sitemap-updates",
+                "reason_to_use": "Explains how the About page fits into Substack’s navigation and information architecture."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Describes Substack as the hub for the project’s content and reader experience."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

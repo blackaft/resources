@@ -1,0 +1,57 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 119,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s Substack includes dedicated pages for the story’s three parts, but they act as landing pads for audiences. To achieve the intended immersion, they include audiovisual materials of the two secondary characters “reacting” just beneath the main character’s quote for each part and coming soon posters before and after the list of chapters.",
+                            "These will, of course, be replaced with the actual video teasers."
+                        ]
+                    },
+                    {
+                        "key": 120,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 121,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 122,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 123,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 124,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            }
+        ]
+    }
+}

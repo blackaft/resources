@@ -1,0 +1,137 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 33,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT features three characters, one lead and two supporting; one of the supporting is the Id. Loosely inspired by Freud’s structural model of psychoanalytic theory, the Id represents the primal, instinctual unconscious side of human identity, one that aggressively seeks pleasure and gratification with no regard, played by Thanos Doumas.",
+                            "Freud’s framework and the characters are dramatised in the story to create the conflict, arguably the most important ingredient in storytelling.",
+                            "The Id stands against the Ego, the protagonist in denial, and the Superego, who seeks pain as a moral judge."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Exposition",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Ego begins the “interview” on Day 104.",
+                            "All appears well. All feels well. All is well, after three majestic months of backpacking to fix burnout.",
+                            "So it’s time to sit down and employ a moment of victorious introspection.",
+                            "Being an egomaniacal analyst, the Ego’s recollection is loaded with absurd certainty, righteousness, arrogance and superiority. It’s one-sided; he vehemently maintains that it’s not even a debate.",
+                            "But his side of the story shows gaps and cracks.",
+                            "Where you’d expect the breathtaking brilliance of Venice’s floating city, you get a headache at a plain old airport. But even that is reframed in perseverance and adaptability. The Ego is special, thwarting challenges in such a self-admiring show of skill that mistakes seem like deliberately planned choices.",
+                            "This intensity does not go unnoticed.",
+                            "Even denial has its limits.",
+                            "The Id awakens from its satiated slumber. Its bewilderment penetrates its own comfort bubble, casting a shadow of interference on the Ego’s monologue.",
+                            "And the raw, instinctual hunt for pleasure shimmers, yet again."
+                        ]
+                    },
+                    {
+                        "key": 34,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Midpoint",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "For the Id, the Ego’s blatant posturing unwittingly exposes discomfort. An insatiable drive to return to a safe space kicks in.",
+                            "Curiosity turns to concern, and concern turns to deliberation.",
+                            "The Id must now interfere with the Ego’s own recollection, not just his monologue. These gaps and cracks must be cast away, not placed center stage through the ramblings of a fool in denial.",
+                            "And the raw, instinctual hunt for pleasure cements."
+                        ]
+                    },
+                    {
+                        "key": 35,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Climax",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Ego’s renewed determination to uncover the truth, now heavily emotional, must not lead to what is clearly a source of pain.",
+                            "The Id must stop him, by any means necessary."
+                        ]
+                    },
+                    {
+                        "key": 36,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Characteristics",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Id is employed with very characteristic “interventions”, exclusively addressing the Ego. But it’s intertwined with the Superego, so it’s intentionally unclear which one of them is talking.",
+                            "At least until you reach the epilogue and the plot twist is revealed.",
+                            "For the short-form mood setting videos, the Id does a limited appearance during the logo’s sequence at the end, its fleeting mannerisms offering various hints in direct response to the Ego’s recollection of the journey.",
+                            "But, to be fair, the Id is a Red Herring narrative device.",
+                            "Much like its own definition by Freud, it’s a character that offers clues and even represents a statement in itself with the intention to misdirect and mislead from the actual source of the conflict. It’s what your pleasure-self does, anyway.",
+                            "You can absolutely tell there’s an identity crisis.",
+                            "But why it started and where it’s heading is the story’s core plot (and twist); and the Id is supposed to distract you."
+                        ]
+                    },
+                    {
+                        "key": 37,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Visuals",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Id needed a sense of vulnerability and looseness - it’s the reason why the character does not look pristine visually.",
+                            "The three colors of clothes (black, grey, white) are another narrative device used to express the character’s innocence. Transitioning between a T-Shirt and undershirt signals the character’s exposure in its emotional presence.",
+                            "Of course, the beanie is used to bring attention to the micro-expressions on the face and make the characters feel as “part of a one”.",
+                            "And, finally, the blue.",
+                            "Remember that Day 104 and the “interview” is supposed to symbolise what’s happening in someone’s head, consciously and unconsciously. The Id character needed a visibly different tint and hue to visualise its existence, in a way that would visually represent that “in your head” dreamy state.",
+                            "But one that would also contrast identically with the Superego."
+                        ]
+                    },
+                    {
+                        "key": 38,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            }
+        ]
+    }
+}

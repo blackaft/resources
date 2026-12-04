@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "cover_key": 80,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 183
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A production update listing seven scheduled and seven new Burnout posts, while explaining the shift toward a story-led scratchpad and a three-way classification of updates.",
+            "key_takeaways_max_5_140_chars": [
+                "Upcoming work covers production, presence, the project home and the Superego character.",
+                "New posts expand joint release work, covers, welcome copy and content review.",
+                "Updates are now grouped into content, project updates and feature updates.",
+                "Published notes act as a scratchpad before audiovisual podcast-led public efforts begin."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The moral judge is the Superego character.",
+                "Covers are being upgraded with old and new visuals.",
+                "Feature updates announce new goods such as video and podcast."
+            ],
+            "conclusion_max_240_chars": "Burnout is organising its build-in-public process while gradually handing the spotlight back to the story and its forthcoming audiovisual launch."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How are posts being used during this production phase?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They serve as a scratchpad: notes are captured during the work, drafted properly, then published silently. Public efforts are expected to begin with the audiovisual podcast.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What are the three categories of BURNOUT updates?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Content updates cover new and upcoming posts; project updates summarize changelog items; feature updates announce additions such as video, podcast, or store features.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

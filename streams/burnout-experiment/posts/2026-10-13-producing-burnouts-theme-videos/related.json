@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-12-symbolism-of-burnouts-logo",
+                "reason_to_use": "Explains the logo elements used in the character-driven sequence."
+            },
+            {
+                "slug": "2026-10-09-brand-logos",
+                "reason_to_use": "Shows earlier logo designs and the House M.D. inspiration referenced here."
+            },
+            {
+                "slug": "2026-10-14-evolving-burnouts-videos",
+                "reason_to_use": "Traces the video experiments leading to the project’s more deliberate storytelling."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": [
+            {
+                "url": "https://www.youtube.com/watch?v=j99l_BljJoU",
+                "reason_to_use": "House M.D. sequence cited as inspiration for the logo reveal’s clinical tone."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=x5i5ERDE_2E",
+                "reason_to_use": "House M.D. theme reference included to illustrate the sequence’s influence."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Xp4WsfKXOrA",
+                "reason_to_use": "World War Z opening-credits example used to compare ways of conveying conflict."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=kQaSS1_EnI0",
+                "reason_to_use": "World War Z reference linked in the discussion of the opening-credits approach."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=zOdkc19Aun4",
+                "reason_to_use": "Burnout logo-sequence video illustrating the described three-act progression."
+            }
+        ]
+    }
+}

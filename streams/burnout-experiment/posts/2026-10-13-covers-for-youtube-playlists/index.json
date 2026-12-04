@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 210,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 52
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A set of YouTube playlist covers for Burnout's soundtrack, raw materials, story shorts, podcast episodes and other multimedia distributed beyond Substack.",
+            "key_takeaways_max_5_140_chars": [
+                "YouTube is Burnout's primary multimedia channel.",
+                "Playlists will organise the soundtrack, raw materials, story shorts and podcast episodes.",
+                "Substack remains the content hub while YouTube hosts the audiovisual collection."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The covers support multiple playlist types.",
+                "The design extends Burnout's cross-platform system."
+            ],
+            "conclusion_max_240_chars": "The playlist covers give YouTube a coherent role in Burnout's ecosystem, making the platform the home for the project's audiovisual library."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What will BURNOUT use YouTube playlists to host?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "YouTube is the project’s primary channel for playlists such as the soundtrack, raw materials, story shorts, and podcast episodes. Substack is the content hub, while GitHub provides context.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

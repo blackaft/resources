@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 42,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 242
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Recaps BURNOUT’s third build-up phase, listing new and upcoming posts, story drafts and refreshed project pages.",
+            "key_takeaways_max_5_140_chars": [
+                "The project became a unified meta-experience.",
+                "New posts cover Id, memories, odyssey, lessons and distribution.",
+                "Drafts include the intro, prologue and updated part layouts."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The drafts may spoil the story.",
+                "The about page and homepage were centralised."
+            ],
+            "conclusion_max_240_chars": "BURNOUT consolidates its archive and previews the intellectual layers leading into the actual narrative release."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What phase has BURNOUT entered?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It has entered the third and final build-up phase, consolidating the story and its making-of experience.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What new or recent posts are highlighted?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The update highlights posts on the Id, memory, the Odyssey, project lessons and distribution flowcharts.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What upcoming topics are listed?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Upcoming material covers the Superego, Ego, Freud’s identity conflict, nihilism, narcissism, the story’s parts and logo symbolism.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What story materials are available?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Fresh drafts include the introduction, part of the prologue and updated layouts for all three parts.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What project housekeeping was completed?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The About page and homepage were centralised and updated, including the project ecosystem, links and changelog.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

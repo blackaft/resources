@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "cover_key": 70,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 317
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Behind the scenes of redesigning Burnout's cover system around reusable, repeatable and consistent photographic compositions for different content categories and social profiles.",
+            "key_takeaways_max_5_140_chars": [
+                "The creative direction shifted from elaborate briefs to faster, reusable compositions.",
+                "Props and setups now distinguish Author's Notes, BTS, Updates, changelog and feature content.",
+                "Smaller labels and watermarks keep the photograph dominant and readable as a thumbnail.",
+                "Social profiles are moving from still carousels toward static or semi-static audiovisual shots."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Blue, red and a warm lamp anchor several categories.",
+                "A globe links Author's Notes to the story.",
+                "A drone identifies Behind the Scenes.",
+                "Cinematic dark grading remains intentional."
+            ],
+            "conclusion_max_240_chars": "The cover overhaul treats production efficiency as the real deliverable, creating a visual system that can scale across Burnout and potentially beyond it."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What changed in the creative direction for BURNOUT’s covers?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The compositions were simplified for speed and reuse: distinct props identify Author’s Notes, Behind the Scenes, and content updates; changelog covers omit props, while feature updates use an office setup.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "How were the new covers designed to work at thumbnail size?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Photos now dominate, while category titles and the logo watermark are smaller secondary cues. The top of each cover gets emphasis, with intentionally dark, cinematic grading.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why replace still images with static or semi-static shots on social profiles?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The project wanted to use its audiovisual character to gauge visitors’ curiosity more effectively than profile carousels made from still images.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

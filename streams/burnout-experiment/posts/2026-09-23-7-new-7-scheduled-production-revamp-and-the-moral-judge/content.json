@@ -1,0 +1,81 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 80,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT comes packing with a lot of BTS on this round, but it’s steadily switching back to the story. Posts are now treated as a scratchpad: keep notes while completing something, draft properly and publish silently, since the audiovisual podcast will inaugurate public efforts.",
+                            "But that’s for a later stage; there’s a lot of content coming up."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Scheduled 🗓️",
+                "elements": [
+                    {
+                        "key": 81,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Fixing Burnout’s production and solidifying Burnout’s presence, all-around and multidisciplinary BTS.",
+                            "Building Burnout’s home, about, parts and posts (x4) for the product design and development minds.",
+                            "Meet Burnout’s moral judge, AN on the Superego character."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New ☕",
+                "elements": [
+                    {
+                        "key": 82,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Releasing Burnout jointly, BTS with Thanos Doumas.",
+                            "Upgrading and producing Burnout’s covers with new and old visuals alike, including materials from the process.",
+                            "Covers now updated, quick FU with mockups.",
+                            "Scripting Burnout’s welcome for the content creator souls.",
+                            "Structuring Burnout’s posts and reviewing Burnout’s content for the production and project management aficionados."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Sidenote",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Updates are now split into three categories.",
+                            "Content, including only newly published and upcoming posts, just like this post right here. Project updates summarising the changelog. And feature updates, with announcements on new goodies (i.e. video, podcast, store)."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

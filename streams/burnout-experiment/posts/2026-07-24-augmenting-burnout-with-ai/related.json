@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-19-crafting-burnouts-stance",
+                "reason_to_use": "Defines the human-made, AI-augmented production principle behind the companion."
+            },
+            {
+                "slug": "2026-07-24-github-now-available",
+                "reason_to_use": "Explains how machine-readable project context is distributed outside the audience-facing content."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Describes the content, context and CMS ecosystem that feeds audience exploration."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Documents the footer CTA that directs readers to the AI companion."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 7,
+                "reason_to_use": "Repository workstation cover supports the project-context and tooling discussion."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "UI mockup supports the companion's interface-oriented, exploratory use case."
+            },
+            {
+                "key": 60,
+                "reason_to_use": "Editorial structure cover supports the repeatable context pipeline for posts."
+            }
+        ],
+        "external_max_5": [
+            {
+                "url": "https://www.youtube.com/watch?v=vFd5EdJaXjA",
+                "reason_to_use": "The post explicitly links this video as an explanation of the GPT-building interface."
+            }
+        ]
+    }
+}

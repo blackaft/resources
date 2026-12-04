@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 16,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has a lot of things, some of which you may not actually wanna know about as it may spam or spoil the story itself. Maybe you just want the story and a few bulk updates here and there about the project. But maybe you also want a little bit of specific notes from George Kary.",
+                            "When you subscribe to Burnout, you will automatically receive notifications for new chapters, as well as Updates.",
+                            "Updates won’t include details or spoilers anymore - just summaries."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Unavailable",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "But - Author’s Notes, Behind the Scenes and Materials and Guides are by default no longer included in your subscription.",
+                            "Author’s notes will focus on the story, philosophy and psychology, while BTS will only include content on the mechanics, creative stuff - and the project."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Newsletters",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "As such, a few author’s notes have been moved to BTS.",
+                            "However, all of the above will be offered through the Burnout Podcast in audiovisual format, to be distributed via Substack, Spotify, YouTube…",
+                            "Take a moment to select what you want, here."
+                        ]
+                    },
+                    {
+                        "key": 17,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

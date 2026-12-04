@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 21,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 120
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Announces five scheduled posts and one new BTS post about the journey, memory, digital experience, Id and project lessons.",
+            "key_takeaways_max_5_140_chars": [
+                "Scheduled posts cover locations, memory, ecosystem and Id.",
+                "The new BTS post presents five project lessons.",
+                "The phase mixes story interpretation with production analysis."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Thanos Doumas features in the Id post.",
+                "The schedule shifts toward BTS and author’s notes."
+            ],
+            "conclusion_max_240_chars": "The update begins a focused cycle unpacking BURNOUT’s hidden structure, digital experience and making."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What was the main purpose of this BURNOUT update?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It shifts attention toward behind-the-scenes analysis of materials created before the project became intentional.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which author’s notes were scheduled?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Planned notes covered the journey’s locations, deceptive memory, the Id character and hints about the plot twist.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What was the new BTS item?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "“Burnout is a mess” examines how the project was figured out and presents five lessons learned so far.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why were older materials being revisited?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They offered an opportunity to dissect months of work produced before George Kary gave the project a deliberate structure.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

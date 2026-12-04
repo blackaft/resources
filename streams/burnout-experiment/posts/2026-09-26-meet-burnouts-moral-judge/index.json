@@ -1,0 +1,66 @@
+{
+    "meta": {
+        "cover_key": 83,
+        "estimated_reading_time_in_minutes": 4,
+        "total_number_of_words": 676
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "An introduction to Burnout's Superego: the moral judge opposing the Ego and Id, exposing cracks in the protagonist's self-story and driving the search for painful truth.",
+            "key_takeaways_max_5_140_chars": [
+                "The Superego represents moral judgement, perfectionism and guilt in the story's internal conflict.",
+                "It detects gaps in the Ego's heroic recollection of a 103-day journey and interferes with his monologue.",
+                "Unlike the Id, it foreshadows the plot twist rather than misdirecting the audience.",
+                "Dark styling, clothing changes and a beanie distinguish its adult, controlled menace."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Ego begins an interview on Day 104.",
+                "Curiosity turns into judgement and amusement.",
+                "The Superego tries to stop truth-seeking from becoming pleasure.",
+                "Prodromos Aivatidis plays the character."
+            ],
+            "conclusion_max_240_chars": "The Superego looks like Burnout's antagonist, but its addiction to improvement is as questionable as the Id's addiction to pleasure."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Who is the Superego in BURNOUT, and what does the character represent?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Played by Prodromos Aivatidis, the Superego is the internal moral judge and compass, associated with perfection, accomplishment, and guilt. The character is loosely inspired by Freud’s model.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why does the Superego begin challenging the Ego’s account of the trip?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The Ego recounts the journey with certainty and self admiration, but gaps and loneliness show through. The Superego’s judgment is stirred by those cracks and the Ego’s comfortable stasis.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Is the Superego simply the villain of the story?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The character may look like the bad guy, but the post questions the Superego’s own addiction to improvement and growth. Its reactions also foreshadow the ending’s plot twist.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the Superego visually darker than the Id?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The darker styling makes the Superego seem more menacing, strict, and adult, contrasting with the Id’s distinct blue. Clothing colors and changes also signal innocence and emotional exposure.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

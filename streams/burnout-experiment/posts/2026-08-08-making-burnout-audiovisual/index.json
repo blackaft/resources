@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 14,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 496
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Details BURNOUT’s move into multimedia through raw audio thoughts, video summaries, social hooks and a refined logo sequence.",
+            "key_takeaways_max_5_140_chars": [
+                "Audio snippets became source material for videos.",
+                "Video summaries will support posts and social funnels.",
+                "The logo sequence was refined through masking and stronger strokes."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Ego’s treatment is intentionally absurd.",
+                "The next cycle turns from craft toward the story release."
+            ],
+            "conclusion_max_240_chars": "BURNOUT converts audio experimentation into a repeatable video pipeline while preparing audiences for the narrative launch."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is the main new feature of BURNOUT’s build-up phase?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Video is the main addition, expanding the project from written posts and audio into summaries, social variations and story mood-setting videos.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How did audio snippets lead to videos?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Unscripted audio thoughts recorded during posts could be adapted into scripts for additional videos.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What will the video rollout include?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It includes Substack video summaries, variations based on audio snippets, template hooks and social-media funnels.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What will happen to “listen to the post”?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It will remain available but eventually become part of a podcast series after the Substack chapters are released.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What changed in the logo sequence?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Letter spacing and the strokes around BURN and OUT were adjusted to improve masking and resolve graphic inconsistencies.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 159,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has been a “figure it out” project from the start, but it has intentionally refused to embrace out of the box solutions. Owing to its goal of up-skilling as part of the entire experimentation process, it has relied on multiple gimmicks, DIY solutions and run-of-the-mill setups.",
+                            "Learning about the machinery has been far more important than output."
+                        ]
+                    },
+                    {
+                        "key": 160,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 161,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 162,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 163,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 164,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 165,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 166,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 167,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    }
+                ]
+            }
+        ]
+    }
+}

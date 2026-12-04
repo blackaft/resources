@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Explains the earlier platform plan and Substack’s role as the project hub."
+            },
+            {
+                "slug": "2026-10-09-changelog-migration",
+                "reason_to_use": "Details the changelog’s move into dedicated Studio newsletter posts."
+            },
+            {
+                "slug": "2026-10-09-snapshot-of-substacks-about-page",
+                "reason_to_use": "Shows the About page within the updated site structure."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

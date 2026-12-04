@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 158,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s story parts on Substack needed a traditional book blurb and prologue chapter, but they’ve both been part of the proofreading. After iterating as part of the learning curve and testing out with select members of the audience, it was time to re-introduce coming soon placeholders.",
+                            "Full, complete versions will be introduced in due time."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Intro",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "He entered the frame. Eventually took a seat. Took a breath. Mic was on, camera was rolling. The spotlight was fixed on him and the magnitude of his travels; the greatness of his story. He shifted slightly, deliberately and with care, for the bar stool had a faulty leg.",
+                            "He starts to recount. Victory is impatient.",
+                            "From the pristine beaches of Chalkidiki to Venice the day before. Down to Malta, a month prior. The mountainous spine of Greece another month back. Then Athens, Thessaloniki. Back to Athens.",
+                            "103 days of grandeur; the quintessence of social media admiration.",
+                            "But as he goes back on the journey, the gaps begin to widen. His picturesque facade begins to crack.",
+                            "His denial begins to devastate."
+                        ]
+                    },
+                    {
+                        "type": "quote",
+                        "items": [
+                            "Dedicated to a twenty-year-old friendship laid bare",
+                            "by all the things left unspoken,",
+                            "left unfelt,",
+                            "left undone."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Prologue",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "And on the 103rd day, his hollow gaze towards the Greek horizon, thinking how summer waves on the beach was a fucking cliché. The sky felt blue, but its color was washed away by Chalkidiki’s unforgiving August sun. He shook his head at the memory.",
+                            "And returned to the 104th day - a day to celebrate my victory.",
+                            "“Where’s my globe”, he snapped, shifting his gaze; “you’re such an incompetent little shit. Are you even aware of the magnitude of what I’ve done?”",
+                            "“Where’s my globe?”",
+                            "Intolerance swelled in him. It was just hopeless; a simple thing, fetch the man his globe, was so complex, so hard for you. He sighed. You’re just unable to even comprehend there are things beyond your little world.",
+                            "He found the globe, right beside the warm lamp. A plastic thing, with a plastic base. His arm lingered.",
+                            "“You know what?”",
+                            "“What.”",
+                            "“Of course you don’t know. How could you. You just sit there, think nothing, do nothing. Doom scrolling sheep. Yes, you.”",
+                            "Incompetent.",
+                            "“Is this thing on?”",
+                            "[WIP]"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

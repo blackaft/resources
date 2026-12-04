@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 25,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 319
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains how BURNOUT’s artwork and mood videos visualise the gap between objective events and the Ego’s selective recollection.",
+            "key_takeaways_max_5_140_chars": [
+                "Chapters represent cracking memories; parts represent emotion; the book represents Ego.",
+                "Travel footage is grayscale, blurred and pixelated.",
+                "The Ego packages memories for validation."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Memories are interpretations, not fixed facts.",
+                "The phone symbolises modern curated duality."
+            ],
+            "conclusion_max_240_chars": "BURNOUT turns visual design into psychology, making memory’s unreliability visible as disconnection feeds denial."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How does BURNOUT portray memory?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Memory is selective and interpretive rather than factual, with the Ego reshaping events for self-image and social validation.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How do the chapter videos visualise fading memories?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Travel footage is grayscale, blurred and pixelated, while locations appear washed out and ordinary.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What do the chapters, parts and book symbolise?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Chapters represent cracking memories, parts represent boiling emotions between Id and Superego, and the book represents the Ego.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the story framed as an interview?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The interview represents an internal retrospective in which the Ego packages memories to preserve a flattering self-image.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

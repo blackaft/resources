@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-08-making-burnout-audiovisual",
+                "reason_to_use": "Describes the earlier expansion into audio and video formats."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Provides collaboration context for the audiovisual work with Thanos Doumas."
+            },
+            {
+                "slug": "2026-10-13-producing-burnouts-theme-videos",
+                "reason_to_use": "Shows the later, deliberate approach to story-driven video production."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

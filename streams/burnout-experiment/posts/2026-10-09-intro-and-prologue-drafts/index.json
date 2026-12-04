@@ -1,0 +1,46 @@
+{
+    "meta": {
+        "cover_key": 158,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 366
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Draft versions of Burnout's intro and prologue, reintroduced as coming-soon placeholders after proofreading, audience testing and iterative work on the story's opening.",
+            "key_takeaways_max_5_140_chars": [
+                "The intro presents an interviewer's polished travel story beginning to crack under scrutiny.",
+                "The prologue moves from the 103rd day to Day 104 and introduces the Ego's contemptuous voice.",
+                "Both sections remain works in progress and will be completed later."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The journey spans Chalkidiki, Italy, Malta and Greece.",
+                "A faulty bar stool and missing globe puncture the polished setup.",
+                "The dedication centres on a twenty-year friendship."
+            ],
+            "conclusion_max_240_chars": "The drafts establish Burnout's central contrast: a grand, camera-ready recollection gradually reveals denial, intolerance and the gaps beneath it."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why did BURNOUT restore coming soon placeholders for its intro and prologue?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The intro and prologue had been proofread, iterated, and tested with selected audience members. The placeholders were brought back while the complete versions are still being prepared.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

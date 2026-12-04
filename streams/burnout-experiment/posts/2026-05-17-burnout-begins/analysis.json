@@ -1,0 +1,186 @@
+{
+    "meta": {
+        "summary": "Analysis of the post for the Burnout Experiment"
+    },
+    "data": {
+        "what_is_this_post_about_statement_by_human_as_given": "I definitely want to say that this is an experiment, and a cross-functional experiment at that. I want to break down the pillars and the areas I am exploring, such as storytelling, systems, visual work, publication content and audio. It is an actual story: I am trying to write a book and a series of chapters, but I am more interested in the making of the story as a build-in-public process. I want to break down details about the project, when it started, how AI is being used, and the behind-the-scenes project updates and experiments with formats. The story is a weird philosophical and psychological exploration. It is not really about burnout; it is about the mistakes and denial behind it. Burnout comes from denying yourself, and the self consists of three versions: the Ego, Superego and Id. I want to start thinking about the conflict, plot, characters and how these play out in Burnout Begins. I think that's it. I don't want to add any more for the time being.",
+        "clarifications_by_machine_to_complete_post_storyline_inference": [
+            {
+                "question_max_240_chars": "What is the post's opening situation or hook, and what does the reader encounter first?",
+                "answer_by_human_as_given": "The post should open by saying that this is an experiment about burnout, while immediately overturning that expectation: it is not actually about burnout. It is based on my roughly three-month, 100-day backpacking trip and explores philosophy, storytelling and concepts that turn the expected meaning of burnout on its head."
+            },
+            {
+                "question_max_240_chars": "What does the post progressively reveal or explain about Burnout Begins and the wider Burnout Experiment?",
+                "answer_by_human_as_given": "After introducing the experiment, the post should explain the main areas being explored. I am still deciding whether to introduce the project or the story first; both should be covered by going deeper into the experiment's three or four areas."
+            },
+            {
+                "question_max_240_chars": "What is the key turn or realization in the post itself, separate from the fictional story's larger plot?",
+                "answer_by_human_as_given": "The key turn is that the project is not simply about burnout: it constructs a large experience in order to deconstruct burnout and peel back its layers. The fictional story mirrors this, with the Ego trying to prove it fixed burnout while the journey deconstructs that belief."
+            },
+            {
+                "question_max_240_chars": "How should the post end, and what should the reader understand, feel or do next?",
+                "answer_by_human_as_given": "The post should end as a welcome and low-pressure invitation. It should explain that there is AI, media and other material to consume, and invite readers interested in a build-in-public story to follow through the relevant channels."
+            },
+            {
+                "question_max_240_chars": "What are the exact three or four areas of the experiment, and what does each area contribute to the post's promise?",
+                "answer_by_human_as_given": "The experiment has four connected areas. First is storytelling and visual storytelling: scripting, lighting, composition and learning to make professional photographs and videos. Second is systems: building the production, publishing, Substack and AI-context workflows. Third is revisiting the journey: looking back on a three-to-four-month backpacking trip, turning it into post-journey memories, and exploring philosophy and psychology. Fourth is flipping burnout on its head by testing the premise that burnout is internal misalignment between the Ego, Id and Superego. The first three areas have practical upskilling and professional value; the fourth is mainly a philosophical and psychological exploration. Together, BURNOUT becomes a handbook for multidisciplinary learning and future professional work."
+            },
+            {
+                "question_max_240_chars": "Should the post introduce the project before the fictional story, the story before the project, or alternate between them? What sequence feels most natural?",
+                "answer_by_human_as_given": "There are two audiences: one that wants the drama, biography and psychology of the story, and another that wants to follow a build-in-public project and explore the same areas. The post should probably alternate between the project and the story so it can capture both audiences, then provide appropriate calls to action."
+            },
+            {
+                "question_max_240_chars": "Who is this welcome aimed at, and what kind of reader would be interested enough to follow the build-in-public process?",
+                "answer_by_human_as_given": "The welcome is aimed at two groups: readers interested in the drama, biography and psychology genre who want to read the story, and readers interested in building public projects or exploring storytelling, systems, philosophy, psychology and related disciplines. The first group may arrive for the finished story; the second is invited to follow the process as it unfolds."
+            },
+            {
+                "question_max_240_chars": "Which channels, media or next actions should the closing invitation name explicitly?",
+                "answer_by_human_as_given": "The closing should not simply ask readers to follow a channel or sign up. It should invite them to prompt their AI assistant to subscribe through an API, then customize when and how they receive updates. The most interesting CTA is a personalized newsletter or stream controlled through the reader's own AI assistant."
+            },
+            {
+                "question_max_240_chars": "For this introductory post, which audience should be primary, and which audience should be secondary if the two compete for attention?",
+                "answer_by_human_as_given": "The build-in-public project audience should be primary. The story audience is likely to read a future introduction or the finished story, while this first post should attract people who want to follow the making of the project."
+            },
+            {
+                "question_max_240_chars": "Would this sequence fit the post: contradiction hook, experiment pillars, fictional story, build-in-public method, deconstruction thesis, then AI-powered invitation?",
+                "answer_by_human_as_given": "Yes, that sequence sounds right."
+            },
+            {
+                "question_max_240_chars": "Should the claim that burnout is internal misalignment be presented as a personal thesis, a fictional premise, a research question, or a general claim?",
+                "answer_by_human_as_given": "It is the premise of the fictional story, not a thesis or claim of the project. The project is about making the story. In the story, a man thinks he can fix burnout by backpacking, but the real problem is that his identity is at work and the Ego, Id and Superego are misaligned."
+            },
+            {
+                "question_max_240_chars": "After reading the post, what single sentence should the reader be able to say about what BURNOUT is?",
+                "answer_by_human_as_given": "They should not be able to define it neatly. They should finish with curiosity: this is Burnout Begins from a project called BURNOUT, but it is not what they expected burnout to be. They should wonder what they just read and want to understand the story and the project."
+            },
+            {
+                "question_max_240_chars": "When the post says Burnout Begins, is it introducing the first chapter or story, the project itself, or both?",
+                "answer_by_human_as_given": "Burnout Begins introduces the project itself. It is an author's-notes or behind-the-scenes post about the beginning of the BURNOUT project, not the first fictional chapter."
+            },
+            {
+                "question_max_240_chars": "What concrete evidence of the project should the post show: formats, systems, AI use, visuals, audio, or something else?",
+                "answer_by_human_as_given": "Because this is the first post and will sit before later posts that demonstrate the features, it does not need to explain every format or system. The later visuals, audio, information and context folder will make those elements evident."
+            },
+            {
+                "question_max_240_chars": "What must remain unexplained at the end so the reader keeps the intended 'what did I just read?' curiosity?",
+                "answer_by_human_as_given": "The post should leave the unusual combination unresolved: code used for storytelling, JSON workflows used for scripting videos, and an AI newsletter used to explore Freud while building in public. The reader should wonder how all these parts can work together and want to see it for themselves."
+            },
+            {
+                "question_max_240_chars": "What is the cleanest one-sentence distinction between the BURNOUT project and the story it is making?",
+                "answer_by_human_as_given": "The story is fictional and dramatized; the BURNOUT project is real-life systems, storytelling methods and principles for making that story."
+            },
+            {
+                "question_max_240_chars": "Should the post's main subject be described as the creator, the author, or George Kary?",
+                "answer_by_human_as_given": "George Kary. I am not pretending to be an abstract creator or author. I am writing from my public persona as a cross-functional delivery manager who travels and experiments, with the wider project context already available."
+            },
+            {
+                "question_max_240_chars": "Is the AI-powered personalized subscription CTA definitely part of this first post, or is it a later project concept?",
+                "answer_by_human_as_given": "It is a later project concept. It can be introduced in a later post because there are other posts about it."
+            },
+            {
+                "question_max_240_chars": "Should the post explicitly name the four experiment areas, or present them more loosely and let later posts reveal them?",
+                "answer_by_human_as_given": "Present them loosely. This is the first post in the project, so it should be a loose introduction rather than a highly specific breakdown."
+            }
+        ],
+        "post_storyline_inference_by_machine_to_complete_post_summary_inference": {
+            "monomyth_basic": {
+                "someone_max_140_chars": "George Kary begins a real-life, cross-functional project called BURNOUT.",
+                "wants_to_do_something_max_140_chars": "He wants to build and document a fictional story while upskilling across creative, technical and systems disciplines.",
+                "and_goes_after_it_max_140_chars": "He turns a backpacking experience into a build-in-public experiment combining storytelling, systems, AI and media.",
+                "against_odds_and_obstacles_max_140_chars": "He must make unexpected disciplines cohere while keeping the real project distinct from the fictional story."
+            },
+            "logline_blended": {
+                "x_max_140_chars": "A creator begins a real project to make a fictional story about burnout.",
+                "but_y_max_140_chars": "But the project combines storytelling, software, AI workflows, systems and psychological exploration.",
+                "so_z_max_140_chars": "So readers are invited to watch an unexpected cross-functional experiment take shape.",
+                "contradicting_irony_max_140_chars": "A project called BURNOUT begins by insisting it is not simply about burnout.",
+                "mental_picture_pillars_max_140_chars": "George Kary's notes, backpacking memories, visual storytelling, systems and a fictional psyche.",
+                "hero": "George Kary building the BURNOUT project.",
+                "villain": "Siloed disciplines and fixed expectations about burnout.",
+                "goal": "Make the project legible enough for the reader to follow its construction."
+            },
+            "freytag_custom": {
+                "premise_of_the_curiosity_open_max_240_chars": "Why call this project BURNOUT if it is not simply about burnout?",
+                "baseline_for_the_exposition_max_240_chars": "George Kary uses a real backpacking experience to build a fictional story and document its making.",
+                "pillar_for_the_inciting_incident_max_240_chars": "The project deliberately combines disciplines and methods readers do not expect to see together.",
+                "drivers_for_the_rising_action_max_3_140_chars": [
+                    "Storytelling and visual craft",
+                    "Systems, code and AI-assisted context",
+                    "Philosophical and psychological exploration"
+                ],
+                "purpose_for_the_midpoint_max_240_chars": "Reveal that BURNOUT is a constructed and deconstructed experience rather than a conventional account of burnout.",
+                "driver_for_the_pre_climax_max_240_chars": "The project's combinations become too unusual to explain as a single discipline or format.",
+                "driver_for_the_climax_max_240_chars": "The reader recognizes BURNOUT as a deliberate cross-functional system for making and exposing a story.",
+                "premise_of_the_curiosity_hang_resolution_max_240_chars": "How will this hybrid project actually work, and what will Burnout Begins reveal next?"
+            }
+        },
+        "post_summary_inference_by_machine": {
+            "scope_max_240_chars": "A behind-the-scenes author's note by George Kary introducing BURNOUT as a real-life, cross-functional project for building a fictional story from a backpacking experience.",
+            "key_takeaways_max_5_140_chars": [
+                "BURNOUT is a real-world build-in-public project, not merely a story about burnout.",
+                "The project combines storytelling, visual craft, systems, code, AI and media.",
+                "The story is fictional and dramatized; the project and its methods are real.",
+                "The opening invites readers to watch an unusual experiment whose parts are designed to work together."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "A project called BURNOUT that is not simply about burnout",
+                "A real backpacking experience transformed into a fictional story",
+                "An unusual combination of storytelling, systems and technical methods",
+                "A public experiment that later posts will reveal in more detail"
+            ],
+            "conclusion_max_240_chars": "Burnout Begins is the start of a real project making a fictional story, inviting readers to see how its unexpected systems, methods and creative disciplines combine."
+        },
+        "post_brief_inference_by_machine_to_confirm_with_human": {
+            "needs_assessment_variables_to_fill_max_10": {
+                "primary_audience": "People interested in following cross-functional projects built in public.",
+                "secondary_audience": "Future readers interested in the fictional drama, biography and psychology story.",
+                "desired_reader_effect": "Curiosity about how the unexpected project components work together.",
+                "post_role": "Introduce the real project behind the fictional story."
+            },
+            "PRD_variables_to_fill_max_10": {
+                "narrative_sequence": "Contradiction hook, experiment pillars, fictional story, build-in-public method, deconstruction premise, AI-powered invitation.",
+                "project_story_distinction": "The project is real systems and methods; the story is fictional and dramatized.",
+                "content_strategy": "Prioritize the project audience while leaving the story audience a clear entry point.",
+                "cta_strategy": "Use a general invitation to follow the project; introduce the AI-powered subscription concept in a later post."
+            },
+            "specs_to_fill_max_10": {
+                "opening_requirement": "Open by saying the experiment is about burnout, then immediately overturn that expectation.",
+                "format_requirement": "Use an author's-notes or behind-the-scenes project-introduction frame.",
+                "complexity_requirement": "Do not explain every format or system in the first post; let later posts demonstrate them.",
+                "curiosity_requirement": "Leave the combination of storytelling, code, JSON, AI and media open enough to invite exploration."
+            },
+            "release_dependencies_to_fill_max_10": {
+                "closing_invitation": "Use a simple, low-pressure invitation to follow the project; defer the AI-powered subscription mechanism to a later post.",
+                "project_story_labels": "Make clear which claims describe the real project and which describe the fictional story."
+            },
+            "risks_to_fill_max_10": {
+                "audience_confusion": "Readers may confuse the real BURNOUT project with its fictional story.",
+                "complexity_overload": "The cross-functional combination may sound too complicated before the reader sees examples.",
+                "burnout_claim_confusion": "Readers may interpret the story's burnout premise as a general claim made by the project."
+            }
+        },
+        "final_brief_inference_after_human_confirmation": {
+            "story_of_the_post": "George Kary introduces BURNOUT as a real, cross-functional project for building a fictional story from a backpacking experience. The project combines creative practice, systems, technology and psychological exploration while deliberately refusing to explain everything at once.",
+            "summary": "Burnout Begins is the beginning of a real project making a fictional story. It invites readers to watch how unexpected systems, methods and creative disciplines combine.",
+            "central_curiosity_theme": "Why call this project BURNOUT if it is not simply about burnout?",
+            "elements": {
+                "primary_audience": "People interested in following cross-functional projects built in public.",
+                "secondary_audience": "Future readers interested in the fictional drama, biography and psychology story.",
+                "post_role": "A behind-the-scenes author's note introducing the BURNOUT project.",
+                "opening": "An experiment about burnout, immediately reframed as something that is not simply about burnout.",
+                "narrative_sequence": [
+                    "Contradiction hook",
+                    "Loose introduction to the experiment's areas",
+                    "Fictional story context",
+                    "Build-in-public method",
+                    "Construction-as-deconstruction idea",
+                    "General invitation to follow the project"
+                ],
+                "desired_reader_effect": "Curiosity about how the unexpected project components work together, rather than a neat definition of burnout.",
+                "complexity_rule": "Introduce the project loosely and let later posts demonstrate the details.",
+                "closing": "End with a simple, low-pressure invitation to follow the project; defer the AI-powered subscription concept to a later post."
+            },
+            "most_important_distinction": "The project is real-life systems, methods and storytelling practice; the story is fictional and dramatized."
+        }
+    }    
+}

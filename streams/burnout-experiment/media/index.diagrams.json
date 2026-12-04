@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "summary": "Index of available media of diagrams for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "30": {
+                "filetype": "png",
+                "caption_max_240_chars": "Flowchart showing Burnout's high-level user journey from entry channels to posts and ChatGPT.",
+                "depiction_max_240_chars": "A black-and-white flowchart maps inbound and outbound channels to a post, then ChatGPT, with Project and Story content grouped beneath the post.",
+                "alt_max_140_chars": "Flowchart maps Burnout's channels to a post and then ChatGPT.",
+                "associated_posts": [
+                    "2026-08-22-digitising-burnouts-experience"
+                ]
+            },
+            "31": {
+                "filetype": "png",
+                "caption_max_240_chars": "Flowchart showing the intended Substack post experience.",
+                "depiction_max_240_chars": "A black-and-white flowchart traces a user from landing on a post through audio, video, image, reading, links, project information, and ChatGPT; three interface examples appear below.",
+                "alt_max_140_chars": "Flowchart of a Substack post journey with audio, video, links, and ChatGPT.",
+                "associated_posts": [
+                    "2026-08-22-digitising-burnouts-experience"
+                ]
+            },
+            "41": {
+                "filetype": "png",
+                "caption_max_240_chars": "Flowchart mapping Burnout's content distribution across posts and videos in three cycles.",
+                "depiction_max_240_chars": "A black-and-white diagram uses two horizontal timelines for Posts and Videos. Three cycles connect AI context, video summaries, short-form cuts, commentary, a podcast, teasers, trailers, and chapter intros.",
+                "alt_max_140_chars": "Flowchart showing Burnout posts and videos across three cycles with connected content types.",
+                "associated_posts": [
+                    "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct"
+                ]
+            },
+            "225": {
+                "filetype": "png",
+                "caption_max_240_chars": "Content Calendar diagram mapping Burnout posts across days, formats, and platforms.",
+                "depiction_max_240_chars": "A black weekly timeline lists Monday through Sunday content, linking videos, posts, chapters, and short-form variations to YouTube, Substack, Instagram, TikTok, and social accounts.",
+                "alt_max_140_chars": "Weekly content calendar linking Burnout posts to video, newsletter, and social platforms.",
+                "associated_posts": [
+                    "2026-10-14-burnouts-content-calendar"
+                ]
+            }
+        }
+    }
+}

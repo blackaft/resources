@@ -1,0 +1,160 @@
+{
+    "meta": {
+        "summary": "Channel-specific refinement guidance for Burnout Begins",
+        "source_post": "2026-05-17-burnout-begins",
+        "source_file": "content.json",
+        "generation_rule": "Keep original excerpts exact. Generate only revision directions, purposes and reasoning. Do not write final channel copy.",
+        "requested_outputs": {
+            "threads": 2,
+            "linkedin": 1
+        },
+        "channel_registry": {
+            "threads": {
+                "status": "registered",
+                "url": "https://www.threads.com/@georgekary_",
+                "channel_context": "George Kary's behind-the-scenes account for notes on functions, disciplines and elements used in the story and project."
+            },
+            "linkedin": {
+                "status": "requested_but_not_registered",
+                "url": null,
+                "note": "LinkedIn was requested for this test but is not present in data/about/channels.json."
+            }
+        }
+    },
+    "data": {
+        "threads": [
+            {
+                "meta": {
+                    "distribution_id": "threads-001",
+                    "sequence": 1,
+                    "narrative_role": "project_premise_and_opening",
+                    "source_location": "Introductory paragraph group > items 1-3"
+                },
+                "original_content": {
+                    "sections": [
+                        {
+                            "heading": false,
+                            "elements": [
+                                {
+                                    "type": "paragraphs",
+                                    "items": [
+                                        "BURNOUT is an experimental series created by George Kary, born out of a passion for tackling multi-disciplinary and cross-functional projects. The purpose of the series is to explore:",
+                                        "- Cinematography and storytelling. Techniques and principles, writing itself, lighting, editing, photography - you name it.",
+                                        "Long-form content and short-form format. Also fiddling with the rising trends of micro-learning and micro-drama."
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "refinement_suggestions": [
+                    {
+                        "suggestion_id": "threads-001-suggestion-001",
+                        "revision_direction": "Reframe the excerpt in George Kary's first-person voice and make the personal experiment the subject.",
+                        "purpose": "Make the post feel like a personal note from the account owner rather than a description of a publication.",
+                        "reasoning": "The Threads channel is George Kary's behind-the-scenes account, while the current excerpt speaks about BURNOUT in third person."
+                    },
+                    {
+                        "suggestion_id": "threads-001-suggestion-002",
+                        "revision_direction": "Select one concrete discipline or experiment from the excerpt instead of presenting the whole list at once.",
+                        "purpose": "Give the personal post one clear point of entry while preserving the wider project context for later posts.",
+                        "reasoning": "The current excerpt reads like broad project metadata and may be too expansive for one Threads post."
+                    }
+                ],
+                "human_decision": "",
+                "status": "pending"
+            },
+            {
+                "meta": {
+                    "distribution_id": "threads-002",
+                    "sequence": 2,
+                    "narrative_role": "story_premise_and_psychological_conflict",
+                    "source_location": "Story > paragraphs > items 1-2; Story > blockquote > items 1-2"
+                },
+                "original_content": {
+                    "sections": [
+                        {
+                            "heading": "Story",
+                            "elements": [
+                                {
+                                    "type": "paragraphs",
+                                    "items": [
+                                        "The story is based on George’s own 3-month backpacking trip across Greece and Italy, back in 2025, when he decided to double-down on his new direction.",
+                                        "It’s, of course, over-dramatised to help achieve his exploration goals."
+                                    ]
+                                },
+                                {
+                                    "type": "blockquote",
+                                    "items": [
+                                        "The Ego reminisces about the trip, as proof that it fixed burnout, once again taking charge of what was, up to that point, a fractured identity.",
+                                        "However, the Id and the Superego remain misaligned with the Ego’s self-rationalisations. As the Ego peels layer after layer to prove its victory, the full-fledged civil war surfaces between the 3 sides; an inner turmoil that no amount of analysis, travel or even emotional retrospection can resolve."
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "refinement_suggestions": [
+                    {
+                        "suggestion_id": "threads-002-suggestion-001",
+                        "revision_direction": "Reframe the excerpt as a personal behind-the-scenes observation and foreground the tension between travel and identity.",
+                        "purpose": "Make the story premise feel like George Kary is sharing an experiment in progress rather than publishing a synopsis.",
+                        "reasoning": "Threads is intended for informal notes from George Kary, while this excerpt currently reads like formal story documentation."
+                    },
+                    {
+                        "suggestion_id": "threads-002-suggestion-002",
+                        "revision_direction": "Use the backpacking premise as the entry point and reserve the full Ego, Id and Superego conflict for a later post or continuation.",
+                        "purpose": "Preserve the narrative arc across multiple Threads posts and avoid explaining the entire story at once.",
+                        "reasoning": "The excerpt contains both the story setup and its major psychological conflict, leaving little unresolved for a short-form sequence."
+                    }
+                ],
+                "human_decision": "",
+                "status": "pending"
+            }
+        ],
+        "linkedin": [
+            {
+                "meta": {
+                    "distribution_id": "linkedin-001",
+                    "sequence": 1,
+                    "narrative_role": "project_method_and_professional_upskilling",
+                    "source_location": "Project > paragraph group > items 1-4"
+                },
+                "original_content": {
+                    "sections": [
+                        {
+                            "heading": "Project",
+                            "elements": [
+                                {
+                                    "type": "paragraphs",
+                                    "items": [
+                                        "The entire attempt, spanning from September 2025 to summer of 2026, led to leveraging all these learnings into a professional offering, as part of the human-heavy element of handling launches, pivots and AI adoption.",
+                                        "Across that period, multiple rounds of tests and iterations took place, including post-mortem analysis of social media metrics.",
+                                        "AI was heavily leveraged for augmenting research, testing and compiling a unified context for production. No content was generated by AI, in alignment with the human-for-humans principle.",
+                                        "So, all the theory and practice that went into creating, testing and finally launching the series, was, in essence, about rapid up-skilling."
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "refinement_suggestions": [
+                    {
+                        "suggestion_id": "linkedin-001-suggestion-001",
+                        "revision_direction": "Reframe the excerpt around George Kary's cross-functional delivery, launch, pivot and AI-adoption learning.",
+                        "purpose": "Make the project relevant to a professional LinkedIn audience without changing the source claims.",
+                        "reasoning": "The current excerpt contains professional relevance, but presents it as series context rather than a lesson from George Kary's work."
+                    },
+                    {
+                        "suggestion_id": "linkedin-001-suggestion-002",
+                        "revision_direction": "Separate the professional upskilling excerpt from the human-for-humans AI excerpt and let the human choose which angle leads.",
+                        "purpose": "Give the LinkedIn post one clear professional focus instead of combining every project dimension.",
+                        "reasoning": "The current source block covers launches, social metrics, AI research, production context and upskilling in one sequence."
+                    }
+                ],
+                "human_decision": "",
+                "status": "pending"
+            }
+        ]
+    }
+}

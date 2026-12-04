@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 14,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s getting ready to enter the realm of multimedia, with its upcoming build-up phase. After experimenting with both the project and the story for almost a year, it would be an understatement to say it’s now all about “going all in”. You can probably sense the project is not holding back just by looking at the featured image of this post.",
+                            "It’s a concept composition meant to achieve one thing: make the Ego, the story’s protagonist, as absurd and on your face as possible.",
+                            "So, what are we looking at, moving forward?"
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Video",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Video is this phase’s biggest new feature.",
+                            "Adding the “listen to post” audio feature a bit back quickly progressed to “audio snippets”, seeing as the biggest challenge in both practising American English and audio mixing was with unscripted speech. Instead of reading entire posts, they now contain raw thoughts at various parts of a post, recorded on the spot.",
+                            "Conveniently, these were easily turned into scripts for extra videos.",
+                            "Just like the addition of audio, the release of video will initially focus around content on the project: a video summary for posts on Substack, a couple of variations based on those audio snippets and a set of template hooks, allowing the project to kickstart its parallel content funnels on social media, opening the stage for the release of the story’s mood setting videos, as well.",
+                            "The “listen to the post” feature will remain, but will instead turn into a podcast series to begin rollout after the release of all chapters on Substack."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Logo",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "While finalising the logo sequence for the mood setting videos, the project stumbled upon some limitations. The logo needed to decrease the space between letters to properly display what’s in them (this technique is called masking; it’s a foundational component for the logo’s sequence on videos).",
+                            "Likewise, the line around BURN and beneath OUT needed noticeably more stroke to achieve the intended effect with masking.",
+                            "And, of course, it was an opportunity to address previously observed inconsistencies with graphic design."
+                        ]
+                    },
+                    {
+                        "key": 15,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Next up",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "So, considering we now have audio snippets, a clear logo sequence and videos in the project’s arsenal, what’s on the content menu?",
+                            "First, wrapping up the remaining bits of commentary on the story.",
+                            "Meeting the characters (Id, Ego, Superego) and how Freud’s thesis plays out as a dramatic “battlefield” for the story, the locations and their impact on the book’s chapters, a quick foreword on the symbolism and sequence of the logo and, finally, closing the making-of loop with a final picture on the project’s intended overall experience for audiences (meant to be served as a launch manifest), an update on the release of the chapters and the book’s artwork (incl. covers) and a quick behind-the-scenes glimpse on storytelling, audiovisual formats and the distribution of context for AI.",
+                            "Then, the spotlight turns on the story itself, with the release of the prologue, the Ego-centric teasers and the trailers for all three parts.",
+                            "Act 3 - releasing the story - immediately following that last bit."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

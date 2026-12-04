@@ -1,0 +1,486 @@
+{
+    "meta": {
+        "summary": "Index of available media of covers for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "0": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout cover showing a close-up of a man holding a round black object.",
+                "depiction_max_240_chars": "A dark close-up portrait of a man in a black sweater holding a round black object, with a bookcase behind him and navigation labels across the top.",
+                "alt_max_140_chars": "Close-up of a man holding a round black object in a dark room.",
+                "associated_posts": [
+                    "2026-05-17-burnout-begins"
+                ]
+            },
+            "1": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man seated in a lit studio.",
+                "depiction_max_240_chars": "A man in a black sweater sits centered in a chair, holding a white fan at left; blue and red lights illuminate shelves and a brick wall. Text reads “Behind the Scenes.”",
+                "alt_max_140_chars": "Man seated in a dark studio with blue and red lighting.",
+                "associated_posts": [
+                    "2026-05-17-planning-burnouts-bts"
+                ]
+            },
+            "2": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover with a close-up of a man beside a white fan.",
+                "depiction_max_240_chars": "A close-up of a man in a black sweater looking to the side, with one hand raised and a white fan at right; blue and warm lights fill the room. Text reads “Behind the Scenes.”",
+                "alt_max_140_chars": "Close-up of a man beside a white fan in a dim, blue-lit room.",
+                "associated_posts": [
+                    "2026-05-19-crafting-burnouts-stance"
+                ]
+            },
+            "3": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes cover showing a man gesturing while holding a globe.",
+                "depiction_max_240_chars": "A close-up of a man in a black sweater raising one hand and holding a blue globe, seated before a dim studio with blue and warm lighting. Text reads “Author's Notes.”",
+                "alt_max_140_chars": "Man gestures with one hand while holding a blue globe indoors.",
+                "associated_posts": [
+                    "2026-05-26-burnouts-characters"
+                ]
+            },
+            "4": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout cover with a man raising one finger and holding a round black object.",
+                "depiction_max_240_chars": "A close-up of a man in a black sweater raises one index finger while holding a round black object with a brown strap. A dark bookcase and studio lights sit behind him.",
+                "alt_max_140_chars": "Man raises one finger while holding a round black object in a dark room.",
+                "associated_posts": [
+                    "2026-07-19-burnout-is-delayed"
+                ]
+            },
+            "5": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes cover showing a man in profile with a globe near his hands.",
+                "depiction_max_240_chars": "A man in a black sweater sits in profile with his fingers near his mouth while holding a globe. Shelves glow blue and amber, with a red light in the background. Text reads “Author's Notes.”",
+                "alt_max_140_chars": "Profile view of a man holding a globe in a dimly lit room.",
+                "associated_posts": [
+                    "2026-07-22-burnouts-story-construct"
+                ]
+            },
+            "6": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a close-up of a man with a white fan at the edge.",
+                "depiction_max_240_chars": "A close-up of a man with a concerned expression, wearing a black sweater and earring; a white fan is partly visible at lower left, with blue and warm studio lights behind him.",
+                "alt_max_140_chars": "Close-up of a man looking sideways beside a white fan.",
+                "associated_posts": [
+                    "2026-07-24-augmenting-burnout-with-ai"
+                ]
+            },
+            "7": {
+                "filetype": "png",
+                "caption_max_240_chars": "Features cover showing a laptop and monitor displaying the Burnout Series project.",
+                "depiction_max_240_chars": "A laptop on a desk displays a Burnout Series webpage, while a large monitor shows a design workspace. A bright softbox is visible above the dim workstation. Text reads “Features.”",
+                "alt_max_140_chars": "Laptop and monitor displaying a Burnout Series page and design workspace.",
+                "associated_posts": [
+                    "2026-07-24-github-now-available"
+                ]
+            },
+            "8": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man looking aside beside a white fan.",
+                "depiction_max_240_chars": "A close-up of a man in a black sweater looking left, with a white fan-like object in the foreground. A blue-lit shelf and red accent light appear behind him. Text reads “Behind the Scenes.”",
+                "alt_max_140_chars": "Man looks sideways beside a white fan in a dim, colorful room.",
+                "associated_posts": [
+                    "2026-07-26-planning-burnouts-phases"
+                ]
+            },
+            "9": {
+                "filetype": "png",
+                "caption_max_240_chars": "Features cover showing a laptop with a Burnout page and a monitor with a design workspace.",
+                "depiction_max_240_chars": "A dim desk scene shows a laptop displaying a Burnout page and a monitor showing a design interface. Part of a person raises an index finger at left beneath a softbox. Text reads “Features.”",
+                "alt_max_140_chars": "Laptop and monitor show a Burnout page and design workspace.",
+                "associated_posts": [
+                    "2026-07-28-audio-now-available"
+                ]
+            },
+            "10": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes cover showing a man with a globe and raised finger.",
+                "depiction_max_240_chars": "A man in a black sweater faces the camera, holding a blue globe at left and raising one finger at right. Blue, amber, and red lighting fill the studio. Text reads “Author's Notes.”",
+                "alt_max_140_chars": "Man holds a globe and raises one finger in a dim studio.",
+                "associated_posts": [
+                    "2026-07-29-you-got-burnout-wrong"
+                ]
+            },
+            "11": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man holding a white fan close to the camera.",
+                "depiction_max_240_chars": "A close-up of a man with two fingers near his face, while a white fan fills the foreground. Blue and warm lights illuminate the room. Text reads “Behind the Scenes.”",
+                "alt_max_140_chars": "Man holds a white fan close to the camera in a dim studio.",
+                "associated_posts": [
+                    "2026-08-05-spreading-burnout"
+                ]
+            },
+            "14": {
+                "filetype": "png",
+                "caption_max_240_chars": "Cover image for “Behind the Scenes,” showing a person holding a white device in a dim, blue-and-red-lit room.",
+                "depiction_max_240_chars": "A close-up portrait fills the frame; a white handheld device is held toward the camera, with “Behind the Scenes” and section labels overlaid.",
+                "alt_max_140_chars": "Close-up of a person holding a white device, titled “Behind the Scenes.”",
+                "associated_posts": [
+                    "2026-08-08-making-burnout-audiovisual"
+                ]
+            },
+            "16": {
+                "filetype": "png",
+                "caption_max_240_chars": "Cover image for “Paused,” showing a person facing the camera with both hands raised in a dim studio.",
+                "depiction_max_240_chars": "A close-up portrait is centered against a dark room; both blurred hands are raised at the sides, with “Paused” and Burnout navigation text overlaid.",
+                "alt_max_140_chars": "Portrait of a person with both hands raised, titled “Paused.”",
+                "associated_posts": [
+                    "2026-08-12-manage-your-burnout"
+                ]
+            },
+            "18": {
+                "filetype": "png",
+                "caption_max_240_chars": "Cover image for “Behind the Scenes,” showing a person holding a white device close to the camera.",
+                "depiction_max_240_chars": "A close-up portrait in a dim studio shows a white handheld device in the foreground and the title “Behind the Scenes” across the lower center.",
+                "alt_max_140_chars": "Person holding a white device in a “Behind the Scenes” cover image.",
+                "associated_posts": [
+                    "2026-08-16-cleaning-up-burnouts-mess"
+                ]
+            },
+            "21": {
+                "filetype": "png",
+                "caption_max_240_chars": "Cover image for “Content,” showing a person holding a small white quadcopter and a blue globe.",
+                "depiction_max_240_chars": "A close-up portrait shows a person holding a small white quadcopter in one hand and a blue globe in the other; “Content” is overlaid near the bottom.",
+                "alt_max_140_chars": "Person holding a small white drone and blue globe in a “Content” cover image.",
+                "associated_posts": [
+                    "2026-08-17-1-new-5-scheduled-memories-id-and-the-mess"
+                ]
+            },
+            "22": {
+                "filetype": "png",
+                "caption_max_240_chars": "Cover image for “Author’s Notes,” showing a person holding a blue globe in a dim studio.",
+                "depiction_max_240_chars": "A close-up portrait is partly obscured by a blue globe in the foreground; blue and red lights illuminate the dark room, with “Author’s Notes” overlaid.",
+                "alt_max_140_chars": "Close-up portrait behind a blue globe, titled “Author’s Notes.”",
+                "associated_posts": [
+                    "2026-08-18-odyssey-of-burnout"
+                ]
+            },
+            "25": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes cover showing a man holding a blue globe.",
+                "depiction_max_240_chars": "A close-up of a man in a dark room raises one finger to his lips while holding a blue globe; labels for Video Summary, Audio Thoughts, Mockups, and Flowcharts appear above.",
+                "alt_max_140_chars": "Man holds a blue globe and raises one finger in an Author's Notes cover.",
+                "associated_posts": [
+                    "2026-08-20-burnouts-memories-are-lies"
+                ]
+            },
+            "29": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man beside a white quadcopter.",
+                "depiction_max_240_chars": "A close-up of a man in a dark room looks downward while a white quadcopter fills the lower right; blue and red lighting and Burnout navigation labels surround him.",
+                "alt_max_140_chars": "Man looking down beside a white quadcopter in a Behind the Scenes cover.",
+                "associated_posts": [
+                    "2026-08-22-digitising-burnouts-experience"
+                ]
+            },
+            "33": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes cover showing a close-up portrait under blue and red light.",
+                "depiction_max_240_chars": "A close-up portrait of a beanie-wearing person with eyes closed fills the frame under blue and red lighting; navigation labels and the Author's Notes title are overlaid.",
+                "alt_max_140_chars": "Close-up of a person with eyes closed under blue and red light.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "39": {
+                "filetype": "png",
+                "caption_max_240_chars": "Content cover showing a man holding a small white quadcopter and a blue globe in a dark studio.",
+                "depiction_max_240_chars": "A close-up man holds a small white quadcopter above his head and a blue globe near the lower left. Burnout navigation labels and the title “Content” overlay the dark studio scene.",
+                "alt_max_140_chars": "Man holds a small white quadcopter and blue globe in a dark studio cover titled “Content.”",
+                "associated_posts": [
+                    "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct"
+                ]
+            },
+            "42": {
+                "filetype": "png",
+                "caption_max_240_chars": "Paused cover showing a close-up man holding a cup near his mouth in a dark studio.",
+                "depiction_max_240_chars": "A close-up of a man in a dark sweater leans toward a cup held at the bottom right. Burnout navigation labels and the title “Paused” appear over a dim, warm-toned room.",
+                "alt_max_140_chars": "Close-up man holds a cup near his mouth in a dim studio cover titled “Paused.”",
+                "associated_posts": [
+                    "2026-09-06-back-from-your-burnout"
+                ]
+            },
+            "45": {
+                "filetype": "png",
+                "caption_max_240_chars": "Features cover showing a laptop and monitor displaying the Burnout project and design workspace.",
+                "depiction_max_240_chars": "A dim workstation includes a laptop showing Burnout portraits and a large monitor displaying a design interface. A raised hand and bright window appear at left; “Features” overlays the scene.",
+                "alt_max_140_chars": "Laptop and monitor display Burnout work in a dim workstation cover titled “Features.”",
+                "associated_posts": [
+                    "2026-09-12-mockups-now-available"
+                ]
+            },
+            "47": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man holding a small white quadcopter in a studio.",
+                "depiction_max_240_chars": "A man in a black sweater sits before a lit shelf and brick wall, holding a small white quadcopter at left and gesturing with his other hand. Burnout navigation and “Behind the Scenes” overlay the image.",
+                "alt_max_140_chars": "Man holds a small white quadcopter and gestures in a blue- and red-lit studio.",
+                "associated_posts": [
+                    "2026-09-14-releasing-burnout-jointly"
+                ]
+            },
+            "48": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man holding a large white quadcopter.",
+                "depiction_max_240_chars": "A close-up man holds a large white quadcopter in the foreground against a dark, blue- and red-lit studio. Navigation labels and the title \"Behind the Scenes\" overlay the image.",
+                "alt_max_140_chars": "Man holds a large white quadcopter in a dark studio cover titled \"Behind the Scenes.\"",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "59": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a close-up of a man beside a white quadcopter.",
+                "depiction_max_240_chars": "A close-up portrait of a man fills the frame beside a white quadcopter at left, with blue and warm studio lighting. Navigation labels and \"Behind the Scenes\" overlay the image.",
+                "alt_max_140_chars": "Close-up man beside a white quadcopter in a Behind the Scenes cover.",
+                "associated_posts": [
+                    "2026-09-17-scripting-burnouts-welcome"
+                ]
+            },
+            "60": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a close-up of a man holding a white handheld fan.",
+                "depiction_max_240_chars": "A close-up portrait of a man holding a white handheld fan in front of a dim studio. Blue, amber, and red lighting frame the image, with navigation labels across the top.",
+                "alt_max_140_chars": "Close-up of a man holding a white handheld fan in a dim, colorful studio.",
+                "associated_posts": [
+                    "2026-09-17-structuring-burnouts-posts"
+                ]
+            },
+            "61": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a man seated with a white handheld fan.",
+                "depiction_max_240_chars": "A man in a black sweater sits in a studio holding a white handheld fan, with one hand raised. A lit shelf, brick wall, and blue and red accent lights appear behind him.",
+                "alt_max_140_chars": "Man seated in a dim studio holds a white handheld fan and raises one hand.",
+                "associated_posts": [
+                    "2026-09-18-reviewing-burnouts-content"
+                ]
+            },
+            "65": {
+                "filetype": "png",
+                "caption_max_240_chars": "Features cover showing a laptop and monitor displaying Burnout’s website and creative work.",
+                "depiction_max_240_chars": "A dim workstation shows an open laptop with a Burnout webpage and a large monitor displaying a design workspace. The cover title reads “Features.”",
+                "alt_max_140_chars": "Laptop and monitor display Burnout’s website and a design workspace.",
+                "associated_posts": [
+                    "2026-09-22-covers-now-updated"
+                ]
+            },
+            "70": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a close-up of a man beside a white handheld fan.",
+                "depiction_max_240_chars": "A close-up of a man looks toward the camera with two fingers near his face while a white handheld fan fills the left foreground. Blue and warm studio lights glow behind him.",
+                "alt_max_140_chars": "Close-up of a man beside a white handheld fan in a dim studio.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "80": {
+                "filetype": "png",
+                "caption_max_240_chars": "Content title card showing a man with a globe and quadcopter.",
+                "depiction_max_240_chars": "A close-up man looks toward the camera while a blue globe and white quadcopter fill the lower right; the handwritten Content title overlays a dark studio scene.",
+                "alt_max_140_chars": "Content card with a man's face, blue globe and white quadcopter.",
+                "associated_posts": [
+                    "2026-09-23-7-new-7-scheduled-production-revamp-and-the-moral-judge"
+                ]
+            },
+            "83": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Notes title card with a bearded man.",
+                "depiction_max_240_chars": "A close-up bearded man with closed eyes is lit against a red-and-black background; navigation labels sit at the top and Author's Notes overlays the lower image.",
+                "alt_max_140_chars": "Author's Notes title card with a bearded man and closed eyes.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "90": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout cover featuring a hand-held phone displaying a Substack analytics page, with a blurred face behind it.",
+                "depiction_max_240_chars": "A dark promotional cover shows a smartphone with “burnoutseries.substack.com,” “Overview,” “90 days,” 21 subscriptions and 10.8K views; a blurred person sits behind it.",
+                "alt_max_140_chars": "Dark cover with a phone showing Substack analytics and a blurred face in the background.",
+                "associated_posts": [
+                    "2026-09-28-10k-on-substack"
+                ]
+            },
+            "91": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals cover showing a green-tinted seated person on a couch with audio, play, laptop and flowchart icons.",
+                "depiction_max_240_chars": "A dark green overlay covers a seated person on a sofa. Centered white text reads “Audiovisuals,” with a signature and Burnout logo below.",
+                "alt_max_140_chars": "Green-tinted cover with a seated person on a couch and the title “Audiovisuals.”",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "98": {
+                "filetype": "png",
+                "caption_max_240_chars": "Changelog cover showing a man seated at a desk under a purple overlay.",
+                "depiction_max_240_chars": "A purple-tinted photo shows a man in profile at a desk with a laptop and headphones. White text reads Changelog and Studio, with Burnout branding below.",
+                "alt_max_140_chars": "Purple-tinted cover showing a man at a desk, titled Changelog.",
+                "associated_posts": [
+                    "2026-10-09-changelog-migration"
+                ]
+            },
+            "99": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals cover showing a backpacked person beside a waterfront under a green overlay.",
+                "depiction_max_240_chars": "A green-tinted photo shows a person from behind wearing a backpack on a waterfront promenade. Audio, play, laptop, and sharing icons appear above the Audiovisuals title.",
+                "alt_max_140_chars": "Green-tinted cover showing a backpacked person on a waterfront promenade, titled Audiovisuals.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "119": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals cover showing a green-tinted man seated behind a microphone with playback and media icons.",
+                "depiction_max_240_chars": "A dark green overlay covers a man seated behind a large microphone in a studio. White waveform, play, laptop, and flowchart icons appear above the title \"Audiovisuals\"; \"Studio\" and Burnout branding appear below.",
+                "alt_max_140_chars": "Green-tinted Audiovisuals cover with a man behind a microphone and media icons.",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "125": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals cover showing a seated person outdoors beneath a green tint.",
+                "depiction_max_240_chars": "A green-tinted outdoor image shows a person in dark clothing seated in profile with arms crossed before trees and a distant building. White waveform, play, laptop, and share icons sit above \"Audiovisuals\" and Studio branding.",
+                "alt_max_140_chars": "Green-tinted cover of a seated person outdoors titled \"Audiovisuals.\"",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "158": {
+                "filetype": "png",
+                "caption_max_240_chars": "Changelog Studio cover for the Burnout experiment, with a purple-tinted globe and a circular checkmark icon.",
+                "depiction_max_240_chars": "A purple title card reads \"Changelog Studio\" over a close-up of a person behind a globe; a circular checkmark icon appears above, with Burn Out branding below.",
+                "alt_max_140_chars": "Purple Changelog Studio title card with a globe and circular checkmark icon.",
+                "associated_posts": [
+                    "2026-10-09-intro-and-prologue-drafts"
+                ]
+            },
+            "159": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals Studio cover for the Burnout experiment, showing a green-tinted recording workspace.",
+                "depiction_max_240_chars": "A green title card reads \"Audiovisuals\" over an office chair, potted plant, and studio equipment; waveform, play, laptop, and linked-device icons appear above.",
+                "alt_max_140_chars": "Green Audiovisuals title card over a studio chair and potted plant.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "168": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out audiovisuals cover with a green-tinted close-up portrait and play, waveform, laptop, and branching icons.",
+                "depiction_max_240_chars": "A green-tinted close-up face fills the background. White icons sit above the words \"Audiovisuals Studio,\" with experiment and Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Green-tinted close-up portrait on a Burn Out audiovisuals cover.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "191": {
+                "filetype": "png",
+                "caption_max_240_chars": "Changelog cover with purple-tinted portraits, a circular checkmark icon, and the Burn Out title.",
+                "depiction_max_240_chars": "A purple-tinted collage shows a close-up face, glasses, and a blue globe behind a white circular checkmark icon. White text reads \"Changelog\" and \"Studio,\" with the Burn Out logo below.",
+                "alt_max_140_chars": "Purple Changelog cover with portraits, a checkmark icon, and the Burn Out logo.",
+                "associated_posts": [
+                    "2026-10-09-snapshot-of-substacks-about-page"
+                ]
+            },
+            "193": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals cover with a green-tinted close-up portrait and a globe.",
+                "depiction_max_240_chars": "A green-tinted close-up of a person beside a microphone and blue globe; audio, play, laptop, and flowchart icons appear above the title “Audiovisuals.”",
+                "alt_max_140_chars": "Green-tinted portrait beside a microphone and globe, labeled Audiovisuals.",
+                "associated_posts": [
+                    "2026-10-09-teaser-graphics-for-video-summaries-on-substack"
+                ]
+            },
+            "196": {
+                "filetype": "png",
+                "caption_max_240_chars": "Scripting cover showing a person speaking into a microphone.",
+                "depiction_max_240_chars": "An orange-tinted close-up shows a person wearing glasses and speaking into a handheld microphone; the centered title reads “Scripting.”",
+                "alt_max_140_chars": "Orange-tinted close-up of a person speaking into a microphone.",
+                "associated_posts": [
+                    "2026-10-10-about-the-project"
+                ]
+            },
+            "198": {
+                "filetype": "png",
+                "caption_max_240_chars": "Changelog cover with a purple-tinted portrait beside a microphone.",
+                "depiction_max_240_chars": "A purple-tinted close-up shows a person in a white shirt beside a microphone in a studio; a circular checkmark icon and the title “Changelog” are centered.",
+                "alt_max_140_chars": "Purple-tinted portrait beside a microphone, labeled Changelog.",
+                "associated_posts": [
+                    "2026-10-10-sitemap-updates"
+                ]
+            },
+            "199": {
+                "filetype": "png",
+                "caption_max_240_chars": "Content cover showing a person holding a circular microphone frame and a globe.",
+                "depiction_max_240_chars": "A close-up person holds a circular microphone frame above their forehead while a blue globe fills the lower right; top labels reference video summaries, audio thoughts, mockups, and flowcharts.",
+                "alt_max_140_chars": "Close-up of a person holding a microphone frame with a globe at lower right.",
+                "associated_posts": [
+                    "2026-10-11-16-new-10-scheduled-superego-studio-and-10k"
+                ]
+            },
+            "202": {
+                "filetype": "png",
+                "caption_max_240_chars": "Scripting cover showing a person writing while holding eyeglasses.",
+                "depiction_max_240_chars": "An orange-tinted close-up shows a person writing in a notebook while holding eyeglasses; a pen icon and the centered title “Scripting” overlay the image.",
+                "alt_max_140_chars": "Orange-tinted close-up of a person writing while holding eyeglasses.",
+                "associated_posts": [
+                    "2026-10-11-snapshot-of-the-creators-page"
+                ]
+            },
+            "205": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Author’s Notes cover showing a close-up portrait of a person pressing both temples beside a blue globe.",
+                "depiction_max_240_chars": "A dark studio cover shows a close-up person with eyes closed and fingers at both temples, holding a blue globe at right. Top labels read Video Summary, Audio Thoughts, Mockups, and Flowcharts; “Author’s Notes” appears below.",
+                "alt_max_140_chars": "Close-up person pressing both temples while holding a blue globe on a dark Burn Out cover.",
+                "associated_posts": [
+                    "2026-10-12-symbolism-of-burnouts-logo"
+                ]
+            },
+            "210": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals Studio cover with a green-tinted portrait and media icons.",
+                "depiction_max_240_chars": "A green-tinted cover shows a close-up person in sunglasses and a white shirt. Waveform, play, laptop, and branching icons sit above “Audiovisuals,” with Studio and Burn Out branding below.",
+                "alt_max_140_chars": "Green-tinted Audiovisuals Studio cover with a close-up portrait and media icons.",
+                "associated_posts": [
+                    "2026-10-13-covers-for-youtube-playlists"
+                ]
+            },
+            "222": {
+                "filetype": "png",
+                "caption_max_240_chars": "Behind the Scenes cover showing a close-up of a man holding a white fan.",
+                "depiction_max_240_chars": "A close-up man fills the frame in a dim studio, holding a white fan at left; blue and red lights glow behind him. Navigation labels and “Behind the Scenes” overlay the image.",
+                "alt_max_140_chars": "Close-up of a man holding a white fan in a dim, blue-and-red-lit studio.",
+                "associated_posts": [
+                    "2026-10-13-producing-burnouts-theme-videos"
+                ]
+            },
+            "224": {
+                "filetype": "png",
+                "caption_max_240_chars": "Project cover showing a man pointing toward a wristwatch in a dim studio.",
+                "depiction_max_240_chars": "A close-up man points toward a wristwatch on his raised wrist; the dark studio background carries navigation labels and the handwritten title “Project.”",
+                "alt_max_140_chars": "Man points to a wristwatch in a dim studio.",
+                "associated_posts": [
+                    "2026-10-14-burnouts-content-calendar"
+                ]
+            },
+            "229": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Behind the Scenes cover with a close-up of a man in a dim studio.",
+                "depiction_max_240_chars": "A close-up man with a shaved head fills the frame beside a white microphone; blue and red lights glow in the studio. White text reads “Behind the Scenes,” with Burn Out branding below.",
+                "alt_max_140_chars": "Close-up man beside a white microphone in a blue-and-red-lit studio.",
+                "associated_posts": [
+                    "2026-10-14-evolving-burnouts-videos"
+                ]
+            },
+            "230": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Content cover showing a man holding a white fan beside a blue globe.",
+                "depiction_max_240_chars": "A man sits in a dark studio holding a white circular fan and a blue globe; top navigation labels span the image, and script text reads “Content” above Burn Out branding.",
+                "alt_max_140_chars": "Man holding a white fan beside a blue globe on a dark Burn Out cover.",
+                "associated_posts": [
+                    "2026-10-18-6-new-videos-calendar-and-logo"
+                ]
+            }
+        }
+    }
+}

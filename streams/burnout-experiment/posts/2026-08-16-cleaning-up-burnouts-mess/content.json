@@ -1,0 +1,145 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 18,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT started as a project completely lacking equipment, knowledge and expertise. It still does, frankly, but going for a year now since the summer of 2025, the project has come a long way since its conception and early stages of pure, chaotic experimentation by George Kary.",
+                            "It has had intent for a while now.",
+                            "A build-in-public sort of thing: figure out how to launch a multimedia project by combining seemingly unrelated disciplines (re/ Blackaft).",
+                            "Here are five lessons."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "1) Vanity",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The project now knows what to look for when it comes to online impressions and engagement metrics, but the start was rough.",
+                            "You have an idea, you make the content, you ship it, it flops.",
+                            "But then you focus on the wrong things: over-optimising the hook, adding layers of noise to grab attention violently, changing your own content to appease the algorithms and wasting time engaging online with all the wrong pretext.",
+                            "All you need to do is decide which category you fall into: are you looking to sell or are you looking to position yourself?",
+                            "If it’s the latter, you need to optimise for awareness, not conversions."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "2) Storytelling",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It may seem obvious to many - especially to those whose online feeds are bustling with content creators trying to teach you how to create content - but the art of storytelling is at the heart of even the most egregious of clickbait.",
+                            "Hero, conflict, resolution; that’s your necessary baseline. Retention lies in cliffhangers, or, as they’re more commonly known, curiosity loops.",
+                            "If you don’t have these, don’t publish."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "3) Quality",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Well, there’s no pretty way around it: if your audiovisual content sucks - like objectively - it will just fail. Nobody cares about your idea.",
+                            "Learn lighting basics.",
+                            "Learn audio mixing basics.",
+                            "Learn composition basics.",
+                            "And fix them.",
+                            "Don’t excuse yourself with lack of hardware or software - it’s amazing what you can achieve with household items once you hone in a couple of principles. And there’s plenty of free and inexpensive software solutions out there.",
+                            "Please, hold our beer."
+                        ]
+                    },
+                    {
+                        "key": 19,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    },
+                    {
+                        "key": 20,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    }
+                ]
+            },
+            {
+                "heading": "4) Operations",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "This is the most overlooked part of a content creation endeavour - especially for freelancers, solopreneurs and founders of startups - but rightfully so. You just can’t bother with project management, technical aspects, structure and actions that don’t offer an immediate return on investment.",
+                            "But what if you could get a scaffold in place, instead?",
+                            "Circling back to the part about combining seemingly unrelated disciplines for the project, there’s a massive benefit to creating a multi-modal hub that your chaos can revolve around - in this project’s case, it was Substack and the book.",
+                            "It’s just a simple solution that streamlines everything and everyone.",
+                            "But it requires multiple disciplines."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "5) You",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Yes, we have arrived at your ugly mug, your weird voice and your off-putting mannerisms which, unless you’re solely the director of a creative project, you have to get out there one way or the other.",
+                            "But that’s how it feels, doesn’t it?",
+                            "Ugly, weird, off-putting.",
+                            "What you should do instead is learn to approach your face, your voice and your body language like pieces in a composition. Just like when you take a photo of a setting, a video of a scenery or record a concert. These are all technical approaches in terms of composition, lighting, photography, videography, sound design. You must detach your ego’s self-view from its self-worth.",
+                            "Your voice does sound different to others. There are very specific reasons for that. All totally normal.",
+                            "Here’s Andrew Barr to explain:"
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=VYNedlToYhY"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Your face has absolutely nothing to do with how you see yourself in the mirror or on the camera’s preview. Again, there’s a reason.",
+                            "Here’s Jon Bear:"
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=UBuaG1_sA5k"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Your body language is also not awkwardness, it’s your uniqueness. Your mannerism accents your character, which accents your interests - and all of that helps you tell a unique story that can resonate with those who share the traits.",
+                            "That’s accepting yourself in audiovisual formats. You will rip the benefits for a lifetime, not because of content creation, necessarily.",
+                            "Find a completely unrelated goal if you have to; one that requires up-skilling.",
+                            "And pick up a phone, record and publish."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

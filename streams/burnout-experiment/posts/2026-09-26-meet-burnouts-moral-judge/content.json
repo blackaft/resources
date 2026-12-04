@@ -1,0 +1,139 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 83,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT features three characters, one lead and two supporting; one of the supporting is the Superego. Loosely inspired by Freud’s structural model of psychoanalytic theory, the Superego represents the internal moral judge and compass, one that strives for perfection and enacts feelings of accomplishment and guilt, played by Prodromos Aivatidis.",
+                            "Freud’s framework and the characters are dramatised to help create the story’s conflict, which is essentially the battle that takes place in someone’s head.",
+                            "The Superego stands against the Ego, the protagonist in denial, and the Id, who seeks pleasure as the raw instinct."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Exposition",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Ego begins the “interview” on Day 104.",
+                            "All appears well. All feels well. All is well, after three majestic months of backpacking and healing.",
+                            "So it’s time to sit down and enjoy the victory.",
+                            "Being an obsessive analyst, the Ego’s recollection is skewed with absurd certainty, righteousness, arrogance and superiority. It’s one-sided: he vehemently maintains that it’s not even a debate.",
+                            "But his recounting of the journey shows gaps and cracks.",
+                            "Where you’d expect the magnificence of the eternal city of Rome, you get the blistering loneliness of solo travel. But even that is reframed in agility and strength. The Ego is special, thwarting challenges in such a self-admiring show of skill that even caveats seem like barely noticeable blisters.",
+                            "This intensity does not go unnoticed.",
+                            "Even denial has its limits.",
+                            "The Superego’s moral compass activates. Its bewilderment penetrates its own social confines, casting a shadow of interference on the Ego’s monologue.",
+                            "And the calculated, judgemental hunt for pain shimmers, once again."
+                        ]
+                    },
+                    {
+                        "key": 84,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Midpoint",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "For the Superego, the Ego’s blatant self-affirmations unwittingly expose a comfortable stasis. An insatiable drive to return to discomfort kicks in.",
+                            "Curiosity turns to judgement, and judgement turns to amusement.",
+                            "The Superego must now interfere with the Ego’s own recollection, not just his monologue. These gaps and cracks must be addressed, not casually cast center stage through the ramblings of a fool in denial.",
+                            "And the calculated, judgemental hunt for pain cements."
+                        ]
+                    },
+                    {
+                        "key": 85,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Climax",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The Ego’s renewed determination to uncover the truth, now heavily emotional, must not lead to what is clearly a source of pleasure.",
+                            "The Superego must stop him, by any means necessary."
+                        ]
+                    },
+                    {
+                        "key": 86,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Characteristics",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Just like the Id, the Superego addresses the Ego in an intertwinement that intentionally makes it hard to distinguish which of the two secondary characters is taking over. Likewise, its appearance on the short-form mood setting videos is limited to the logo sequence, hinting with its fleeting mannerisms.",
+                            "But unlike the Id, the Superego is a foreshadowing device, not a Red Herring misdirection.",
+                            "It looks like the bad guy of the story, but when you place both Id and Superego next to each other, knowing the former is a pleasure-seeking addict, the latter’s own addiction with improvement and growth is also questionable.",
+                            "Pay close attention to how each of them react at any given point, for that’s also a breadcrumb to be revealed with the plot twist at the end."
+                        ]
+                    },
+                    {
+                        "key": 87,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Visuals",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Ironically akin to Freud’s thesis, the Superego character was developed last in the sequence of characters.",
+                            "At first, it was to be played by George Kary, but that was just too much George - Ego interview, Ego memories, the project itself. Before being cast as the Id character, Thanos Doumas was also considered and tested, but the experiment eventually landed on Prodromos due to the obvious Id vs Superego contrast that the two organically created when placed next to each other.",
+                            "Comparatively speaking, the Superego is intentionally buried in more darkness than the Id’s distinct blue. The idea is not just to look more menacing, strict and aggressive, but to look more adult - pristine - than the primal instinct guy.",
+                            "As with the Id, the three colors of clothes (black, grey, white) are a narrative device used to express the character’s innocence. Rather intentionally, both start with the black. Transitioning between a T-Shirt and an undershirt within the same color signals the character’s emotional exposure.",
+                            "And, of course, the beanie is used to bring attention to the micro-expressions and make all three characters feel as part of one."
+                        ]
+                    },
+                    {
+                        "key": 88,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 89,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            }
+        ]
+    }
+}

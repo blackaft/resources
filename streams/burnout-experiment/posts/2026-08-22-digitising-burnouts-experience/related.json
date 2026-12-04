@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-19-crafting-burnouts-stance",
+                "reason_to_use": "Defines the AI-augmented repository practice behind digitising the project."
+            },
+            {
+                "slug": "2026-07-24-github-now-available",
+                "reason_to_use": "Explains the public repository and machine-readable context workflow."
+            },
+            {
+                "slug": "2026-08-05-spreading-burnout",
+                "reason_to_use": "Describes the platform ecosystem and distribution of human and machine-readable content."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Shows how the digital experience is templatized and presented as a case study."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 29,
+                "reason_to_use": "Behind-the-scenes cover directly supports the digital-workflow context."
+            },
+            {
+                "key": 7,
+                "reason_to_use": "Features cover supports the repository, interface and distribution discussion."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the digitised interface and case-study presentation."
+            },
+            {
+                "key": 44,
+                "reason_to_use": "Project mockup supports the centralised ecosystem and navigation."
+            }
+        ],
+        "external_max_5": []
+    }
+}

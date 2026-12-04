@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-16-cleaning-up-burnouts-mess",
+                "reason_to_use": "Discusses learning production basics and accepting imperfect on-camera work."
+            },
+            {
+                "slug": "2026-10-14-evolving-burnouts-videos",
+                "reason_to_use": "Traces the project’s practical video experiments and production learning."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Describes collaborative audiovisual experimentation relevant to the DIY production process."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

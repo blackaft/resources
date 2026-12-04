@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 45,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 153
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Announces redesigned UI mockups and a standardised footer with curated, onboarding and AI-companion calls to action.",
+            "key_takeaways_max_5_140_chars": [
+                "Raw screenshots became case-study mockups.",
+                "The mockup approach is intended to be templatized.",
+                "The footer now has one primary and two secondary CTAs."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The about link creates a step-back path.",
+                "The ChatGPT link signals forward momentum."
+            ],
+            "conclusion_max_240_chars": "BURNOUT makes its digital experience and audience navigation more professional, consistent and repeatable."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why were BURNOUT’s screenshots redesigned?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Raw UI screenshots needed a more professional presentation to support the project’s multidisciplinary case-study positioning.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What was the design goal for the new mockups?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The goal was to templatise presentation so screenshots could communicate the project more consistently and professionally.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which posts received updated mockups?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The post specifically points readers to “Burnout’s digital experience” and “Manage your Burnout.”",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What changed in the standard footer?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It became a synced template with one curated related link, an About link for newcomers and a primary link to Burnout’s ChatGPT.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

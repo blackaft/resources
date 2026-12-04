@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "cover_key": 229,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 289
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A history of Burnout's video evolution, from a DJI Neo bought before a backpacking trip to a wedding mini-series, social experiments and the deliberate pause before proper storytelling.",
+            "key_takeaways_max_5_140_chars": [
+                "The first phase combined solo travel, storytelling ambition and beginner drone experiments.",
+                "The Shortcut used a 14-day wedding run to practise continuity, talking heads, sequencing and build-up.",
+                "Later experiments shifted from constant short-form publishing toward patience and deliberate storytelling.",
+                "Burnout's current form emerged after the project stopped rushing videos."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The project began on a hill in Athens.",
+                "The DJI Neo was an early learning tool.",
+                "The wedding mini-series tested continuous narrative.",
+                "The Substack platform launched in May 2026."
+            ],
+            "conclusion_max_240_chars": "Burnout's video practice evolved by leaving trails: each imperfect experiment built skills and intent that eventually made room for a more serious story."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What stages led to BURNOUT’s current video approach?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The project evolved from an idea about solo travel, to a continuous content series, then experiments in specific skills. After Substack launched in May 2026, it shifted from rapid short form promotion toward deliberate storytelling.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What was The Shortcut, and what did it help George Kary practise?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The Shortcut was a 14 day wedding stunt that became part two, Resonance, where the Ego tries to prove he fixed burnout. It was an early continuous storyline and helped practise talking head scenes, sequencing, and narrative build up.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

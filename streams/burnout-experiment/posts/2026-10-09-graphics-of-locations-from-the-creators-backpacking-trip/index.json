@@ -1,0 +1,52 @@
+{
+    "meta": {
+        "cover_key": 125,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 66
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A visual record of the real locations behind Burnout's story, tracing the fictional interview flashbacks through Italy, Malta, western Greece and Athens.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout's story is set across locations from George Kary's three-month backpacking trip.",
+                "The narrative reshapes the real travel timeline for dramatic purposes.",
+                "The locations run from Italy's spine to Valletta, western Greece and Athens.",
+                "The graphics were first tested as social-media carousels."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The travel images connect project origin to story setting.",
+                "Instagram and Threads were early testing grounds."
+            ],
+            "conclusion_max_240_chars": "The location graphics anchor Burnout's fictional journey in real geography while leaving room to rearrange events for the story's dramatic design."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Which locations do BURNOUT’s interview flashbacks travel through?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They trace Italy’s spine, continue to Valletta in Malta, then follow Greece’s western spine to Athens. The story rearranges the real journey’s timeline for dramatic effect.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Where were the location graphics first tested?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They were initially tested as social media carousels on Instagram and Threads.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

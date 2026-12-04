@@ -1,0 +1,141 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 222,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT includes short-form mood setting videos for audiences, but they all rely on a central theme around the characters. That central theme revolves around a very intentional sequence of the logo, which is built on top of the story’s three-act format.",
+                            "The sequence itself sits at the midpoint (second part of the second act) of all mood setting chapter videos, effectively creating a new pattern interrupt and curiosity loop for audiences retained during the first act, which is overloaded with the protagonist’s absurdity, as well as targeted glimpses of the journey.",
+                            "Hold the fort - that was absurdly complex, wasn’t it.",
+                            "Let’s break it down."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Old beginnings",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Everything starts somewhere, right?",
+                            "George Kary began Burnout back in the summer of 2025 out of pure passion for storytelling and travel, having absolutely no knowledge of video editing, much less any experience with disciplines such as videography and photography.",
+                            "Concepts like composition, lighting and sound design?",
+                            "Pff, please.",
+                            "But, from early on, there was a distinct appeal with characters emitting this anti-branding and anti-hero vibe, with Dr. House sitting at the top.",
+                            "The inspiration was quick to bleed into the material. House M.D.’s almost clinical theme sequence with Hugh Larie briefly appearing behind a quick flash of a brain scan was perfect for encapsulating Burnout’s conflict of the self.",
+                            "But at first, the logo was just a passing prop."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=j99l_BljJoU"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "For those of you who are not aware of the hit TV-series, or just missing the vibes right now, here are the main themes it carried:"
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=x5i5ERDE_2E"
+                    }
+                ]
+            },
+            {
+                "heading": "Newer attempts",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "What distinguishes this iteration with the previous House M.D. inspired one is how the logo decidedly transitions from being a quick passing prop to becoming the central piece of the entire sequence with a very clear inspiration.",
+                            "World War Z’s opening credits are widely regarded as one of the all-time best in capturing a conflict’s build-up without flashing a single scene from the story.",
+                            "But that sequence serves an altogether different purpose.",
+                            "What Burnout’s logo sequence reveal needed to achieve was capture, albeit fleetingly, the intermingling of the three characters, their overlaps and their interference on each other - the story’s conflict."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=Xp4WsfKXOrA"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Here’s World War Z, by the way - but watch until the end:"
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=kQaSS1_EnI0"
+                    }
+                ]
+            },
+            {
+                "heading": "Final stretch",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Everything in Burnout is treated inside the three major acts of storytelling (hey, Ramans do it, too): exposition with an inciting incident, rising action with a midpoint and the resolution with a pre-climax and climax.",
+                            "One lingering moment with a close-up micro-expression for each of the characters. Three characters in total."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "The Ego kicks-off the exposition as the ridiculous talking head.",
+                            "A whooshing partial reveal of the other two acts as the inciting incident, also causing a pattern interrupt.",
+                            "The Ego’s box moves further into the distance as the other two begin to dominate the frame from either end. That’s our rising action.",
+                            "The Id’s “OUT” whooshes to the right, revealing more of the Superego, representing the sequence’s micro-moment midpoint.",
+                            "The Superego’s “BURN” transitions to the left inside the box as the third and final act with the pre-climax commences.",
+                            "A clean white logo flashes for a fleeting moment at the climax.",
+                            "A “BASED ON A TRUE STORY” masking a memory from the journey snaps into a black screen with no animation, acting as a brief resolution."
+                        ]
+                    },
+                    {
+                        "key": null,
+                        "type": "media",
+                        "variation": "video",
+                        "src": "https://www.youtube.com/watch?v=zOdkc19Aun4"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "And then we have the trailer-inspired notice (i.e. Chapter X now available), which was heavily influenced by HBO’s season trailers for The Last of Us.",
+                            "But that’s just half of Burnout’s logo sequence. The other half is about taking the story’s logo sequence and dropping it inside the project’s meta-experience.",
+                            "Heavily hinting at the plot twist."
+                        ]
+                    },
+                    {
+                        "key": 223,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

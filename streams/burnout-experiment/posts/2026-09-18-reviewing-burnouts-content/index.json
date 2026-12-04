@@ -1,0 +1,58 @@
+{
+    "meta": {
+        "cover_key": 61,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 420
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A 60-day review of Burnout's evolving content system, covering post phases, updated covers and mockups, audience-specific Substack blocks, and the planned rollout of video summaries.",
+            "key_takeaways_max_5_140_chars": [
+                "Posts are moving from foundational BTS material toward story, video summaries and a more mature meta-experience.",
+                "Covers were lightly refined and synchronised across published posts; audience-specific blocks are being rolled out gradually.",
+                "Future story chapters will use audience-specific blocks to sit behind a paid subscription."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "A new post is planned every other day.",
+                "The current phase includes the moral judge and logo symbolism.",
+                "Substack condition blocks will support paid story chapters."
+            ],
+            "conclusion_max_240_chars": "Burnout is shifting from setup and production groundwork toward a coordinated multimedia story, while continuing to use each release as an experiment in its own meta-experience."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How often does BURNOUT review the project?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It usually reviews the project at checkpoints about every 60 days.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "How are BURNOUT’s posts organized around video summaries?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The plan has two phases: posts published before video summaries are available, then posts with summaries included at publication.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What Substack feature is being introduced gradually, and how will it be used for chapters?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Audience specific condition blocks are being rolled out across posts and pages. The story chapters will use this feature to sit behind a paid subscription.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

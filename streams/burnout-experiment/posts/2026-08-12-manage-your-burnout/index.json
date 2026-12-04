@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 16,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 167
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains BURNOUT’s subscription choices, separating spoiler-free updates from optional notes, BTS and guides.",
+            "key_takeaways_max_5_140_chars": [
+                "Subscribers receive chapters and spoiler-free Updates.",
+                "Author’s Notes focus on story, philosophy and psychology.",
+                "BTS focuses on mechanics, creativity and the project."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Some Author’s Notes moved into BTS.",
+                "Audiovisual versions will extend through podcast channels."
+            ],
+            "conclusion_max_240_chars": "BURNOUT reorganises subscriptions around audience choice, separating the story from deeper project commentary."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What does a BURNOUT subscription include automatically?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Subscribers automatically receive notifications for new chapters and updates.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What do updates contain?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Updates provide summaries without details or spoilers.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which content is excluded by default?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Author’s Notes, Behind the Scenes, and Materials and Guides are no longer included by default.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What are Author’s Notes and BTS about?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Author’s Notes focus on story, philosophy and psychology; BTS focuses on mechanics, creative work and the project.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Where will the broader content be offered?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The broader material will also be offered through the Burnout Podcast in audiovisual formats across Substack, Spotify and YouTube.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

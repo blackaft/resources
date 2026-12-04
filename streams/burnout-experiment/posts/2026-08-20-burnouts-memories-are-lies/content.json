@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 25,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT uses product and marketing artwork as another narrative device in conveying bits of the story. Artwork for the chapters places the spotlight on the juxtaposition of the objective third-person narration of events and the Ego’s subjective first-person recollection.",
+                            "But before we dive into the details, here’s a high-level overview:",
+                            "Chapters = memories cracking.",
+                            "Parts = emotions boiling (Id vs Superego).",
+                            "Book = Ego.",
+                            "Suffice to say, it’s been a heck of a battle iterating dozens of designs across months and months."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Fleetingness",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "In the short-form mood setting videos for each chapter, there are segments showing the Ego during his travels. These segments are in grayscale, they’re blurred and they’re pixelated, as if they’re about to fade away. You can barely make out the scene, but you do get a feeling of disconnection.",
+                            "In the same spirit, locations seem washed away, and their colors always have a feeling of ordinary, mundane - even boring.",
+                            "Memories are not facts, so their interpretation changes.",
+                            "That is one of the story’s basic premises on what burnout means: the Ego in the present has lost his connection with the Ego from the past."
+                        ]
+                    },
+                    {
+                        "key": 26,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            },
+            {
+                "heading": "Selectiveness",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The story is driven forward by the Ego’s “interview”, which represents an internal retrospective moment in someone’s head.",
+                            "However, that genuine opportunity at introspection is afflicted by the story’s second basic premise of what burnout means: the Ego is very selective on how a memory is interpreted. The Ego focuses more on how each bit is packaged for self and social validation, which is the main reason the entire scene was directed as a Netflix-style interview.",
+                            "Obvious bad and boring things are conveniently reasoned by the Ego on the spot, which sets the stage for the story’s unwinding spiral of disconnection enforcing selectiveness enforcing disconnection - and so forth. A phone can visually capture that modern day duality, like no other device.",
+                            "Notice the progression of the traveller and his locations across the chapter artwork below."
+                        ]
+                    },
+                    {
+                        "key": 27,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    },
+                    {
+                        "key": 28,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,161 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 125,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT as a project may have been conceived during George Kary’s 3-month backpacking trip, but the story actually takes place in these locations. Although not exactly adhering to the real-life timeline - for dramatic purposes - the interview flashbacks go back through the journey across Italy’s spine, down to Valetta in Malta, Greece’s western spine and Athens.",
+                            "These were initially tested as carousels on social media (IG, Threads)."
+                        ]
+                    },
+                    {
+                        "type": "media",
+                        "variation": "carousel",
+                        "items": [
+                            {
+                                "key": 125,
+                                "category": "cover"
+                            },
+                            {
+                                "key": 126,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 127,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 128,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 129,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 130,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 131,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 132,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 133,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 134,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 135,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 136,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 137,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 138,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 139,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 140,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 141,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 142,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 143,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 144,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 145,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 146,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 147,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 148,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 149,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 150,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 151,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 152,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 153,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 154,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 155,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 156,
+                                "category": "carousel"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-07-19-burnout-is-delayed",
+                "reason_to_use": "Provides the release-plan context behind the project's evolving schedule."
+            },
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Marks the transition into the second phase and introduces video summaries."
+            },
+            {
+                "slug": "2026-09-06-back-from-your-burnout",
+                "reason_to_use": "Identifies the third and final build-up phase and its planned content."
+            },
+            {
+                "slug": "2026-08-17-1-new-5-scheduled-memories-id-and-the-mess",
+                "reason_to_use": "Shows an earlier scheduled-content batch within the broader phase plan."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 39,
+                "reason_to_use": "Phase-update cover supports the move into the build-up phase."
+            },
+            {
+                "key": 40,
+                "reason_to_use": "Author's Note graphic supports the phase's planned explanatory content."
+            },
+            {
+                "key": 41,
+                "reason_to_use": "Pipeline diagram supports the phase and distribution-cycle map."
+            }
+        ],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-26-burnouts-characters",
+                "reason_to_use": "Provides the initial definition of the Id and its visual and narrative function."
+            },
+            {
+                "slug": "2026-08-20-burnouts-memories-are-lies",
+                "reason_to_use": "Explains how the Id interferes with the Ego's selective recollection."
+            },
+            {
+                "slug": "2026-07-29-you-got-burnout-wrong",
+                "reason_to_use": "Adds the plot-twist context behind the Id's red-herring role."
+            },
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Contrasts the Id's pleasure-seeking instinct with the Superego's moral judgement."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 33,
+                "reason_to_use": "Cover directly depicts the beanie-wearing, blue-and-red secondary-character treatment."
+            },
+            {
+                "key": 34,
+                "reason_to_use": "Character collage supports the Id's staged emotional progression."
+            },
+            {
+                "key": 35,
+                "reason_to_use": "Character collage supports the Id's midpoint deliberation and interference."
+            },
+            {
+                "key": 37,
+                "reason_to_use": "Character collage supports the Id's red-herring interventions."
+            }
+        ],
+        "external_max_5": []
+    }
+}

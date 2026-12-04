@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-19-crafting-burnouts-stance",
+                "reason_to_use": "Provides the human-led, AI-augmented production principle behind the lessons."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Connects the practical lessons to the project's CMS and distribution setup."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Adds the collaboration and production-role context behind the retrospective."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Shows continuous improvement and asset iteration as a project lesson."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 19,
+                "reason_to_use": "DIY studio photo directly illustrates the improvised production environment."
+            },
+            {
+                "key": 20,
+                "reason_to_use": "Id setup photo illustrates equipment, staging and learning-by-doing."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports the lesson about turning rough work into a clearer case study."
+            }
+        ],
+        "external_max_5": [
+            {
+                "url": "https://www.youtube.com/watch?v=UBuaG1_",
+                "reason_to_use": "The post explicitly links this video as supporting material."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=VYNedlToYhY",
+                "reason_to_use": "The post explicitly links this video as supporting material."
+            }
+        ]
+    }
+}

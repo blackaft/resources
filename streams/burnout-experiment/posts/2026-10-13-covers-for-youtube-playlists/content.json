@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 210,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s multimedia may be distributed across different platforms, but the primary channel is George Kary’s YouTube. Just like Substack serves as the hub of the project’s content and Github for the context, YouTube will host playlists of the soundtrack, raw materials, story shorts, and so forth.",
+                            "And, of course, the podcast’s episodes."
+                        ]
+                    },
+                    {
+                        "key": 211,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 212,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 213,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            }
+        ]
+    }
+}

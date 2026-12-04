@@ -1,0 +1,110 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 29,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT is a multimedia story. And a making-of project. It’s also a build-in-public experiment. It’s many things and none of these things, standing alone. Its goal is not to create the next bestseller, nor to dazzle prospects with a whacky innovative approach to analytical creativity. It’s also not about becoming master storytellers or lighting and editing geniuses.",
+                            "It’s a case study on figuring out a multidisciplinary launch (re/ Blackaft)."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Substack",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "So, it needed a showcase website that could also act as a content management and by extension distribution system (CMS).",
+                            "But there was absolutely no point buying a domain and dealing with the hassle of building a website just to post about, ah… making a website.",
+                            "Substack naturally came as a solution.",
+                            "It’s got content management, distribution via its app and direct email - even for audiovisual content and podcasts across external mediums like Spotify, Apple Music and YouTube. And a simple but brilliant “website editor” that was way above average in creating a “museum exhibit” experience.",
+                            "But there needs to be a sitemap and a user experience behind it."
+                        ]
+                    },
+                    {
+                        "key": 30,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "diagram"
+                    }
+                ]
+            },
+            {
+                "heading": "Posts",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Posts on Substack are chunks of the overall experience.",
+                            "Imagine instead of publishing static pages on a website and having to deal with the massive analysis and assurance cycles of copywriting and media, you progressively launch bits of About, bits of Services; bits of everything.",
+                            "But in the form of blog posts and short-form snippets.",
+                            "Posts also needed to encapsulate the multimedia nature of the project and the approach on Substack.",
+                            "It couldn’t just be a text with no associations and no branding consistency."
+                        ]
+                    },
+                    {
+                        "key": 31,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "diagram"
+                    }
+                ]
+            },
+            {
+                "heading": "Distribution",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Every other platform, medium and channel beyond Substack is merely complementary, not even a secondary need.",
+                            "But there are two parts to the distribution.",
+                            "Content.",
+                            "And context - introducing this entirely novel idea of distributing context for the personal AIs of audiences, like a user companion/manual.",
+                            "So the success of all of these mediums is completely beyond the scope for the case study. Metrics are factored in, of course, as part of the experiment’s distribution optimisation steps, but they’re not imperative. There’s no part of the service offerings including publishing success.",
+                            "What matters more is figuring out the nuances of these mediums, which is the actual problem that has to be addressed in a chaotic launch venture.",
+                            "Problems that pop repeatedly and affect areas with no short-term gains.",
+                            "And thus mounting debt and nobody to deal with it."
+                        ]
+                    },
+                    {
+                        "key": 32,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Chapters",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Initially, the idea was to release the story as merely a series of short-form videos, but both quality and quantity of the footage was insufficient.",
+                            "It was rather cumbersome, monotonous and severely lacked context.",
+                            "But long-form audiovisual was also impractical. There’s way too much hassle in producing an entire story over, say, the length of a YouTube video.",
+                            "So the idea turned to the written word: a book.",
+                            "Again, at first, the idea was to just publish a book on Amazon. Through the intrinsic nature of the rest of the project, the book’s chapters - including epilogue, prologue and an emphasis on the three parts - became cannon fodder for additional posts on Substack.",
+                            "Chapters on Substack will eventually be locked behind a paid membership, since Amazon’s terms are explicit about pricing models.",
+                            "Of course, a lot of personal details have been removed, replaced, dramatised and even fictionalised."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

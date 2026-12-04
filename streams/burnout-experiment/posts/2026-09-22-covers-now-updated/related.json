@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-18-reviewing-burnouts-content",
+                "reason_to_use": "Explains the broader cover refresh and its connection to upcoming video summaries."
+            },
+            {
+                "slug": "2026-09-22-producing-burnouts-covers",
+                "reason_to_use": "Details the reusable cover system behind the updated visuals."
+            },
+            {
+                "slug": "2026-10-13-evolution-of-covers",
+                "reason_to_use": "Documents later iterations of Burnout’s covers across social profile grids."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 65,
+                "reason_to_use": "Cover image for the update about refreshed Substack covers."
+            },
+            {
+                "key": 66,
+                "reason_to_use": "Collage previewing the updated cover visuals."
+            },
+            {
+                "key": 67,
+                "reason_to_use": "Mockup showing the covers in their publishing context."
+            },
+            {
+                "key": 68,
+                "reason_to_use": "Mockup showing another application of the updated covers."
+            },
+            {
+                "key": 69,
+                "reason_to_use": "Mockup completing the cover examples in this update."
+            }
+        ],
+        "external_max_5": []
+    }
+}

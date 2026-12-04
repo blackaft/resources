@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 193,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 48
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Cinematic teaser graphics for Burnout's Substack video summaries, extending the project's earlier green-screen experiments and preparing visuals that will also serve the Burnout Experience podcast.",
+            "key_takeaways_max_5_140_chars": [
+                "Video summaries need thumbnails with the same cinematic tone as the videos themselves.",
+                "The creative direction builds on earlier experiments with movie-inspired green screens.",
+                "The teaser graphics will also support the Burnout Experience podcast."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The graphics are designed for selected Substack posts.",
+                "The visuals connect written posts with audiovisual distribution."
+            ],
+            "conclusion_max_240_chars": "These graphics create a consistent cinematic bridge between Burnout's written summaries, video material and future podcast distribution."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What are the teaser graphics for on Substack?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They are graphics associated with the planned video summaries on Substack; the broader rollout also includes placeholders for future summaries in posts.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

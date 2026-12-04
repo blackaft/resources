@@ -1,0 +1,125 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 39,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT may not have a schedule per se, especially after failing a couple of publicly announced dates due to the continuously changing nature of the experiment, but it does have specific phases to it. And it’s officially entering the second one, the build-up, with the introduction of videos.",
+                            "Video summaries follow an executive format (scope, key takeaways, highlights, conclusion) and are coupled with the audio greeting and raw thoughts."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Scheduled 🗓️",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Freud on Burnout ~ author’s note on how Freud’s 1923 psychoanalytical study was used as the story’s conflict.",
+                            "Symbolism of Burnout ~ author’s note on breaking down the symbolism and sequence of the logo in short-form videos.",
+                            "Burnout’s 3 parts ~ author’s note on how the story’s three parts were merged into a single book and reading experience.",
+                            "Story of Burnout ~ author’s note on the introduction (here), book’s blob, Ego snippets, how George Kary’s actual journey was dramatised, and more.",
+                            "Narcissism and nihilism in Burnout ~ author’s note on how the story encapsulates certain philosophical concepts into human psychology.",
+                            "Burnout’s moral judge ~ author’s note on the Superego character.",
+                            "Burnout’s obsessive analyst ~ author’s note on the Ego character."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New ☕",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Odyssey of Burnout, AN on the journey’s footprint in the story.",
+                            "Burnout’s memories are lies, AN on the story’s interpretations of memory from the protagonist’s journey.",
+                            "Cleaning up Burnout’s mess, BTS with five key lessons from the project.",
+                            "Digitising Burnout’s experience, BTS on the ecosystem.",
+                            "Meet Burnout’s raw instinct, AN featuring Thanos Doumas."
+                        ]
+                    },
+                    {
+                        "key": 40,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "photo"
+                    }
+                ]
+            },
+            {
+                "heading": "Pipeline",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "With the final video format now in the arsenal, it’s time to begin the second cycle of content distribution, including audiovisuals exclusive to the story."
+                        ]
+                    },
+                    {
+                        "key": 41,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "diagram"
+                    }
+                ]
+            },
+            {
+                "heading": "Sidenote",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Materials, guides, assets and tools have been merged into Behind the Scenes for simplicity. A new public log is now available.",
+                            "Linktree’s sitemap has been updated to reflect the new top-down navigation that now defines the structure on Substack. In the same spirit, the logline description across media has been changed from:"
+                        ]
+                    },
+                    {
+                        "type": "quote",
+                        "items": [
+                            "An experimental story on the bullshit lies we",
+                            "tell ourselves, created by George Kary."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "To:"
+                        ]
+                    },
+                    {
+                        "type": "quote",
+                        "items": [
+                            "A story on the bullshit lies we tell ourselves."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Although the Superego character has not yet been released, you can browse for the banner covers of all three parts and nineteen chapters.",
+                            "Layout should feel like a guided, cinematic hub.",
+                            "Lastly, post titles have been updated to adhere to the new positioning strategy focused on phrases utilising the word “burnout”.",
+                            "Burnout this, burnout that, it’s all burnout.",
+                            "But is it."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

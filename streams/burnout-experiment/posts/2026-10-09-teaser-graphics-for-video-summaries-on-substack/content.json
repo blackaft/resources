@@ -1,0 +1,39 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 193,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT features video summaries on select posts on Substack, but since they’re served cinematically, a likewise cinematic thumbnail was needed. Having experimented with green screens from movies during the project’s earlier days, the creative direction was rather straightforward.",
+                            "Similarly, these will be utilised by the Burnout Experience podcast."
+                        ]
+                    },
+                    {
+                        "key": 194,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 195,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            }
+        ]
+    }
+}

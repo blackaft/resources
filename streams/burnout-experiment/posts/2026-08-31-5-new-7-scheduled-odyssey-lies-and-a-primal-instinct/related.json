@@ -1,0 +1,48 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-18-odyssey-of-burnout",
+                "reason_to_use": "Matches one of the five new posts and supplies journey context."
+            },
+            {
+                "slug": "2026-08-20-burnouts-memories-are-lies",
+                "reason_to_use": "Matches one of the five new posts and supplies memory context."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Matches one of the five new posts and supplies Id context."
+            },
+            {
+                "slug": "2026-08-16-cleaning-up-burnouts-mess",
+                "reason_to_use": "Matches one of the five new posts and supplies BTS lessons."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Matches one of the five new posts and supplies ecosystem context."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 39,
+                "reason_to_use": "Content cover directly supports the scheduled/new-posts update."
+            },
+            {
+                "key": 40,
+                "reason_to_use": "Author's Note graphic supports the new explanatory content."
+            },
+            {
+                "key": 41,
+                "reason_to_use": "Pipeline diagram supports the second distribution cycle."
+            },
+            {
+                "key": 23,
+                "reason_to_use": "Italy route map supports the Odyssey post included in the release batch."
+            }
+        ],
+        "external_max_5": []
+    }
+}

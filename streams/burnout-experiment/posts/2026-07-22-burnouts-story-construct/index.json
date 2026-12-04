@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 5,
+        "estimated_reading_time_in_minutes": 4,
+        "total_number_of_words": 665
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Describes how BURNOUT evolved from a superficial travel story into an absurd, layered conflict between Ego, Id and Superego.",
+            "key_takeaways_max_5_140_chars": [
+                "The travel premise needed emotional and identity layers.",
+                "Freud’s internal civil war became the core conflict.",
+                "The three parts are Dissonance, Resonance and Convergence."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Absurdity keeps the conflict uncomfortable.",
+                "Visual, audio and publishing choices support the psychology."
+            ],
+            "conclusion_max_240_chars": "BURNOUT dismantles a travel surface until self-deception can carry the story, characters, production and release format."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How did BURNOUT’s story begin?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It began as a superficial travel story about 103 days of backpacking, then gained emotional and identity layers through deconstruction.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was burnout added to the travel story?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Burnout supplied the conflict and exposed a deeper layer: the internal misalignment and self-deception beneath the journey.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why does the story embrace absurdity?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Absurdity makes the internal conflict uncomfortable and counters the polished superficiality of social media storytelling.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What are BURNOUT’s three parts?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Dissonance is set in Italy and moves backward; Resonance is set in Greece and moves forward; Convergence returns to Greece and moves backward.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What technical style shapes the series?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project uses intense colors, centered characters, deadpan framing, cinematic lighting, sound design and an absurd Netflix-style interview aesthetic.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

@@ -1,0 +1,111 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 205,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s logo does not actually spell out “burnout”, but “burn out”, its design distinctly inspired by hit TV-series House M.D.. The evident confusion - but it’s burnout, how can it not be about burnout - is intentional. The logo was developed as a direct result of attempting to construct the story, thus it organically inherited the plot’s primary pillars.",
+                            "But the logo has four parts and, thus, four symbolisms working together."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Box",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The box represents control; it’s populated by the story’s protagonist.",
+                            "It’s about how everything makes sense inside our heads - and needs to make sense despite how ludicrous and untrue it may be, how much it clashes with the facts of the real world and against all odds and challenges; for without an internal shield our sense of self (vs others) would simply deconstruct.",
+                            "That shield contains elements of self-justification, self-realisations, self-righteousness and an insatiable thirst of being correct and standing firm.",
+                            "Mind you, not to others necessarily, but internally.",
+                            "Picture apologising to someone in a true and authentic manner but subconsciously not actually believing you did anything wrong. Of course, there’s the extreme of an apology not even crossing your mind.",
+                            "Or thinking it’s entirely undeserving of the other.",
+                            "What stands across all of that, not necessarily opposite, are the highly coveted “nirvana state”, the illusive “ego death” felt by astonishingly few - experienced firsthand by George Kary in his early thirties - and what Dr. Jeffrey A. Martin coined as Persistent Non-Symbolic Experience, among a few terms.",
+                            "Imagine having narcissism on one end and nihilism on the other.",
+                            "So, the story violently sways between these two contrasting states in the most absurd of ways.",
+                            "But here’s the caveat: that box only responds in conflict."
+                        ]
+                    },
+                    {
+                        "key": 206,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Underscore",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The underscore also represents control and is similarly populated by the Ego together with the box, as part of a complete construct.",
+                            "But it’s a different kind of control, focused on what Freud dubbed the primal and instinctual part of our selves, represented by one of the secondary characters.",
+                            "It symbolises our attempts at grounding our fears and pleasures."
+                        ]
+                    },
+                    {
+                        "key": 207,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "OUT",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "That primary and instinctual part of our selves is subconscious, even unconscious; hence why the word stands outside the box.",
+                            "Think of sexual gratification: it stems from a biological center that frequently defies logic and social tendencies, collapsing the two higher levels defined in Dr. Henri Tajfel’s Social Identity Theory back into “me, myself and I”.",
+                            "Survival, fight or flight, pleasure and pain force our worldview internally."
+                        ]
+                    },
+                    {
+                        "key": 208,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "BURN",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The final piece of the logo is populated by the Superego; connecting the dots between the human identity’s internal moral judge and the word “burn” should be pretty immediate for audiences.",
+                            "The Superego is the polar opposite of the Id, but it stands within the confines of the logical part of the human mind, boxed in, controlled.",
+                            "But the relationship is a two-way street: we cannot harness something without being affected by its inner workings.",
+                            "So the Superego relentlessly tries to break that box."
+                        ]
+                    },
+                    {
+                        "key": 209,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}
