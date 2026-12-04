@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 42,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has entered its third and final phase for the build-up. While George Kary started this back in September of 2025 as a completely unstructured hobby, this multidisciplinary experiment has turned the gradual release of its bits and pieces into a unified meta-experience of both the story itself and its making-of project.",
+                            "But, let’s recap, since you were chilling on a beach all this time."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Posts",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "New:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Met the Id? w/ Thanos Doumas",
+                            "Think you can rely on your memories?",
+                            "Did you catch the Odyssey?",
+                            "Ready for 5 short learnings?",
+                            "Interested in distribution flowcharts?"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Upcoming:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "You’ll meet your moral judge and your egomaniacal analyst",
+                            "Freud says your identity is constantly engaged in a civil war",
+                            "We’re all nihilists and narcissists, in some level",
+                            "OK, time to unfold the story itself, as well as its three parts",
+                            "Let’s talk literary aspects, for a second",
+                            "You’ll watch the symbolism and sequence of the logo"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Manage your subscription already, here."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Story",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "You should probably avoid these if you don’t want to spoil the story before it’s released, but you can find fresh drafts for the intro, prologue (partial), as well as updated page layouts for all three parts taunting you with both the Ego’s absurdity and the visual addition of the Superego character."
+                        ]
+                    },
+                    {
+                        "key": 43,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Project",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Just a little bit of housekeeping with a now centralised and updated about page, which includes the project’s ecosystem of links and a changelog. The homepage has likewise been updated to reflect these changes."
+                        ]
+                    },
+                    {
+                        "key": 44,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

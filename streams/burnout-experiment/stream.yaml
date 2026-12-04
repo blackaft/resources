@@ -1,0 +1,146 @@
+openapi: 3.0.3
+info:
+  title: Burnout Experiment Stream
+  version: 2.0.0
+  description: >-
+    Read-only GET contract for the public Burnout Experiment stream. Start
+    with stream.json, then use the indexes to locate the relevant resources.
+
+servers:
+  - url: https://raw.githubusercontent.com/blackaft/resources/main/streams/burnout-experiment
+    description: Public GitHub Raw stream
+
+paths:
+  /stream.json:
+    get:
+      operationId: getStream
+      summary: Get the current stream manifest
+      description: Returns stream metadata, version information, release data, and the published resource tree.
+      responses:
+        '200':
+          description: Stream manifest JSON.
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /stream.yaml:
+    get:
+      operationId: getStreamContract
+      summary: Get the stream retrieval contract
+      description: Returns this OpenAPI document for clients that need to understand available GET operations.
+      responses:
+        '200':
+          description: OpenAPI YAML document.
+          content:
+            application/yaml:
+              schema:
+                type: string
+
+  /index.media.json:
+    get:
+      operationId: getMediaIndex
+      summary: Get the media index
+      description: Locates media categories and their category indexes.
+      responses:
+        '200':
+          description: Media index JSON.
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /index.posts.json:
+    get:
+      operationId: getPostsIndex
+      summary: Get the posts index
+      description: Locates published posts and explains when each post should be used.
+      responses:
+        '200':
+          description: Posts index JSON.
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /media/index.{category}.json:
+    get:
+      operationId: getMediaCategoryIndex
+      summary: Get a media category index
+      parameters:
+        - name: category
+          in: path
+          required: true
+          description: Media category, such as covers, photos, or diagrams.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Media category index JSON.
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /media/{category}/{file}:
+    get:
+      operationId: getMediaFile
+      summary: Get a media file
+      parameters:
+        - name: category
+          in: path
+          required: true
+          description: Media category containing the file.
+          schema:
+            type: string
+        - name: file
+          in: path
+          required: true
+          description: Media filename identified by the category index.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Media file.
+          content:
+            image/*:
+              schema:
+                type: string
+                format: binary
+            audio/*:
+              schema:
+                type: string
+                format: binary
+            video/*:
+              schema:
+                type: string
+                format: binary
+
+  /posts/{post}/{file}:
+    get:
+      operationId: getPostFile
+      summary: Get a file from a published post
+      description: Retrieves post metadata, content, related links, or another file listed by the post index.
+      parameters:
+        - name: post
+          in: path
+          required: true
+          description: Post directory name from index.posts.json.
+          schema:
+            type: string
+        - name: file
+          in: path
+          required: true
+          description: File name in the post directory, such as index.json, content.json, or related.json.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Post resource.
+          content:
+            application/json:
+              schema:
+                type: object
+            text/markdown:
+              schema:
+                type: string

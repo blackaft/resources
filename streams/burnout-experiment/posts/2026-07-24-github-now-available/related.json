@@ -1,0 +1,49 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-19-crafting-burnouts-stance",
+                "reason_to_use": "Introduces the AI-augmentation-first and repository-centred working philosophy."
+            },
+            {
+                "slug": "2026-07-24-augmenting-burnout-with-ai",
+                "reason_to_use": "Explains the audience-facing custom GPT that consumes the distributed context."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Connects the repository to Substack's role as CMS, showcase and distribution hub."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Shows how visual assets are archived for the public repository and AI agents."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 2,
+                "reason_to_use": "Behind-the-scenes cover supports the human production context behind the repository."
+            },
+            {
+                "key": 7,
+                "reason_to_use": "Features cover directly visualises the project repository and workspace."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the presentation of the technical workflow as a usable case study."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Archive-oriented mockup supports the asset-library and iteration context."
+            }
+        ],
+        "external_max_5": [
+            {
+                "url": "https://github.com/blackaft",
+                "reason_to_use": "The post explicitly directs readers to fork and experiment with the GitHub repository."
+            }
+        ]
+    }
+}

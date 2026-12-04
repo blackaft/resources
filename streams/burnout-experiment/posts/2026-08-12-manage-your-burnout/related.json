@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Explains the footer's audience-routing CTAs and the AI-companion link."
+            },
+            {
+                "slug": "2026-08-05-spreading-burnout",
+                "reason_to_use": "Describes the platform ecosystem that subscription choices help navigate."
+            },
+            {
+                "slug": "2026-09-06-back-from-your-burnout",
+                "reason_to_use": "Directly references managing the subscription while recapping the available content."
+            },
+            {
+                "slug": "2026-07-28-audio-now-available",
+                "reason_to_use": "Represents the optional multimedia layer available to subscribers."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 16,
+                "reason_to_use": "Paused cover supports the post's choice and subscription-management framing."
+            },
+            {
+                "key": 44,
+                "reason_to_use": "Project mockup supports the ecosystem and navigation context."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "UI mockup supports the audience-facing presentation of subscription routes."
+            }
+        ],
+        "external_max_5": []
+    }
+}

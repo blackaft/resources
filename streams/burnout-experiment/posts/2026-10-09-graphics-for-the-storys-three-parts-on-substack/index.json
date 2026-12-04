@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 119,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 64
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Visual assets for Burnout's three Substack story-part pages, using the secondary characters' reactions and coming-soon posters to deepen the landing-page experience.",
+            "key_takeaways_max_5_140_chars": [
+                "The three part pages serve as audience landing pads, not just chapter lists.",
+                "Audiovisual reactions from the Id and Superego sit beneath the protagonist's quote for each part.",
+                "Coming-soon posters will eventually be replaced by real video teasers."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Each part page combines a quote with character reactions.",
+                "The graphics extend Burnout's intended immersion."
+            ],
+            "conclusion_max_240_chars": "The pages use visual storytelling to make the three-part structure feel like an experience before the complete video teaser set is available."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How do the Substack pages for BURNOUT’s three story parts build immersion?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They act as landing pages, placing audiovisual reactions from the two supporting characters beneath the protagonist’s quote and coming soon posters around the chapter list. The posters will later be replaced by video teasers.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

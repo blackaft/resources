@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 202,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s ongoing baseline construction also includes a dedicated creator’s page for George Kary. It serves as another bit of the onboarding puzzle, sitting alongside the updated About and AI pages.",
+                            "It intentionally works in conjunction with the copywriting and positioning of the creator on other, unrelated channels."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Snapshot",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT was born by accident out of George Kary’s raw passion for visual storytelling, but he had virtually no experience in its various disciplines. To understand the nature of this experiment, it’s important to acknowledge the journey leading up to it.",
+                            "George started as a dishwasher back in 2006, drowning in sheer poverty."
+                        ]
+                    },
+                    {
+                        "key": 203,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "He self-taught his way as a Delivery Manager specialising in launches, pivots and AI adoption initiatives for SMEs across 20 years, 2M+ in budgets, 100+ projects, 10+ industries, 3 startups and multiple cross-functional roles in Europe, Australia and the USA - at which point he founded Blackaft in 2024.",
+                            "Embracing his insatiable thirst for stories, he doubled-down in 2025 by becoming a digital nomad and solo traveller.",
+                            "He conceived of Burnout’s experiment close to the Ancient Wall of Themistocles near the Acropolis in Athens, a few days before uprooting himself and embarking on the 3-month backpacking trip that inspired the story. As the DJI Neo drone begins circling him on those barren hills, his eyes turn to the West.",
+                            "That moment became the anchor for the plot twist.",
+                            "For him, Burnout is a sandbox for exploring the intersection of seemingly unrelated disciplines, forcing his own up-skilling through the necessity of delivering a project and intentionally building the entire thing in public, realising that the construction of an enduring new chapter in one’s story requires the deconstruction of the previously established one.",
+                            "And there lies the plot twist."
+                        ]
+                    },
+                    {
+                        "key": 204,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            }
+        ]
+    }
+}

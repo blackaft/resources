@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 159,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 58
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A raw photo set documenting Burnout's DIY, improvised production approach, where learning the equipment and process matters more than achieving polished output.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout deliberately avoids turnkey solutions in favour of hands-on learning.",
+                "Gimmicks, DIY methods and ordinary setups are part of the experimentation.",
+                "Understanding the machinery is valued above the final deliverable."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The project is intentionally figure-it-out in nature.",
+                "The post presents raw production photographs."
+            ],
+            "conclusion_max_240_chars": "The photographs make Burnout's learning process visible: imperfect, practical and intentionally more concerned with capability-building than polish."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What do the project’s raw photos show about BURNOUT’s production?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "They document BURNOUT’s do it yourself production process and include raw photos made with Thanos Doumas.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

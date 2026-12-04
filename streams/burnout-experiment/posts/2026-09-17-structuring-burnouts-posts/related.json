@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-17-scripting-burnouts-welcome",
+                "reason_to_use": "Provides the reusable audio-welcome script process referenced in the header rules."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Documents the standardised footer, templates and mockup presentation."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Explains the reusable cover concepts and above-the-fold notices."
+            },
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Shows the phase-based structure, video summaries and updated navigation in practice."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 60,
+                "reason_to_use": "Editorial-structure cover directly supports the post's template and layout rules."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the prescribed wide visual presentation."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports reusable visual and caption conventions."
+            }
+        ],
+        "external_max_5": []
+    }
+}

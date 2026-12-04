@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "cover_key": 65,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 53
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A short update showing how Burnout's Substack covers now use stills from the upcoming video summaries and podcast as part of the project's intentional multimedia build-up.",
+            "key_takeaways_max_5_140_chars": [
+                "Substack covers were updated with stills from forthcoming video summaries and the podcast.",
+                "The visual additions are part of a deliberate multimedia and experimentation strategy."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The update is intentionally brief.",
+                "Covers now preview upcoming audiovisual material."
+            ],
+            "conclusion_max_240_chars": "The revised covers quietly extend Burnout's audiovisual identity and prepare audiences for the next stage of the project."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What prompted the Substack cover updates?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The covers now use stills from the upcoming video summaries and podcast as part of BURNOUT’s planned multimedia build up.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

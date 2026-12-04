@@ -1,0 +1,56 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 65,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has quietly been adding visuals (incl. video) but it’s all part of the multimedia build-up. So, all terribly intentional. Also, serving as an experimental ground for other stuff. Anyway. Covers on Substack have been updated with stills from the upcoming… video summaries; and podcast.",
+                            "This one’s short and sweet. Let’s hit it."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Take a peek",
+                "elements": [
+                    {
+                        "key": 66,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 67,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    },
+                    {
+                        "key": 68,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    },
+                    {
+                        "key": 69,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

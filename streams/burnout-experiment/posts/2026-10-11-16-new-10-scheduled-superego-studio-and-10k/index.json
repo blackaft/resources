@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "cover_key": 199,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 333
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A major Burnout construction update announcing 16 new and 10 scheduled items, from Studio and site architecture to character, cover, story, video and creator materials.",
+            "key_takeaways_max_5_140_chars": [
+                "The project is publishing raw materials while testing assets beyond Burnout, including B2B work.",
+                "Scheduled work covers the project home, Studio, production, presence and the Superego.",
+                "New work spans creator pages, 10K views, changelog, teasers, DIY photos, logos, story graphics and drafts.",
+                "The AI reader companion is being migrated because CustomGPTs are being deprecated."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Studio is the release point for raw materials.",
+                "The update marks one year of Burnout.",
+                "The creator page and companion page are now available.",
+                "A skills/blackpack and Aft spec are planned as migration opportunities."
+            ],
+            "conclusion_max_240_chars": "Burnout's baseline is becoming a full creative and publishing system, with its raw process, story assets and infrastructure released as connected parts of the experiment."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What kinds of new material were announced in this BURNOUT update?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Announcements included creator and project snapshots, 10K on Substack, a migrated changelog, video-summary teasers, DIY production photos, logo and chapter graphics, character and location materials, and intro and prologue drafts.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was BURNOUT’s reader companion under maintenance?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The companion needed to migrate to a plugin by December following OpenAI’s announcement that Custom GPTs were being deprecated. The post also anticipated releasing skills/blackpack and the Aft spec.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

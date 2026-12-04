@@ -1,0 +1,72 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 230,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has a lot of material from months and months of iterations, but none of them would have survived if it weren’t for Substack. As a build-in-public experiment pursued by George Kary, it’s equally, if not more, important to look at the end results as part of a continuous progression."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New ☕",
+                "elements": [
+                    {
+                        "key": 231,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Burnout’s content calendar, a PU with a publishing and distribution flowchart, links to YouTube and release dates for chapters.",
+                            "Evolving Burnout’s videos, BTS from the crappy DJI Neo beginnings, to a ridiculous 14-day wedding run and later experiments.",
+                            "Producing Burnout’s theme (videos), BTS with House M.D., World War Z and the final stretch’s storytelling script.",
+                            "Symbolism of Burnout’s logo, an AN on the box, the underline, the primal instinct’s OUT and the moral judge’s BURN."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "From the studio 🎨",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Audiovisuals - Evolution of covers",
+                            "Audiovisuals - Covers for YouTube playlists"
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Sidenote",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "List of chapters with release dates, including the intro, prologue, epilogue and the three parts is now available here.",
+                            "New creator and companion pages are also available."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

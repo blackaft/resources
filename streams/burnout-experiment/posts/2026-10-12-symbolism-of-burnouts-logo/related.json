@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-09-brand-logos",
+                "reason_to_use": "Shows the logo designs whose elements this post interprets."
+            },
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Explains the Superego represented by the logo’s BURN element."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Explains the Id represented by the logo’s OUT element."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

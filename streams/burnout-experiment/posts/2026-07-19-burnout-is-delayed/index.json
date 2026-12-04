@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 4,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 128
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Updates BURNOUT’s delay, expanded release plan and private testing of a storytelling tool, while confirming a one-go book release.",
+            "key_takeaways_max_5_140_chars": [
+                "Recalled material pushed the project behind schedule.",
+                "The plan includes 3 parts, 19 chapters and about 82 short videos.",
+                "The tool previews and compares scripts."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The tool is intended for agentic AI workflows.",
+                "The full book will release in one batch."
+            ],
+            "conclusion_max_240_chars": "The schedule slipped, but the project expanded its tools and short-form output while simplifying the book launch."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why was BURNOUT delayed?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project had to recall a substantial amount of material, putting it behind schedule while remaining active.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How much short-form content is planned?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project is considering approximately 82 short-form videos in addition to its three parts, 19 chapters and BTS content.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What storytelling tool was being beta-tested?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It was an AI storytelling tool with a local dashboard for previewing and comparing scripts, intended for multiple AI environments.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How will the book be released?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "All three parts and 19 chapters are planned for release together as one complete book.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

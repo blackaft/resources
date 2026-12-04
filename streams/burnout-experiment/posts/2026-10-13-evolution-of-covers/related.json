@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-22-producing-burnouts-covers",
+                "reason_to_use": "Explains the reusable cover compositions that informed later iterations."
+            },
+            {
+                "slug": "2026-09-22-covers-now-updated",
+                "reason_to_use": "Shows an earlier update to the Substack covers."
+            },
+            {
+                "slug": "2026-10-13-covers-for-youtube-playlists",
+                "reason_to_use": "Documents a related cover system for YouTube playlists."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

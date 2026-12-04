@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-14-burnouts-content-calendar",
+                "reason_to_use": "Details the calendar and publishing flowchart highlighted in this roundup."
+            },
+            {
+                "slug": "2026-10-14-evolving-burnouts-videos",
+                "reason_to_use": "Provides the video history summarized among the new materials."
+            },
+            {
+                "slug": "2026-10-13-producing-burnouts-theme-videos",
+                "reason_to_use": "Explains the theme-video production item listed here."
+            },
+            {
+                "slug": "2026-10-12-symbolism-of-burnouts-logo",
+                "reason_to_use": "Interprets the logo symbolism included in the roundup."
+            },
+            {
+                "slug": "2026-10-13-evolution-of-covers",
+                "reason_to_use": "Documents the cover evolution noted among the Studio materials."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 230,
+                "reason_to_use": "Cover image for the roundup of new materials."
+            },
+            {
+                "key": 231,
+                "reason_to_use": "Creative image accompanying the list of new releases."
+            }
+        ],
+        "external_max_5": []
+    }
+}

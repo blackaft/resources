@@ -1,0 +1,32 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-12-symbolism-of-burnouts-logo",
+                "reason_to_use": "Interprets the logo’s box, underline, OUT and BURN elements introduced by the logo designs."
+            },
+            {
+                "slug": "2026-10-13-producing-burnouts-theme-videos",
+                "reason_to_use": "Shows how the logo becomes a character-driven sequence for short-form mood videos."
+            },
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Explains the Superego character represented in the logo concept."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": [
+            {
+                "url": "https://www.youtube.com/watch?v=j99l_BljJoU",
+                "reason_to_use": "House M.D. theme-sequence example cited as inspiration for the logo’s visual treatment."
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=x5i5ERDE_2E",
+                "reason_to_use": "Additional House M.D. theme reference included to convey the sequence’s tone."
+            }
+        ]
+    }
+}

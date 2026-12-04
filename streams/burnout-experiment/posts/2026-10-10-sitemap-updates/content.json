@@ -1,0 +1,52 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 198,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT is an ecosystem of materials, but it remains grounded on Substack as the single source of truth. Ensuring that it holds as a standalone website of sorts is important to establish a baseline of navigation for visitors. More changes of this nature will be reflected with upcoming behind the scenes (BTS) posts."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Notes",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Changed the name and subdomain from burnoutseries to burnoutexperiment, with 301 redirects on Substack.",
+                            "Created new “Explore with AI” page under project.",
+                            "Created “Meet the creator” page under project.",
+                            "Simplified about page to reflect aforementioned additions.",
+                            "Created “Studio” newsletter and template for cover images.",
+                            "Added “Discover it raw” section on the homepage, incl. recommendations and latest posts from Substack contributors.",
+                            "Changed “Pick your read” to “Find your read” for the grid of content updates on the homepage.",
+                            "Restored “Most Popular” under the homepage’s media featured post (latest).",
+                            "Reverted the layout of dedicated pages for newsletters (Updates, Author’s Notes, Behind the Scenes and now Studio) to the previous center-style, as the media featured post violated UX by showing the same post first in the grid.",
+                            "Simplified the promo card on the homepage with a “Burnout maintains a reader companion for your thoughts.” summary and “Load it” CTA.",
+                            "Changed the footer template of posts for visitors to reflect the three main pages (Understand Burnout, Meet the creator, Explore with AI).",
+                            "Likewise for subscribers by embedding the AI notice as part of the post.",
+                            "Updated all posts with the new footer template.",
+                            "Updated the logline and URL on Instagram.",
+                            "Cleared Instagram and LinkedIn from the homepage’s footer’s links to redirect focus to YouTube."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

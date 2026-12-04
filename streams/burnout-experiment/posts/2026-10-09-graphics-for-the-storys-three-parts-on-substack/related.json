@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-10-sitemap-updates",
+                "reason_to_use": "Gives context for the Substack story-part pages and their place in the site navigation."
+            },
+            {
+                "slug": "2026-10-14-burnouts-content-calendar",
+                "reason_to_use": "Defines the three parts and the chapters scheduled within them."
+            },
+            {
+                "slug": "2026-10-09-progressive-photos-for-the-storys-secondary-characters",
+                "reason_to_use": "Provides character imagery relevant to the reactions used in the story-part graphics."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,182 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 59,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s posts on Substack include a quick audio welcome by the author(s) of the post. But shortly after the feature was introduced, there came a need for structuring these audio snippets, which were different recordings for every post, into some form of reusable template and process.",
+                            "But it was also important to include as much variety as possible, so as to offer revisiting audiences an actual incentive to continue listening to it."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Categories",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "First things first, we’re looking at updates, author’s notes and behind the scenes - the three types of content for Burnout’s meta-experience.",
+                            "Used so far:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "We’re gonna go behind the scenes on this one [with …]",
+                            "We’re back with an author’s note [-ing …]",
+                            "We got ourselves a quick project update [on …]"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Thus, variations:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "We’re gonna go […]",
+                            "Back / We’re back […]",
+                            "We got ourselves […]"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Frankly, this part could be completely revamped along the lines of the attention economy inflicting social media, but hey, you gotta pick your battles."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Summary",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Next, the goal is to quickly capture the essence of the post, considering that there may be posts debating similar topics but from different angles. Since this part is entirely dynamic, scripting is done on the spot.",
+                            "But it’s gotta be a one-liner.",
+                            "Examples:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "From Burnout is a mess - We’re gonna go behind the scenes on this one with five key lessons from the project.",
+                            "From Meet Burnout’s raw instinct - We’re back with an author’s note introducing the Id character of the story."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It’s important to recycle the words burnout, project, story and experiment to consistently communicate the brand’s identity on a subconscious level."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Introductions",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "This one’s straightforward, but it also needs to account for whether the post is from a single or multiple authors."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "I’m X […]",
+                            "+ And this is Y [joining X] [on this post].",
+                            "This is X […]",
+                            "+ And I’m Y [joining X] [on this post].",
+                            "X here […]",
+                            "+ And Y [also joining X] [on this post]."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "UVPs",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Next up, we need to account for whether a post includes a video summary, audio thoughts or both. This part of the audio welcome should focus on creating an anticipation and excitement.",
+                            "But it also deserves a pattern interrupt, so we’re going to utilise a storytelling technique starting the next sentence with a but.",
+                            "When there’s only video:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "There’s a quick audiovisual summary of the post in the beginning, to help you decide if you should invest your time, or not.",
+                            "But to help you decide if you should invest your time, or not, you can watch the executive summary in the beginning.",
+                            "But first, let’s see if you should invest your time, or not. So, there’s an audiovisual executive summary in the beginning."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "If there’s only audio:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "I’m gonna be sharing my thoughts on certain parts as you read along, to help you get into the mindset of the post. Explore your own thoughts at the end with Burnout’s AI companion.",
+                            "But to help you get into the mindset of the post, I’m gonna be sharing my thoughts on certain parts, as you read along. Explore your thoughts with Burnout’s AI companion - that’s at the end of the post.",
+                            "But let’s get you into the mindset of the post. So I’m gonna be sharing my thoughts on certain parts of it, as you read along. But you can also explore your own thoughts, using Burnout’s AI companion - that’s at the end."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "For posts including both, the scripts can be combined freely, with any adjustments applied as needed (i.e. I’m also gonna be sharing […])."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Conclusion",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "A simple conclusion will suffice:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Having said all that, please enjoy.",
+                            "I appreciate your time.",
+                            "Please enjoy."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

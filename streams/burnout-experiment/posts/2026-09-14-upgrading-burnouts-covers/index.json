@@ -1,0 +1,75 @@
+{
+    "meta": {
+        "cover_key": 48,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 292
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Details a continuous-improvement pass on BURNOUT’s covers, with reusable visual concepts, update categories and an AI-agent asset archive.",
+            "key_takeaways_max_5_140_chars": [
+                "New covers use George Kary, props and repeatable compositions.",
+                "Project, status and feature updates get distinct props.",
+                "Blur was reduced and notices moved above the fold."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Author’s Notes centre on a plastic globe.",
+                "Archived images extend the project’s AI context."
+            ],
+            "conclusion_max_240_chars": "The redesign turns visual consistency into a reusable production system while expanding BURNOUT’s asset library."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Why are BURNOUT’s covers continuously updated?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Continuous iteration is part of the project’s case study, showing a multidisciplinary creative work moving from ideation to delivery.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What do the new cover images have in common?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They show George Kary circling, observing and interacting with props designed to make the concepts reusable and easy to capture.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which prop appears in Author’s Notes covers?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The plastic globe is the main prop, reflecting its recurring role as the story’s curious obsession.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How do the three update types differ visually?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Project updates use a DJI Neo box and crafting materials; status updates use a watch or pen; feature updates use laptops or desks with screens.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What changed in the graphic design?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The blur effect was toned down and audio-thought or video-summary notices moved above the fold.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What happens to archived cover images?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They are scanned into the public GitHub repository, becoming part of BURNOUT’s library for LLMs and its dedicated ChatGPT.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

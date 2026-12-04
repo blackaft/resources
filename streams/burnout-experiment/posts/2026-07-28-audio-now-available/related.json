@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-17-scripting-burnouts-welcome",
+                "reason_to_use": "Defines the reusable structure for the audio welcomes introduced here."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Explains podcast summaries and co-creator participation across audiovisual releases."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Places the audio welcome within the standard post header and content structure."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Documents the standardised footer and AI-companion CTA surrounding the audio experience."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 9,
+                "reason_to_use": "Features cover visually supports the introduction of a new publishing feature."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the interface and presentation context for the audio-enabled posts."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports the broader template-based multimedia presentation."
+            }
+        ],
+        "external_max_5": []
+    }
+}

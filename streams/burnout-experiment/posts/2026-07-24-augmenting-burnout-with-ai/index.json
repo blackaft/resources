@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 6,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 285
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains how a custom GPT helps audiences explore BURNOUT’s layered story and meta-story without spoilers.",
+            "key_takeaways_max_5_140_chars": [
+                "The GPT knowledge base expands with each post.",
+                "It includes images and contextual instructions.",
+                "A free ChatGPT account can use the companion."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "AI helps audiences understand published material.",
+                "The companion is linked in posts and the menu."
+            ],
+            "conclusion_max_240_chars": "BURNOUT remains human-made while a living AI companion helps readers investigate its layers."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT’s custom GPT for?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It helps audiences explore their thoughts about the project’s story and meta-story without revealing spoilers or hints.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How does the custom GPT stay current?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Each new Substack post extends its knowledge base with the post, images and additional contextual instructions or data.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What account is needed to use the custom GPT?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "A free ChatGPT account is sufficient to use it. A paid ChatGPT account is needed to create one.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the GPT deliberately avoid?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It avoids spoilers and hints, so audiences can investigate their own responses without prematurely exposing the story’s reveal.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

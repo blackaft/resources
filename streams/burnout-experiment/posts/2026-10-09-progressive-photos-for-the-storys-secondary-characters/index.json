@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 168,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 83
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "Progressive photo studies for Burnout's Id and Superego, exploring expressions, clothing layers, colour, lighting and composition to portray subconscious characters inside one mind.",
+            "key_takeaways_max_5_140_chars": [
+                "The secondary characters need visual differences despite being parts of one person.",
+                "Facial expression, clothing, colour, lighting and composition create their dream-state presence.",
+                "The Ego is grounded in reality while the Id and Superego represent subconscious and preconscious forces."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The work focuses on visual storytelling built from scratch.",
+                "Progressive studies document the characters' development."
+            ],
+            "conclusion_max_240_chars": "The photo studies turn psychological distinctions into practical filmmaking decisions, keeping the Id and Superego human while making them feel internal and unreal."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is the purpose of the progressive photos of BURNOUT’s secondary characters?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The photos document the secondary characters’ development in a more technical format intended for portfolio presentation.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

@@ -1,0 +1,123 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 61,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT, being a constantly evolving experimental project, requires review checkpoints, usually once per 60 days. Of the most notable recent updates are the addition of mockups in posts, a watermark change from “an experimental project” to “a multidisciplinary experiment” and the inclusion of the audience-specific feature from Substack.",
+                            "But more on that, in just a moment."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Posts",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "With a planned schedule of dropping a new post every other day. Posts are divided into two buckets: a) prior to the release of video summaries and b) with video summaries included on publish.",
+                            "Previous phase:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Updates\nBurnout begins, Burnout is delayed, Github now available, Audio now available, Manage your Burnout, Back from your Burnout?, Mockups now available",
+                            "Author’s Notes\nBurnout's characters, Burnout’s story construct, You got Burnout wrong, Odyssey of Burnout, Burnout’s memories are lies, Meet Burnout's raw instinct",
+                            "BTS\nPlanning Burnout’s BTS, Crafting Burnout’s AI stance, Augmenting Burnout with AI, Planning Burnout’s phases, Spreading Burnout, Making Burnout audiovisual, Cleaning up Burnout’s mess, Digitising Burnout’s experience, Releasing Burnout jointly, Upgrading Burnout’s covers, Scripting Burnout’s welcome, Structuring Burnout’s posts, (this post)"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Current phase:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Time for Burnout, Flowcharts now available, Music now available",
+                            "Meet Burnout’s moral judge, Burnout’s logo symbolism",
+                            "Fixing Burnout’s production, Solidifying Burnout’s presence, Building Burnout’s home, about, posts (x3), Unlocking Burnout’s experience, Mapping Burnout’s tools, Capturing Burnout’s locations"
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Next phase:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Companion now available",
+                            "Freud on Burnout, Narcissism in Burnout, Nihilism in Burnout, Burnout’s 3 parts, Story of Burnout, Meet Burnout’s obsessive analyst, Intro",
+                            "Burnout’s production pickle, Evolving Burnout’s covers, Scripting Burnout’s summaries, Editing Burnout’s theme, Evolving Burnout’s videography, Not quitting Burnout"
+                        ]
+                    },
+                    {
+                        "key": 62,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Covers",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Post covers have remained satisfactory and rather consistent across this latest wave of content, so there was only a minor styling adjustment needed to better display text on meta images both on Substack and on social media.",
+                            "But considering the upcoming release of video summaries, it was important to sync the cover images across most, if not all, already published posts.",
+                            "This provided an opportunity to also organise photo and graphic assets."
+                        ]
+                    },
+                    {
+                        "key": 63,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Audience-specific",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Substack includes a new audience-specific content feature, allowing creators to add condition blocks in posts and pages.",
+                            "Although Burnout has began gradually rolling it out across new and already published posts and pages alike, this feature will be properly introduced with its own dedicated post, once enough iterations lead to a satisfactory level of maturity, thus solidifying it as part of the meta-experience.",
+                            "It’s important to remember that Burnout’s story chapters will be locked behind a paid subscription, using this particular feature.",
+                            "But more on that in the future."
+                        ]
+                    },
+                    {
+                        "key": 64,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

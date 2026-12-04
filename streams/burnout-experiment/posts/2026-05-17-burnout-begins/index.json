@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 528,
+        "cover_key": 0,
+        "authors": [
+            "George Kary"
+        ]
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Introduces BURNOUT as a human-made, AI-augmented multimedia experiment about an Ego confronting Id and Superego through distorted backpacking memories.",
+            "key_takeaways_max_5_140_chars": [
+                "The project explores storytelling, film craft and multiple formats.",
+                "AI supports research and iteration; humans create the content.",
+                "The reverse-ordered story exposes travel, emotional and identity layers."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Ego, Id and Superego embody internal misalignment.",
+                "The series spans 3 parts and 19 chapters."
+            ],
+            "conclusion_max_240_chars": "BURNOUT uses a raw, layered story to confront the gap between public narratives and private absurdity while documenting multidisciplinary upskilling."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "BURNOUT is George Kary’s experimental, multidisciplinary series exploring storytelling, multimedia production, rapid upskilling and internal misalignment.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How does BURNOUT use AI?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "AI supports research, testing, context compilation and iteration, but humans create the series’ text, images and videos.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the story’s central conflict?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Ego, Id and Superego remain internally misaligned while the Ego insists that travel has cured burnout.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the story told mostly in reverse?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The reverse chronology exposes how memories and their interpretations unravel layer by layer.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How is BURNOUT structured?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It spans 104 days in three parts and 19 chapters, with each chapter paired with a short-form mood-setting video.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "acceptance.json",
+            "analysis.json",
+            "assurance.json",
+            "content.json",
+            "distribution.json",
+            "related.json"
+        ]
+    }
+}

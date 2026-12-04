@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "cover_key": 91,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 52
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A collection of Burnout logo designs built to visualise the internal conflict among its three characters, loosely inspired by Freud's Id, Superego and Ego.",
+            "key_takeaways_max_5_140_chars": [
+                "The logo is designed as a sequence rather than a static brand mark.",
+                "Its purpose is to show the three characters interfering with one another inside the story's mind-space."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Burnout has one lead and two supporting characters.",
+                "The logo functions as a vehicle for visualising internal conflict."
+            ],
+            "conclusion_max_240_chars": "Burnout's logo system is part of the narrative machinery: it turns character interaction and psychological conflict into a repeatable visual sequence."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What role does the BURNOUT logo play beyond identifying the brand?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The logo is designed to work as a sequence that visualizes the internal conflict among the story’s three characters, loosely representing Freud’s Id, Superego, and Ego.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

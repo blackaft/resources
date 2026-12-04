@@ -1,0 +1,24 @@
+{
+    "meta": {
+        "summary": "Index of available media for the Burnout Experiment"
+    },
+    "data": {
+        "dir": "media/",
+        "manifest": [
+            "carousels/",
+            "collages/",
+            "covers/",
+            "creatives/",
+            "diagrams/",
+            "mockups/",
+            "photos/",
+            "index.carousels.json",
+            "index.collages.json",
+            "index.covers.json",
+            "index.creatives.json",
+            "index.diagrams.json",
+            "index.mockups.json",
+            "index.photos.json"
+        ]
+    }
+}

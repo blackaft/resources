@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "cover_key": 230,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 162
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A roundup of six new Burnout materials covering the content calendar, video evolution, theme-video production, logo symbolism and two audiovisual cover collections.",
+            "key_takeaways_max_5_140_chars": [
+                "The content calendar links publishing flow, YouTube and chapter release dates.",
+                "Video BTS follows Burnout from DJI Neo experiments through the wedding run and later studies.",
+                "Theme videos combine House M.D. and World War Z influences with a three-act logo sequence.",
+                "Logo symbolism explains the box, underscore, OUT and BURN as parts of the mind."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The story has an intro, prologue, three parts and epilogue.",
+                "Evolution of covers and YouTube playlist covers are the audiovisual additions.",
+                "Creator and companion pages are also available."
+            ],
+            "conclusion_max_240_chars": "The roundup shows Burnout's production system converging: schedule, video language, logo meaning and distribution assets now reinforce one connected story-world."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What new BURNOUT materials and updates does this post point to?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It highlights a content calendar, video production history and theme video process, logo symbolism, cover evolution, YouTube playlist covers, chapter release dates, and new creator and companion pages.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why does the post describe Substack as important to BURNOUT’s development?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The post says the project’s many iterations would not have survived without Substack, which supports the ongoing progression of the public experiment.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

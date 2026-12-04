@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-22-covers-now-updated",
+                "reason_to_use": "Connects still imagery from video summaries to Burnout’s Substack covers."
+            },
+            {
+                "slug": "2026-08-08-making-burnout-audiovisual",
+                "reason_to_use": "Explains the project’s move into video summaries and related audiovisual formats."
+            },
+            {
+                "slug": "2026-10-13-covers-for-youtube-playlists",
+                "reason_to_use": "Shows how video-related visuals are organized for distribution beyond Substack."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

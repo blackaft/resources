@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Provides the named pre-production collaboration example featuring Thanos Doumas."
+            },
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Provides the named case-study collaboration example."
+            },
+            {
+                "slug": "2026-08-08-making-burnout-audiovisual",
+                "reason_to_use": "Details the move into audio, video and short-form production."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Shows the asset-iteration work that supports the collaboration model."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 33,
+                "reason_to_use": "Character cover supports the Id-focused collaboration example."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the named case-study collaboration example."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports the shared visual-production and asset-archive context."
+            },
+            {
+                "key": 19,
+                "reason_to_use": "DIY studio photo supports the collaborative production environment."
+            }
+        ],
+        "external_max_5": []
+    }
+}

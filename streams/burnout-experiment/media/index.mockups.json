@@ -1,0 +1,261 @@
+{
+    "meta": {
+        "summary": "Index of available media of mockups for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "12": {
+                "filetype": "png",
+                "caption_max_240_chars": "Linktree mockup showing Burnout Series and George Kary profile pages with links to the project, social channels, and topic hubs.",
+                "depiction_max_240_chars": "Two side-by-side smartphone screens on black: the left shows Burnout Series; the right shows George Kary with links for Creatives, Travellers, Coders, and Writers.",
+                "alt_max_140_chars": "Two smartphone mockups show Burnout Series and George Kary Linktree pages.",
+                "associated_posts": [
+                    "2026-08-05-spreading-burnout"
+                ]
+            },
+            "13": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup displaying a ChatGPT-style page for Burnout Series with prompts to explore the latest, discuss the project or story, and review the author.",
+                "depiction_max_240_chars": "A laptop on black shows the Burnout Series title, George Kary byline, intro text, four prompt cards, and a ChatGPT input bar.",
+                "alt_max_140_chars": "Laptop displaying a Burnout Series ChatGPT page with four conversation prompts.",
+                "associated_posts": [
+                    "2026-08-05-spreading-burnout"
+                ]
+            },
+            "15": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic comparing Burnout’s previous and current logo variations.",
+                "depiction_max_240_chars": "Black graphic comparing two white Burnout wordmarks: v1 has a thin box around BURN and an underline under OUT; v2 uses a heavier box around BURN.",
+                "alt_max_140_chars": "Graphic comparing two black-and-white Burnout logo variations labeled v1 and v2.",
+                "associated_posts": [
+                    "2026-08-08-making-burnout-audiovisual"
+                ]
+            },
+            "17": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup showing Burnout Series notification settings on Substack.",
+                "depiction_max_240_chars": "The laptop screen shows Substack notifications for Burnout Series, Updates, Author’s Notes, Behind the Scenes, and Podcast, with orange toggles enabled.",
+                "alt_max_140_chars": "Laptop showing Substack notification settings for Burnout Series.",
+                "associated_posts": [
+                    "2026-08-12-manage-your-burnout"
+                ]
+            },
+            "27": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showcasing Burnout's covers for Part One.",
+                "depiction_max_240_chars": "Nine black chapter posters labeled Chapter 01 through Chapter 09 each feature a centered smartphone post mockup over grayscale and color imagery.",
+                "alt_max_140_chars": "Nine black Burnout chapter posters, each with a centered smartphone post mockup.",
+                "associated_posts": [
+                    "2026-08-20-burnouts-memories-are-lies"
+                ]
+            },
+            "28": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showcasing Burnout's covers for Part Two and Part Three.",
+                "depiction_max_240_chars": "Ten black chapter posters labeled Chapter 10 through Chapter 19 each feature a centered smartphone post mockup over grayscale and color imagery.",
+                "alt_max_140_chars": "Ten black Burnout chapter posters, each with a centered smartphone post mockup.",
+                "associated_posts": [
+                    "2026-08-20-burnouts-memories-are-lies"
+                ]
+            },
+            "32": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup displaying the Burnout Series AI companion.",
+                "depiction_max_240_chars": "A laptop screen shows a white ChatGPT-style page titled Burnout Series by George Kary, with four prompt cards for exploring, discussing, and reviewing the project.",
+                "alt_max_140_chars": "Laptop displaying the Burnout Series AI companion with four prompt cards.",
+                "associated_posts": [
+                    "2026-08-22-digitising-burnouts-experience"
+                ]
+            },
+            "43": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup displaying Burnout's Part One: Dissonance page on Substack.",
+                "depiction_max_240_chars": "A laptop on black displays a Burnout page titled “Part One: Dissonance,” with a large opening quote, navigation links, and a blue-lit portrait image strip below.",
+                "alt_max_140_chars": "Laptop displays Burnout's Part One: Dissonance page with an opening quote and portrait image.",
+                "associated_posts": [
+                    "2026-09-06-back-from-your-burnout"
+                ]
+            },
+            "44": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup displaying Burnout's About page on Substack.",
+                "depiction_max_240_chars": "A laptop on black shows an About page headed “Welcome to the Burnout Series,” with paragraphs about the project, orange links, a centered closing statement, and a story link.",
+                "alt_max_140_chars": "Laptop showing the Burnout Series About page with project text and a story link.",
+                "associated_posts": [
+                    "2026-09-06-back-from-your-burnout"
+                ]
+            },
+            "46": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup showing Burnout's audio thoughts post with two Id character portraits.",
+                "depiction_max_240_chars": "A laptop displays a dark Burnout post with text, an audio player, and two side-by-side blue-lit portraits labeled as the Id character's initial and end states in Part Three.",
+                "alt_max_140_chars": "Laptop shows a Burnout post with an audio player and two blue-lit portraits of the Id character.",
+                "associated_posts": [
+                    "2026-09-12-mockups-now-available"
+                ]
+            },
+            "49": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup showing a Burnout post about updating cover images, with audio thoughts and video summary options.",
+                "depiction_max_240_chars": "A laptop displays a dark Burnout post titled \"Updating Burnout's cover images for posts.\" The post includes a blurred image of white quadcopters and controls labeled Audio Thoughts and Video Summary.",
+                "alt_max_140_chars": "Laptop showing a Burnout post about cover images with Audio Thoughts and Video Summary controls.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "62": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s draft posts on Substack.",
+                "depiction_max_240_chars": "A laptop displays a dark Posts page with several Burnout entries, including content reviews, audio welcome scripting, videography history, logo sequences, and cover evolution.",
+                "alt_max_140_chars": "Laptop mockup showing a dark Posts page with multiple Burnout entries.",
+                "associated_posts": [
+                    "2026-09-18-reviewing-burnouts-content"
+                ]
+            },
+            "63": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s template for covers on Canva.",
+                "depiction_max_240_chars": "A laptop shows a Canva editor with a dark Author’s Notes cover on the first page and another Burnout-branded cover visible on the second page.",
+                "alt_max_140_chars": "Laptop mockup showing Canva editing Burnout cover designs.",
+                "associated_posts": [
+                    "2026-09-18-reviewing-burnouts-content"
+                ]
+            },
+            "64": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s use of audience-specific content on Substack.",
+                "depiction_max_240_chars": "A dark editor displays separate content areas for a not-subscribed audience and everyone else, including an email subscription form and an audio placeholder.",
+                "alt_max_140_chars": "Substack editor mockup showing different content for subscribers and other readers.",
+                "associated_posts": [
+                    "2026-09-18-reviewing-burnouts-content"
+                ]
+            },
+            "67": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s updated covers for Author’s Notes.",
+                "depiction_max_240_chars": "A laptop displays an Author’s Notes page with a Latest/Top selector, search icon, and a grid of Burnout cover cards featuring portraits and a blue globe.",
+                "alt_max_140_chars": "Laptop mockup showing an Author’s Notes page with a grid of Burnout cover cards.",
+                "associated_posts": [
+                    "2026-09-22-covers-now-updated"
+                ]
+            },
+            "68": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s updated covers for Behind the Scenes.",
+                "depiction_max_240_chars": "A laptop displays a Behind the Scenes page with a Latest/Top selector and a grid of posts about producing covers, reviewing content, and structuring posts.",
+                "alt_max_140_chars": "Laptop mockup showing a Behind the Scenes page with Burnout project posts.",
+                "associated_posts": [
+                    "2026-09-22-covers-now-updated"
+                ]
+            },
+            "69": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s updated covers for Updates (project summaries, new/scheduled content and new features).",
+                "depiction_max_240_chars": "A laptop displays an Updates page labeled for status, feature, and project updates, with a Latest/Top selector and a grid of posts with cover thumbnails.",
+                "alt_max_140_chars": "Laptop mockup showing Burnout’s Updates page with a grid of project posts.",
+                "associated_posts": [
+                    "2026-09-22-covers-now-updated"
+                ]
+            },
+            "77": {
+                "filetype": "png",
+                "caption_max_240_chars": "Laptop mockup displaying six Burnout article cards.",
+                "depiction_max_240_chars": "A silver laptop on a black background shows a dark publication page with six image-led cards, including titles such as Meet Burnout's raw instinct and Burnout's characters.",
+                "alt_max_140_chars": "Laptop displaying six Burnout article cards on a dark page.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "192": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Series mockup showing a laptop with an interactive project page.",
+                "depiction_max_240_chars": "A silver laptop on a black background displays a dark Burnout Series page by George Kary, with four navigation buttons and a chat input bar.",
+                "alt_max_140_chars": "Laptop displaying a dark Burnout Series project page with four buttons.",
+                "associated_posts": [
+                    "2026-10-09-snapshot-of-substacks-about-page"
+                ]
+            },
+            "206": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out logo mockup showing the boxed logo element on a laptop screen.",
+                "depiction_max_240_chars": "A silver laptop on a black background displays a blank black screen with a white rectangular outline centered; small Burn Out branding appears below.",
+                "alt_max_140_chars": "Laptop mockup with a white rectangle outline on a black screen.",
+                "associated_posts": [
+                    "2026-10-12-symbolism-of-burnouts-logo"
+                ]
+            },
+            "207": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out logo mockup showing a white box and underline on a laptop screen.",
+                "depiction_max_240_chars": "A silver laptop on black displays a white rectangular outline at left and a separate horizontal underline at right on its black screen; Burn Out branding appears below.",
+                "alt_max_140_chars": "Laptop mockup with a white box and underline on a black screen.",
+                "associated_posts": [
+                    "2026-10-12-symbolism-of-burnouts-logo"
+                ]
+            },
+            "208": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out logo mockup showing a white box, “OUT,” and an underline on a laptop screen.",
+                "depiction_max_240_chars": "A silver laptop on black displays a white rectangular outline, large “OUT” lettering, and a horizontal underline on its black screen; Burn Out branding appears below.",
+                "alt_max_140_chars": "Laptop mockup showing a white box, OUT lettering, and an underline.",
+                "associated_posts": [
+                    "2026-10-12-symbolism-of-burnouts-logo"
+                ]
+            },
+            "209": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out logo mockup showing the complete white BURN OUT mark on a laptop screen.",
+                "depiction_max_240_chars": "A silver laptop on black displays large white “BURN” inside a rectangle beside “OUT” with an underline on its black screen; Burn Out branding appears below.",
+                "alt_max_140_chars": "Laptop mockup displaying the complete white BURN OUT logo.",
+                "associated_posts": [
+                    "2026-10-12-symbolism-of-burnouts-logo"
+                ]
+            },
+            "214": {
+                "filetype": "png",
+                "caption_max_240_chars": "Audiovisuals Studio cover with a green-tinted side profile against an outdoor landscape.",
+                "depiction_max_240_chars": "A green-tinted cover shows a person in side profile wearing glasses against a distant outdoor landscape. Waveform, play, laptop, and branching icons sit above “Audiovisuals”; Studio and Burn Out branding appear below.",
+                "alt_max_140_chars": "Green-tinted Audiovisuals Studio cover with a side profile and outdoor landscape.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "223": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s scaffold for the logo sequence on CapCut.",
+                "depiction_max_240_chars": "A laptop screen shows CapCut with a vertical logo-sequence timeline, multiple video and graphic tracks, media thumbnails, and a Details panel.",
+                "alt_max_140_chars": "Laptop displaying a CapCut timeline with layered tracks for a logo sequence.",
+                "associated_posts": [
+                    "2026-10-13-producing-burnouts-theme-videos"
+                ]
+            },
+            "226": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s playlists on the creator’s YouTube channel.",
+                "depiction_max_240_chars": "A laptop displays a dark YouTube channel page with Soundtrack and Materials playlists, video thumbnails, titles, creators, durations, and play controls.",
+                "alt_max_140_chars": "Laptop showing Burnout soundtrack and materials playlists on YouTube.",
+                "associated_posts": [
+                    "2026-10-14-burnouts-content-calendar"
+                ]
+            },
+            "227": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s list of the story’s chapters on Substack.",
+                "depiction_max_240_chars": "A laptop shows a dark publication page listing Part Three: Convergence and Chapters 15–18, each with a subtitle and green or illustrated thumbnail.",
+                "alt_max_140_chars": "Laptop showing Burnout story chapters listed on a dark page.",
+                "associated_posts": [
+                    "2026-10-14-burnouts-content-calendar"
+                ]
+            },
+            "228": {
+                "filetype": "png",
+                "caption_max_240_chars": "Mockup showcasing Burnout’s homepage story module on Substack.",
+                "depiction_max_240_chars": "A silver laptop on a black background displays a dark Burnout page with story cards, green Intro and Prologue tiles, a Part One: Dissonance image, and navigation links.",
+                "alt_max_140_chars": "Laptop displaying Burnout’s dark story page with green episode cards.",
+                "associated_posts": [
+                    "2026-10-14-burnouts-content-calendar"
+                ]
+            }
+        }
+    }
+}

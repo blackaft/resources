@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "cover_key": 202,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 286
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A snapshot of Burnout's creator page for George Kary, tracing his path from poverty and delivery management to digital nomadism and the multidisciplinary experiment behind the story.",
+            "key_takeaways_max_5_140_chars": [
+                "George Kary self-taught across delivery, launches, AI adoption, storytelling and creative disciplines.",
+                "Burnout emerged near Athens before the three-month backpacking trip that inspired its story.",
+                "The project is a public sandbox for up-skilling through the necessity of delivering a real work.",
+                "Its plot twist connects the story to the deconstruction of the creator's established identity."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "His career spans 20 years, 2M+ in budgets and 100+ projects.",
+                "Blackaft was founded in 2024.",
+                "A DJI Neo flight near Athens became an anchor for the plot twist."
+            ],
+            "conclusion_max_240_chars": "The creator page positions Burnout as both George Kary's story and the deliberate reconstruction of his next professional and personal chapter."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is the purpose of George Kary’s creator page?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It is part of BURNOUT’s onboarding, alongside updated About and AI pages, and is written to align with how the creator is presented on other channels.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "How did George Kary’s experience lead to BURNOUT?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "After starting as a dishwasher, he taught himself delivery management and founded Blackaft in 2024. He became a digital nomad in 2025; a backpacking trip and an idea conceived near Athens helped inspire BURNOUT.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

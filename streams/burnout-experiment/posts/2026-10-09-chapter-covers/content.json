@@ -1,0 +1,109 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 99,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT’s story includes 19 chapters, but all of them are also complemented by short-form videos. Platforms like Instagram, TikTok and even YouTube Shorts offer the ability to set a custom cover, one that is not directly taken from the video’s own timeline (a specific frame).",
+                            "They need to be clear and they also need to convey the plot twist."
+                        ]
+                    },
+                    {
+                        "type": "media",
+                        "variation": "carousel",
+                        "items": [
+                            {
+                                "key": 99,
+                                "category": "cover"
+                            },
+                            {
+                                "key": 100,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 101,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 102,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 103,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 104,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 105,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 106,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 107,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 108,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 109,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 110,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 111,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 112,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 113,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 114,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 115,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 116,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 117,
+                                "category": "carousel"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

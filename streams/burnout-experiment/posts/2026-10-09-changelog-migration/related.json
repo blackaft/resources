@@ -1,0 +1,19 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-10-sitemap-updates",
+                "reason_to_use": "Explains the site and navigation structure around the move toward dedicated Studio posts."
+            },
+            {
+                "slug": "2026-10-11-16-new-10-scheduled-superego-studio-and-10k",
+                "reason_to_use": "Reports on the Studio and site architecture after the changelog migration."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

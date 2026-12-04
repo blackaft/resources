@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 2,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 488
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains BURNOUT’s human-made, AI-augmented creative stance and its repository workflow for testing launches, pivots and AI adoption.",
+            "key_takeaways_max_5_140_chars": [
+                "Humans create all text, images and video.",
+                "AI supports context building, research and post-mortems.",
+                "The setup is agnostic to tools and models."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The workflow improves as the repository grows.",
+                "Every post now has a machine-readable prompt."
+            ],
+            "conclusion_max_240_chars": "BURNOUT presents AI as infrastructure for human creativity: machines organise context while people remain responsible for the work."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Who creates BURNOUT’s content?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Humans create the project’s text, images and videos. AI augments the surrounding research and production process.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does AI augmentation do in the project?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It supports research, context building, data transformation and post-mortem refinement of human-made content and metrics.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which AI tools have supported BURNOUT?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project initially used ChatGPT and later Gemini, while its philosophy remains agnostic toward tools and models.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was record keeping difficult?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Conversations in AI tools were locked to individual sessions, making their context difficult to reuse across chats.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the project’s human-machine division?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Machines operate behind the scenes for context and workflow support; humans remain responsible for the public creative output.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

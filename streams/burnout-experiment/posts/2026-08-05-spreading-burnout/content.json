@@ -1,0 +1,112 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 11,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT intentionally lives inside an ecosystem of platforms, all revolving around Substack - the primary publishing medium. This, is in par with the project’s up-skilling philosophy; amidst tackling the nuances of all the creative and non-creative parts in equal measure, it felt prudent to enter the ring and also fight the beast that is media publishing and content distribution.",
+                            "But, that’s not enough of a challenge these days; what about the distribution of context and the rising mechanical titan humans whimsically call AI?",
+                            "Let’s just dissect and take this, as expected, step by step."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Links",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Central hubs are of paramount importance.",
+                            "What initially started as a dedicated links page on Substack was quickly buried beneath the content itself - and the ecosystem. Let’s face it, audiences are not exactly chilling on homepages these days, much less frantically navigating to unbury your carefully crafted funnel themselves.",
+                            "This is where Linktree came in to solve the conundrum.",
+                            "Offering a way to cover both links and onboarding."
+                        ]
+                    },
+                    {
+                        "key": 12,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "On that note - if you’re into the music parts, George Kary has started curating public playlists on YouTube. One for the music used in the project’s trailers/teasers. And one for the mood setting chapter intros."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Logline",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Initially, the logline on descriptions was:"
+                        ]
+                    },
+                    {
+                        "type": "blockquote",
+                        "items": [
+                            "He backpacked to fix burnout. But burnout was just a battlefield. To heal, he must end the war.",
+                            "But, that didn’t do any justice to the experimental nature of either the project or the story. Neither are presented in final format, which means the actual logline is neither just about the story nor the project: it’s about both.",
+                            "So, the current iteration now publicly available is:",
+                            "An experimental story about the bullshit lies we tell ourselves, created by George Kary.",
+                            "Adjusted a little bit to accommodate the format limitations of the ecosystem’s various distribution channels.",
+                            "Also keeps the intended absurdity."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Context",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Which brings us to the context distribution thesis."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Content for humans.",
+                            "Context for their machines."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It’s a little bit weird thinking about it, but there’s definitely not escaping the pervasiveness of AI.",
+                            "So the distribution of a knowledge base for the project (generally referred to as vaults for LLMs but the jury’s still out) tied nicely with Blackaft’s other projects, presenting a golden opportunity to immediately sandbox it.",
+                            "Since ChatGPT remains, to this date, the most generally accessible AI wrapper - though a case can be argued for Gemini, but Google does not seem to pay attention to share-ability, vis-a-vis Gems and NotebookLMs - creating a Custom GPT that only requires a free account, was a natural part of the process.",
+                            "Still, imagine the surprise to find out your silly little experimental AI companion about a whacky experimental project is nearing 100+ conversations.",
+                            "But, the project is sticking to its core design principle:",
+                            "AI is NOT generating any content for humans."
+                        ]
+                    },
+                    {
+                        "key": 13,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            }
+        ]
+    }
+}

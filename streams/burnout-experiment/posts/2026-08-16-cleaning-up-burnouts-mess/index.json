@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 18,
+        "estimated_reading_time_in_minutes": 4,
+        "total_number_of_words": 674
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Shares five lessons from BURNOUT’s first year: choose the right metric, learn craft basics, build structure and accept your on-camera self.",
+            "key_takeaways_max_5_140_chars": [
+                "Optimise for awareness when positioning.",
+                "Story needs hero, conflict, resolution and curiosity.",
+                "Lighting, audio and composition matter."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "A multi-modal hub can organise chaos.",
+                "Detach ego from self-worth and publish."
+            ],
+            "conclusion_max_240_chars": "BURNOUT’s mess becomes a playbook: clarify the goal, strengthen the craft, create structure and publish before self-consciousness stops you."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is the first lesson from BURNOUT’s development?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Avoid vanity metrics and decide whether the goal is selling or positioning. Positioning calls for awareness rather than conversion optimisation.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What storytelling basics does the project recommend?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Every story needs a hero, conflict and resolution, with cliffhangers or curiosity loops supporting retention.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What production quality should creators prioritise?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Learn and improve lighting, audio mixing and composition. Household items and inexpensive software can be enough to begin.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why are operations important?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Project management, structure and a central hub help organise chaotic multidisciplinary work even when they offer no immediate return.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How should creators approach themselves on camera?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Treat the face, voice and body language as compositional elements, separating technical self-observation from self-worth.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

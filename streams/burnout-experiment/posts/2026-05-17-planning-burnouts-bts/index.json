@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "cover_key": 1,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 90
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Lists planned Behind the Scenes episodes covering narrative theory, character design, audiovisual craft, publishing and metrics.",
+            "key_takeaways_max_5_140_chars": [
+                "The plan covers Pixar, Campbell, Snyder and Nolan.",
+                "It includes acts, beats, devices and episodic scripting.",
+                "Production topics include lighting, grading, sound and editing."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Character episodes focus on Id, Superego and Ego.",
+                "The making of BURNOUT is treated as a parallel story."
+            ],
+            "conclusion_max_240_chars": "The BTS roadmap documents both narrative decisions and the practical disciplines needed to deliver BURNOUT."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT’s behind-the-scenes content about?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It examines the creative, narrative, audiovisual and distribution methods used to make the series.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which storytelling frameworks are planned for the BTS episodes?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Planned topics include Pixar’s three-layer narrative, Campbell’s monomyth, Snyder’s logline and Nolan’s nonlinear timelines.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Which production disciplines will the BTS cover?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The list includes scripting, episodic formats, short-form adaptation, lighting, color, sound design, editing, travel footage and social metrics.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How do the BTS episodes relate to the main series?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They function as a meta layer, explaining how the story and its multimedia experience were constructed.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

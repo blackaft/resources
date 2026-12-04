@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "cover_key": 214,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 52
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A visual history of Burnout's reel-cover experiments across Instagram and TikTok, focused on how carousels and reels appear together in profile grids over time.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout repeatedly tested reel covers and carousel layouts on social media.",
+                "The experiments focused on the displayed grid rather than only individual assets.",
+                "The collection spans several months from 2025 into 2026."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Instagram and TikTok were the main testing platforms.",
+                "The post documents iterative visual learning."
+            ],
+            "conclusion_max_240_chars": "The cover evolution shows Burnout treating social profiles as designed compositions, using repeated experiments to learn how the project reads at a glance."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What was BURNOUT testing with its social media reel covers?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "From 2025 into 2026, George Kary experimented with how carousel and reel covers appeared in Instagram and TikTok grids, focusing on the displayed layout.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

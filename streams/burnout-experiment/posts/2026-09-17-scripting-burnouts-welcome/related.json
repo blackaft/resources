@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-07-28-audio-now-available",
+                "reason_to_use": "Introduces the audio-welcome feature whose scripting is formalised here."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Places the audio welcome first in the repeatable post header."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Adds the multi-author and podcast collaboration context relevant to introductions."
+            },
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Provides examples of posts using video summaries and audio greetings together."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 9,
+                "reason_to_use": "Features cover supports the audio-enabled publishing feature."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup supports the repeatable presentation of multimedia posts."
+            },
+            {
+                "key": 60,
+                "reason_to_use": "Editorial-structure cover supports the template and process discussion."
+            }
+        ],
+        "external_max_5": []
+    }
+}

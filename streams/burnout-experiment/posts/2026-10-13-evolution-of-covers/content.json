@@ -1,0 +1,68 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 214,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has a track record of experimenting with reel covers on social media, but efforts have focused on the displayed layout. Across the span of several months from 2025 and leading into 2026, George Kary played with carousels and reels on both IG and TK to see how things look in grids."
+                        ]
+                    },
+                    {
+                        "key": 215,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 216,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 217,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 218,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 219,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 220,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 221,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    }
+                ]
+            }
+        ]
+    }
+}

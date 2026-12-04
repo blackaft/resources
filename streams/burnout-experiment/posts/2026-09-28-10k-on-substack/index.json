@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "cover_key": 90,
+        "estimated_reading_time_in_minutes": 1,
+        "total_number_of_words": 132
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A celebratory note marking 10,000 Substack views since Burnout's May launch, with gratitude for quiet readers and a reminder that the project is already underway despite no release date.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout reached 10,000 views after launching on Substack in May.",
+                "The milestone came with only 21 subscribers, so most traffic came from visitors.",
+                "The post values time and attention as support beyond vanity metrics.",
+                "There is still no release date because Burnout is already running."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The project began around September 2025.",
+                "The author asks who the quiet visitors are.",
+                "The major releases are framed as being just around the corner."
+            ],
+            "conclusion_max_240_chars": "The milestone celebrates an unexpectedly broad, mostly quiet audience and hints that Burnout's real release is embedded in its ongoing construction."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What did BURNOUT’s 10,000 Substack views amount to in subscribers?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The post reports 10,000 views and 21 subscribers, noting that most traffic came from visitors.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why does the post say BURNOUT is already running despite no recent release dates?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "The project had been underway since around September 2025 and officially launched on Substack in May 2026. The post hints that its activity and upcoming material are already in motion.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

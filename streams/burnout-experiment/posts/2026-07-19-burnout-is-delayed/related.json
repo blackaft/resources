@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-07-26-planning-burnouts-phases",
+                "reason_to_use": "Maps the release phases and content formats behind the expanded plan."
+            },
+            {
+                "slug": "2026-07-28-audio-now-available",
+                "reason_to_use": "Documents one of the additional distribution formats introduced during the expansion."
+            },
+            {
+                "slug": "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct",
+                "reason_to_use": "Shows the next scheduled-content cycle and the move into video summaries."
+            },
+            {
+                "slug": "2026-09-06-back-from-your-burnout",
+                "reason_to_use": "Recaps the project's phased build-up after the schedule changes."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 39,
+                "reason_to_use": "Phase-update cover supports the expanded release and scheduling context."
+            },
+            {
+                "key": 41,
+                "reason_to_use": "Pipeline diagram supports the planned distribution and production expansion."
+            },
+            {
+                "key": 43,
+                "reason_to_use": "Story mockup supports the decision to release the complete book experience."
+            }
+        ],
+        "external_max_5": []
+    }
+}

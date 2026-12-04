@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "cover_key": 198,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 263
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A navigation and information-architecture update establishing Substack as Burnout's source of truth while preparing the ecosystem for multimedia expansion.",
+            "key_takeaways_max_5_140_chars": [
+                "The project moved from burnoutseries to burnoutexperiment with redirects.",
+                "New Explore with AI, Meet the creator and Studio areas were added.",
+                "Homepage discovery, newsletter layouts, post footers and navigation were simplified or restored.",
+                "Instagram and footer links were refocused toward YouTube."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The About page now reflects the new sections.",
+                "Posts received visitor and subscriber footer templates.",
+                "The homepage gained a Discover it raw section."
+            ],
+            "conclusion_max_240_chars": "The sitemap work gives Burnout a clearer standalone structure, aligning its story, creator, AI and multimedia destinations before the next rollout."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT’s source of truth, and why is navigation being updated?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Substack remains the ecosystem’s single source of truth. The updates make it work more like a standalone site, with clearer navigation and pages for visitors.",
+                "answer_by_llm": "GPT-6 Luna"
+            },
+            {
+                "question_max_140_chars": "What were notable changes in the sitemap and homepage?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "Changes included a renamed project subdomain with redirects, Explore with AI and creator pages, a Studio newsletter, updated homepage sections and recommendations, revised post footers, and refocused social links.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

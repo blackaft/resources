@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-05-17-burnout-begins",
+                "reason_to_use": "Introduces the reverse chronology and layered interpretation of memory."
+            },
+            {
+                "slug": "2026-07-29-you-got-burnout-wrong",
+                "reason_to_use": "Explains how the apparent meaning of the memories is overturned."
+            },
+            {
+                "slug": "2026-08-18-odyssey-of-burnout",
+                "reason_to_use": "Provides the objective journey context against which recollection is distorted."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Shows the Id's role in interfering with the Ego's recollection."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 25,
+                "reason_to_use": "Author's Notes cover visually supports memory, interpretation and layered recollection."
+            },
+            {
+                "key": 23,
+                "reason_to_use": "Italy route map provides an objective geographic reference for the remembered journey."
+            },
+            {
+                "key": 24,
+                "reason_to_use": "Greece route map provides an objective geographic reference for the remembered journey."
+            },
+            {
+                "key": 34,
+                "reason_to_use": "Character collage supports the gap between the Ego's account and other perspectives."
+            }
+        ],
+        "external_max_5": []
+    }
+}

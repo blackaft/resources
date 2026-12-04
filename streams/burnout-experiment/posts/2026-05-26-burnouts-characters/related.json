@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-07-22-burnouts-story-construct",
+                "reason_to_use": "Explains why the three characters became the story's binding conflict."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Expands the Id's dramatic role, misdirection and blue visual identity."
+            },
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Introduces the Superego as the moral judge opposing the Ego and Id."
+            },
+            {
+                "slug": "2026-07-29-you-got-burnout-wrong",
+                "reason_to_use": "Provides context for the character meanings that are reinterpreted by the final twist."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 33,
+                "reason_to_use": "Beanie-wearing blue-and-red portrait visually supports the secondary-character treatment."
+            },
+            {
+                "key": 34,
+                "reason_to_use": "Character collage supports the staged emotional states and visual progression."
+            },
+            {
+                "key": 35,
+                "reason_to_use": "Character collage supports the Id's and Superego's changing reactions across the narrative."
+            },
+            {
+                "key": 37,
+                "reason_to_use": "Character collage supports the Id's intervention and misdirection function."
+            }
+        ],
+        "external_max_5": []
+    }
+}

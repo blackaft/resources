@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Provides the digital-experience context for the redesigned UI mockups."
+            },
+            {
+                "slug": "2026-08-12-manage-your-burnout",
+                "reason_to_use": "Is explicitly identified as one of the posts receiving updated mockups."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Defines where mockups belong and how they should be captioned."
+            },
+            {
+                "slug": "2026-09-14-upgrading-burnouts-covers",
+                "reason_to_use": "Connects mockup presentation to the project's wider visual-system iteration."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 44,
+                "reason_to_use": "Project mockup supports the centralised About and homepage presentation."
+            },
+            {
+                "key": 43,
+                "reason_to_use": "Story mockup supports the updated page-layout context."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Mockup supports the continuous-improvement and reusable-template discussion."
+            }
+        ],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 168,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT includes three characters, but all of them are supposed to interact in someone’s head. It was important to focus on facial expressions, specific narrative devices (colors and layers of clothes) and lighting and composition to express that “dream state”; all of which are visual storytelling elements figured out from scratch.",
+                            "Whereas the main character (Ego) is more grounded in reality, the secondary characters (Id and Superego) are Freud’s subconscious and preconscious.",
+                            "Still, they’re human, even if they’re part of a single one."
+                        ]
+                    },
+                    {
+                        "key": 169,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 170,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "type": "media",
+                        "variation": "carousel",
+                        "items": [
+                            {
+                                "key": 168,
+                                "category": "cover"
+                            },
+                            {
+                                "key": 169,
+                                "category": "collage"
+                            },
+                            {
+                                "key": 170,
+                                "category": "collage"
+                            },
+                            {
+                                "key": 171,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 172,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 173,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 174,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 175,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 176,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 177,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 178,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 179,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 180,
+                                "category": "carousel"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "media",
+                        "variation": "carousel",
+                        "items": [
+                            {
+                                "key": 168,
+                                "category": "cover"
+                            },
+                            {
+                                "key": 169,
+                                "category": "collage"
+                            },
+                            {
+                                "key": 170,
+                                "category": "collage"
+                            },
+                            {
+                                "key": 171,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 172,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 173,
+                                "category": "carousel"
+                            },
+                            {
+                                "key": 174,
+                                "category": "carousel"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

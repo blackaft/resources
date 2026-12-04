@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 90,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has been “running” since September-ish 2025, but it officially launched on Substack in May of this year. Not being your run-of-the-mill simple story premise but with an obfuscated project experience about, ah, making a story, imagine the surprise when it hit 10.000 views.",
+                            "Yes, that’s 21 subs, for real; most of the traffic is from visitors. Go figure.",
+                            "So, 2 things, really:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Who are you people lurking!?",
+                            "And, seriously, thanks for the support. For time spent, is support, you know; not everything is measured in vanity engagement metrics."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It’s been a year now, somewhat.",
+                            "So the really good stuff is just around the corner. How do you know? There hasn’t been a single release date since forever. Why?",
+                            "Because Burnout is already running.",
+                            "Catch up to the hints, will ya."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

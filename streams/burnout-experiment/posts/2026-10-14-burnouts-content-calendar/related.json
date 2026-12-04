@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-13-covers-for-youtube-playlists",
+                "reason_to_use": "Shows the cover system for the playlists listed in the calendar."
+            },
+            {
+                "slug": "2026-10-09-chapter-covers",
+                "reason_to_use": "Provides visual context for the chapters scheduled in this calendar."
+            },
+            {
+                "slug": "2026-10-14-evolving-burnouts-videos",
+                "reason_to_use": "Explains the video history behind the calendar’s distribution plan."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 224,
+                "reason_to_use": "Cover image for the publishing calendar."
+            },
+            {
+                "key": 225,
+                "reason_to_use": "Diagram mapping the content and distribution flow."
+            },
+            {
+                "key": 226,
+                "reason_to_use": "Mockup of the planned YouTube playlists."
+            },
+            {
+                "key": 227,
+                "reason_to_use": "Mockup accompanying the book release information."
+            },
+            {
+                "key": 228,
+                "reason_to_use": "Mockup of the planned Substack chapter rollout."
+            }
+        ],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-18-odyssey-of-burnout",
+                "reason_to_use": "Explains how the backpacking route became the story’s dramatic journey."
+            },
+            {
+                "slug": "2026-10-14-burnouts-content-calendar",
+                "reason_to_use": "Connects the travel carousels and their reverse chronology to the story’s release plan."
+            },
+            {
+                "slug": "2026-10-11-snapshot-of-the-creators-page",
+                "reason_to_use": "Provides biographical context for the creator’s backpacking trip."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

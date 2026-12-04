@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 11,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 462
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains BURNOUT’s platform ecosystem, updated logline and distribution of human content alongside machine-readable context.",
+            "key_takeaways_max_5_140_chars": [
+                "Substack remains the primary hub.",
+                "Linktree and YouTube playlists support navigation.",
+                "The project separates content for humans from context for AI."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "A Custom GPT provides an AI companion.",
+                "AI does not generate human-facing content."
+            ],
+            "conclusion_max_240_chars": "BURNOUT becomes a context-aware ecosystem for distributing both human experiences and usable AI knowledge."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT’s primary publishing platform?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Substack is the central publishing medium, with other platforms serving as complementary parts of the ecosystem.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why was Linktree introduced?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It centralises links and onboarding after the original Substack links page became buried under the growing ecosystem.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the project’s current logline?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "“An experimental story about the bullshit lies we tell ourselves, created by George Kary.”",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does “content for humans, context for machines” mean?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "People receive the creative work, while AI systems receive a knowledge base that helps them understand and distribute project context.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Does AI generate BURNOUT’s human-facing content?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "No. The project’s core principle is that AI may support analysis and distribution, but it does not generate content for humans.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

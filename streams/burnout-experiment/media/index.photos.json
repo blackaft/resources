@@ -1,0 +1,126 @@
+{
+    "meta": {
+        "summary": "Index of available media of photos for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "19": {
+                "filetype": "png",
+                "caption_max_240_chars": "Photo of Burnout’s DIY studio.",
+                "depiction_max_240_chars": "A dim room set up for filming contains chairs, a clothing rack, a standing mirror, boxes, a plant, and a bright floor lamp.",
+                "alt_max_140_chars": "Dim DIY studio with chairs, clothing rack, mirror, boxes, plant, and floor lamp.",
+                "associated_posts": [
+                    "2026-08-16-cleaning-up-burnouts-mess"
+                ]
+            },
+            "20": {
+                "filetype": "png",
+                "caption_max_240_chars": "Photo of Burnout’s DIY setup for the Id character.",
+                "depiction_max_240_chars": "Dark behind-the-scenes setup with an open cardboard box, a chair draped with fabric, blue accent lighting, a desk chair, and visible cables.",
+                "alt_max_140_chars": "Dark DIY filming setup with a cardboard box, draped chair, blue light, and cables.",
+                "associated_posts": [
+                    "2026-08-16-cleaning-up-burnouts-mess"
+                ]
+            },
+            "23": {
+                "filetype": "png",
+                "caption_max_240_chars": "Map graphic tracing a route through Italy with red location markers.",
+                "depiction_max_240_chars": "Satellite map of Italy and the Mediterranean shows a white route line connecting red markers from northern Italy through the peninsula and Sicily.",
+                "alt_max_140_chars": "Map of Italy with a white travel route and red location markers.",
+                "associated_posts": [
+                    "2026-08-18-odyssey-of-burnout"
+                ]
+            },
+            "24": {
+                "filetype": "png",
+                "caption_max_240_chars": "Map graphic showing Burnout locations across Greece.",
+                "depiction_max_240_chars": "A satellite map of Greece and nearby countries shows a white route connecting red location markers from northern Greece to Athens and the Peloponnese.",
+                "alt_max_140_chars": "Satellite map of Greece with a white route and red location markers.",
+                "associated_posts": [
+                    "2026-08-18-odyssey-of-burnout"
+                ]
+            },
+            "40": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic teaser for Burnout's Author's Note section.",
+                "depiction_max_240_chars": "A dark blue, tan, and brown blurred background carries navigation labels for Video Summary, Audio Thoughts, Mockups, and Flowcharts, with “Author's Note” centered in white script.",
+                "alt_max_140_chars": "Burnout graphic with section labels and “Author's Note” in white script over a blurred blue and brown background.",
+                "associated_posts": [
+                    "2026-08-31-5-new-7-scheduled-odyssey-lies-and-a-primal-instinct"
+                ]
+            },
+            "160": {
+                "filetype": "png",
+                "caption_max_240_chars": "Two people talk during a filmed studio interview, with a camera and lighting equipment visible.",
+                "depiction_max_240_chars": "In a dim studio, one person in a white shirt gestures while seated opposite another person seen from behind; a camera, microphone, chairs, and bright panel light surround them.",
+                "alt_max_140_chars": "Two people converse during a filmed interview in a dim studio.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "161": {
+                "filetype": "png",
+                "caption_max_240_chars": "Two people face each other in a dim studio interview setup.",
+                "depiction_max_240_chars": "A person in a black shirt sits at left listening while a person in a white shirt sits at right and gestures; studio shelves, a microphone, and window blinds fill the background.",
+                "alt_max_140_chars": "Two people seated face-to-face during a studio interview.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "162": {
+                "filetype": "png",
+                "caption_max_240_chars": "An empty studio room with chairs, a clothing rack, a mirror, and a lit floor lamp.",
+                "depiction_max_240_chars": "A wide room view shows two black chairs, a clothing rack with garments, a full-length mirror, dark window blinds, and a floor lamp.",
+                "alt_max_140_chars": "Empty studio room with two chairs, clothing rack, mirror, and floor lamp.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "163": {
+                "filetype": "png",
+                "caption_max_240_chars": "A dark studio workspace with a covered office chair, tripod, whiteboard, and desk lighting.",
+                "depiction_max_240_chars": "Backlit windows silhouette a covered office chair and a tripod; a blank whiteboard stands by the radiator, while a desk at right holds a monitor, plant, and blue-orange lights.",
+                "alt_max_140_chars": "Dark studio with a covered chair, tripod, whiteboard, and lit desk.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "164": {
+                "filetype": "png",
+                "caption_max_240_chars": "A staged studio room with chairs, a draped sofa, filming equipment, and an open doorway.",
+                "depiction_max_240_chars": "Two chairs frame a draped sofa; tripods, a ring light, shelving, a small lamp, and a water bottle stand around the room, with an open door and dark passage at the back.",
+                "alt_max_140_chars": "Studio room with chairs, draped sofa, tripods, ring light, and open doorway.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "165": {
+                "filetype": "png",
+                "caption_max_240_chars": "A production desk with a laptop, monitor, microphone, keyboard, and lighting equipment.",
+                "depiction_max_240_chars": "A wooden desk holds an open laptop, large monitor showing a Burn Out webpage, microphone, keyboard, mouse, cup, water bottle, books, and a boom-mounted light.",
+                "alt_max_140_chars": "Work desk with laptop, Burn Out webpage, microphone, keyboard, and monitor.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "166": {
+                "filetype": "png",
+                "caption_max_240_chars": "A cluttered workstation with a laptop, code monitor, calendar, notes, microphone, and desk lamp.",
+                "depiction_max_240_chars": "A red desk is covered with papers and sticky notes; a laptop displays a calendar, a monitor shows code, and a microphone, adjustable lamp, water bottles, cup, and storage boxes fill the workspace.",
+                "alt_max_140_chars": "Cluttered desk with laptop calendar, code monitor, notes, microphone, and lamp.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            },
+            "167": {
+                "filetype": "png",
+                "caption_max_240_chars": "A dark studio scene with a covered office chair facing a desk, tripod, and warm lamp.",
+                "depiction_max_240_chars": "A covered office chair sits in silhouette before a desk; a tripod stands by shaded windows on the left, while a warm wall lamp and blue accent lights illuminate plants at right.",
+                "alt_max_140_chars": "Silhouetted covered chair facing a desk beside a tripod and warm lamp.",
+                "associated_posts": [
+                    "2026-10-09-photos-of-the-projects-diy-nature"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,702 @@
+{
+    "meta": {
+        "summary": "Index of available media of carousels for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "92": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout logo in white on a black background.",
+                "depiction_max_240_chars": "Centered white “BURN OUT” wordmark: BURN sits inside a rectangle, while OUT appears above a horizontal underline.",
+                "alt_max_140_chars": "White BURN OUT logo centered on a black background.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "93": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout logo in black on a white background.",
+                "depiction_max_240_chars": "Centered black “BURN OUT” wordmark: BURN sits inside a rectangle, while OUT appears above a horizontal underline.",
+                "alt_max_140_chars": "Black BURN OUT logo centered on a white background.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "94": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout logo in white on a black square framed by a white border.",
+                "depiction_max_240_chars": "A white “BURN OUT” wordmark is centered on a black square, with a white border around the square and a white outer margin.",
+                "alt_max_140_chars": "White BURN OUT logo on black, framed by a white border.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "95": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout logo in black on a white square framed by a black border.",
+                "depiction_max_240_chars": "A black “BURN OUT” wordmark is centered on a white square, with a black border around the square and a black outer margin.",
+                "alt_max_140_chars": "Black BURN OUT logo on white, framed by a black border.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "96": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout wordmark in white on a black background.",
+                "depiction_max_240_chars": "The word BURN appears inside a white rectangular outline, while OUT sits to the right above a white underline.",
+                "alt_max_140_chars": "White Burnout wordmark on black, with BURN boxed and OUT underlined.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "97": {
+                "filetype": "png",
+                "caption_max_240_chars": "Wide Burnout wordmark in white on a black background.",
+                "depiction_max_240_chars": "The word BURN appears inside a large white rectangular outline, with OUT to the right and a white underline beneath it.",
+                "alt_max_140_chars": "Wide white Burnout logo on black, with BURN boxed and OUT underlined.",
+                "associated_posts": [
+                    "2026-10-09-brand-logos"
+                ]
+            },
+            "100": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 02 cover with a smartphone-style image of a blurred outdoor scene.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 02 and shows a centered smartphone mockup with a blurred city scene and social-media controls, flanked by grayscale photo details.",
+                "alt_max_140_chars": "Chapter 02 graphic with a smartphone-style outdoor image between grayscale photos.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "101": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 03 cover with a smartphone-style view of a domed building and blurred cityscape.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 03. A centered smartphone mockup shows a warm, blurred city view with a prominent dome, flanked by abstract grayscale images.",
+                "alt_max_140_chars": "Chapter 03 graphic with a smartphone image of a domed building and grayscale side images.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "102": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 04 cover with a smartphone-style image of a blurred ancient amphitheater.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 04 and centers a smartphone mockup showing a blurred stone amphitheater and street scene, with grayscale images on both sides.",
+                "alt_max_140_chars": "Chapter 04 graphic with a smartphone image of a blurred ancient amphitheater.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "103": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 05 cover with a smartphone-style view of a sunlit coastline.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 05 and shows a centered smartphone mockup with a blurred coastal landscape, sea, and pale shoreline, flanked by grayscale images.",
+                "alt_max_140_chars": "Chapter 05 graphic with a smartphone image of a blurred coastline and sea.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "104": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 06 cover with a smartphone-style image of a person standing outdoors.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 06 and centers a smartphone mockup showing a person in dark clothing on a bright street, with abstract grayscale images at both sides.",
+                "alt_max_140_chars": "Chapter 06 graphic with a smartphone image of a person standing outdoors.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "105": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 07 cover with a smartphone-style view of blue sea and coastline.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 07 and shows a centered smartphone mockup with a blurred blue seascape and rocky coastline, flanked by pale grayscale photo details.",
+                "alt_max_140_chars": "Chapter 07 graphic with a smartphone image of blue sea and coastline.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "106": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 08 cover with a smartphone-style image of a person walking beside the sea.",
+                "depiction_max_240_chars": "A black vertical graphic reads Chapter 08 and centers a smartphone mockup showing a person from behind walking along a bright seaside path, with grayscale portraits at the sides.",
+                "alt_max_140_chars": "Chapter 08 graphic with a smartphone image of a person walking beside the sea.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "107": {
+                "filetype": "png",
+                "caption_max_240_chars": "Chapter 09 cover with a glitch-effect smartphone portrait of a person wearing sunglasses.",
+                "depiction_max_240_chars": "A black vertical graphic reads 9 and shows a centered smartphone portrait of a person in sunglasses with horizontal digital distortion, flanked by grayscale face and texture images.",
+                "alt_max_140_chars": "Chapter 09 graphic with a glitch-effect smartphone portrait of a person wearing sunglasses.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "108": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 01 card with a phone displaying a blue sea horizon and a grayscale glitch collage behind it.",
+                "depiction_max_240_chars": "On a black background, a white smartphone mockup shows a blue ocean horizon and pale textured foreground. Grayscale distorted images flank it; text reads \"BURN OUT, CHAPTER 01.\"",
+                "alt_max_140_chars": "Burnout chapter 01 card with a phone showing a blue sea horizon amid grayscale glitch imagery.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "109": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 11 card with a phone showing a blurred waterfront and binoculars.",
+                "depiction_max_240_chars": "A white smartphone mockup shows a blurred blue waterfront with islands and binoculars at the bottom. Grayscale distorted portraits flank the phone on a black background; text reads \"CHAPTER 11.\"",
+                "alt_max_140_chars": "Burnout chapter 11 card with binoculars over a blurred waterfront scene.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "110": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 12 card with a phone displaying a blurred stone aqueduct and greenery.",
+                "depiction_max_240_chars": "A white smartphone mockup shows a sunlit stone aqueduct with green vegetation, rendered with soft blur. Grayscale landscape and portrait fragments flank it on a black background; text reads \"CHAPTER 12.\"",
+                "alt_max_140_chars": "Burnout chapter 12 card with a blurred stone aqueduct and greenery on a phone.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "111": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 13 card with a phone showing a harbor, a tall mast, and a boat.",
+                "depiction_max_240_chars": "A white smartphone mockup shows a harbor scene with a tall mast or tower, calm water, and a boat in the foreground. Grayscale shoreline images flank it on a black background; text reads \"CHAPTER 13.\"",
+                "alt_max_140_chars": "Burnout chapter 13 card with a harbor, tall mast, and boat shown on a phone.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "112": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 14 card with a phone showing a streaked blue seascape.",
+                "depiction_max_240_chars": "A white smartphone mockup contains a blue water scene with a bright horizon and vertical motion streaks. Grayscale images of a face and a roadway flank it on a black background; text reads \"CHAPTER 14.\"",
+                "alt_max_140_chars": "Burnout chapter 14 card with a streaked blue seascape on a phone.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "113": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter card with a phone displaying a blurred red-roofed town beneath a cloudy sky.",
+                "depiction_max_240_chars": "A white smartphone mockup shows a soft, painterly view of red-roofed buildings, dark trees, and distant hills under gray clouds. Distorted grayscale images flank it on a black background; the chapter text is glitched.",
+                "alt_max_140_chars": "Burnout chapter card with a blurred red-roofed town and hills on a phone.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "114": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 17 card with a phone showing a glitch-distorted outdoor scene beside a fence.",
+                "depiction_max_240_chars": "A white smartphone mockup shows a blurred person outdoors near a wooden fence, trees, and blue sky, with strong horizontal distortion. Grayscale abstract images flank it on a black background; text reads \"CHAPTER 17.\"",
+                "alt_max_140_chars": "Burnout chapter 17 card with a blurred outdoor figure beside a fence.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "115": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 18 card with two people outdoors in a bright coastal landscape.",
+                "depiction_max_240_chars": "A white smartphone mockup shows one person standing and another crouching on a sunlit open landscape, with a blue horizon behind them. Grayscale landscape panels flank it on a black background; text reads \"CHAPTER 18.\"",
+                "alt_max_140_chars": "Burnout chapter 18 card with two people outdoors in a bright open landscape.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "116": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 19 card with a phone showing a heavily blurred person in red and dark clothing.",
+                "depiction_max_240_chars": "A white smartphone mockup contains a heavily blurred outdoor close-up of a person in red and dark clothing. Distorted grayscale landscape images flank it on a black background; text reads \"CHAPTER 19.\"",
+                "alt_max_140_chars": "Burnout chapter 19 card with a blurred person in red and dark clothing.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "117": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter card with a phone showing two people walking on a sunlit path among green hills.",
+                "depiction_max_240_chars": "A white smartphone mockup shows two blurred people walking along a bright path with green hills and blue sky. Grayscale distorted images flank it on a black background; only part of the chapter text is visible.",
+                "alt_max_140_chars": "Burnout chapter card with two people walking on a sunny path among green hills.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "118": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter 15 card with four people standing together beside bright blue water.",
+                "depiction_max_240_chars": "A white smartphone mockup shows four people standing together at the edge of bright blue water, with mountains in the background. Grayscale distorted images flank it on a black background; text reads \"CHAPTER 15.\"",
+                "alt_max_140_chars": "Burnout chapter 15 card with four people standing beside blue water and mountains.",
+                "associated_posts": [
+                    "2026-10-09-chapter-covers"
+                ]
+            },
+            "126": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Chalkidiki, Greece, showing a pebbled beach and calm sea.",
+                "depiction_max_240_chars": "A vertical coastal photograph shows a pebbled shore, small waves, calm sea, and a low cloud bank under a blue-green sky. Text reads \"GREECE CHALKIDIKI,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Pebbled beach and calm sea in Chalkidiki, Greece, with title text.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "127": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Venice, Italy, showing the Grand Canal and historic waterfront buildings.",
+                "depiction_max_240_chars": "A vertical cityscape looks down Venice's Grand Canal toward domed churches, with boats on the water and historic buildings along both sides. Text reads \"ITALY VENICE,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Venice's Grand Canal with boats, historic buildings, and domed churches.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "128": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Bologna, Italy, showing historic towers and rooftops.",
+                "depiction_max_240_chars": "A vertical cityscape shows Bologna's brick tower and domed church rising above terracotta rooftops under a cloudy sky. Text reads \"ITALY BOLOGNA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Bologna skyline with a brick tower, domed church, and terracotta rooftops.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "129": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Florence, Italy, showing the city at sunset.",
+                "depiction_max_240_chars": "A vertical sunset view overlooks Florence, with the Arno River and bridges at left, historic buildings across the city, and a tall tower on the right. Text reads \"ITALY FLORENCE,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Sunset view over Florence with the Arno River, bridges, and historic skyline.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "130": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Pisa, Italy, showing the Leaning Tower and a foreground sculpture.",
+                "depiction_max_240_chars": "A vertical photograph shows the Leaning Tower of Pisa behind a large stone sculpture of children and a shield, under a teal sky. Text reads \"ITALY PISA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "The Leaning Tower of Pisa behind a large stone sculpture.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "131": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Rome, Italy, showing the Colosseum.",
+                "depiction_max_240_chars": "A vertical street-level photograph shows Rome's Colosseum across a cobbled square, with pedestrians and cars in front. Text reads \"ITALY ROME,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Rome's Colosseum viewed from a cobbled street with people and cars.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "132": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Vatican City, showing St. Peter's Basilica and the Vatican obelisk.",
+                "depiction_max_240_chars": "A vertical photograph shows St. Peter's Basilica and its dome beside the central obelisk, with the colonnade, tourists, and cobblestones in St. Peter's Square. Text reads \"ITALY VATICAN CITY,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "St. Peter's Basilica and the Vatican obelisk in a busy square.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "133": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Pompeii, Italy, showing a railway platform and a mountain in the distance.",
+                "depiction_max_240_chars": "A vertical photograph looks along railway tracks from a station platform, with overhead electrical wires, a streetlamp, and a mountain beyond the town. Text reads \"ITALY POMPEII,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Railway tracks at Pompeii station with a mountain in the distance.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "134": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Salerno, Italy, showing a waterfront promenade and mountain backdrop.",
+                "depiction_max_240_chars": "A person with a large backpack walks along Salerno's waterfront promenade beside calm water, with palm trees, buildings, and rugged mountains behind. Text reads \"ITALY SALERNO,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Backpacker walking beside Salerno's waterfront with mountains behind.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "135": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Gerace, Italy, showing terracotta rooftops and a hilly landscape.",
+                "depiction_max_240_chars": "A high view overlooks Gerace's clustered terracotta-roofed buildings, green valleys, and distant coastal settlements under a hazy sky. Text reads \"ITALY GERACE,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Terracotta rooftops and green hills viewed from Gerace, Italy.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "136": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Messina, Italy, showing the waterfront across blue water.",
+                "depiction_max_240_chars": "A vertical photograph looks across rippling water toward Messina's waterfront, dense hillside buildings, and a tall monument near the shore. Text reads \"ITALY MESSINA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Messina waterfront and hills seen across rippling water.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "137": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Taormina, Italy, showing a broad bay and coastal railway.",
+                "depiction_max_240_chars": "A high coastal view looks over Taormina's bay, with boats, a curving shoreline, seaside buildings, and railway tracks along the right edge beneath scattered clouds. Text reads \"ITALY TAORMINA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Taormina bay with boats, coastline, and railway tracks below.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "138": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Catania, Italy, showing historic domes above tiled rooftops.",
+                "depiction_max_240_chars": "A rooftop view shows weathered terracotta tiles, antennas, and several historic church domes rising above Catania's buildings under a pale sky. Text reads \"ITALY CATANIA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Catania rooftops and historic church domes under a pale sky.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "139": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Syracuse, Italy, showing rocky shore and waterfront buildings.",
+                "depiction_max_240_chars": "A vertical seascape shows clear water beside large foreground rocks, with Syracuse's rocky shoreline, palm trees, and waterfront buildings across the bay. Text reads \"ITALY SYRACUSE,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Rocky shoreline and waterfront buildings in Syracuse, Italy.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "140": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Valletta, Malta, showing a harbor with boats and historic fortifications.",
+                "depiction_max_240_chars": "A tilted harbor view shows historic stone fortifications and dense buildings across the water, with a large vessel, a white yacht, and a speedboat leaving a wake. Text reads \"MALTA VALLETTA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Valletta harbor with historic fortifications and several boats.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "141": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Edessa, Greece, showing a tall waterfall in a wooded ravine.",
+                "depiction_max_240_chars": "A tall waterfall drops through a lush, wooded ravine beside mossy rock walls and a metal railing. Text reads \"GREECE EDESSA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Tall waterfall falling through a lush ravine in Edessa, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "142": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Florina, Greece, showing a town, wooded hills, and distant mountains.",
+                "depiction_max_240_chars": "A wide view overlooks Florina's red-roofed town, tree-covered hills, and layered distant mountains under a bright hazy sky. Text reads \"GREECE FLORINA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Florina town and wooded hills beneath a hazy sky.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "143": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Kastoria, Greece, showing a lakeside town below wooded hills.",
+                "depiction_max_240_chars": "A high view overlooks Kastoria's red-roofed town and lakeshore, with wooded hills, trees, and large clouds across the sky. Text reads \"GREECE KASTORIA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Kastoria town and lake viewed from a hillside.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "144": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Ioannina, Greece, showing a viewing binocular overlooking Lake Pamvotida and mountains.",
+                "depiction_max_240_chars": "A vertical photograph looks through a large coin-operated viewing binocular toward a lake, a small island, distant mountains, and cloudy sky. Text reads \"GREECE IOANNINA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Viewing binocular overlooking a lake and mountains in Ioannina, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "145": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Arta, Greece, showing a historic stone bridge over a river.",
+                "depiction_max_240_chars": "A vertical photograph shows a long arched stone bridge crossing a shallow river, with two people on the bridge and trees along the banks. Text reads \"GREECE ARTA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Historic arched stone bridge crossing a river in Arta, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "146": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Nafpaktos, Greece, showing its harbor entrance and mountain backdrop.",
+                "depiction_max_240_chars": "A vertical harbor view is framed by two stone fortress structures, with a small sailboat on the water, a Greek flag on the right, and mountains beyond. Text reads \"GREECE NAFPAKTOS.\"",
+                "alt_max_140_chars": "Nafpaktos harbor framed by stone fortifications, with a sailboat and Greek flag.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "147": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Rio-Antirrio, Greece, showing a cable-stayed bridge over the water.",
+                "depiction_max_240_chars": "A vertical photograph looks across the water at the Rio-Antirrio cable-stayed bridge, with tall pylons and fanlike cables, a mountainous shoreline, and a pale sky. Text reads \"GREECE RIO-ANTIRRIO.\"",
+                "alt_max_140_chars": "Cable-stayed Rio-Antirrio bridge spanning the water in Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "148": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for the Corinth Canal in Greece, showing a bridge over the narrow waterway.",
+                "depiction_max_240_chars": "A vertical view looks down the steep-sided Corinth Canal, where a rust-colored truss bridge crosses above the water between tree-covered and rocky embankments. Text reads \"GREECE CORINTH CANAL.\"",
+                "alt_max_140_chars": "Corinth Canal with steep rocky sides and a bridge crossing above the water.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "149": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Corinth, Greece, showing a Pegasus statue by the waterfront.",
+                "depiction_max_240_chars": "A broad waterfront plaza features a winged Pegasus statue on a tiered mosaic fountain, with a bay and rugged mountains behind it. Text reads \"GREECE CORINTH,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Winged Pegasus statue on a waterfront fountain in Corinth, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "150": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Athens, Greece, showing a busy street with trolley wires and a yellow taxi.",
+                "depiction_max_240_chars": "A vertical street scene shows dense overhead trolley wires, traffic, pedestrians, mid-rise buildings, and a yellow taxi near signs for Omonia. Text reads \"GREECE ATHENS,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Busy Athens street with trolley wires, traffic, pedestrians, and a yellow taxi.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "151": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Piraeus, Greece, showing cruise ships in the harbor.",
+                "depiction_max_240_chars": "A vertical harbor view shows several large cruise ships moored across the water, with a dense city shoreline behind them and a broad concrete quay in the foreground. Text reads \"GREECE PIRAEUS.\"",
+                "alt_max_140_chars": "Large cruise ships moored in the harbor at Piraeus, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "152": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Aegina, Greece, showing rippling pool water with a sea view.",
+                "depiction_max_240_chars": "A vertical photograph looks across rippling water toward a low shoreline, small islands, and hazy mountains under a pale sky. Text reads \"GREECE AEGINA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Rippling water with a distant sea, islands, and mountains in Aegina, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "153": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for the Saronikos Gulf in Greece, showing a boat beside a wooded rocky coast.",
+                "depiction_max_240_chars": "A view from a small boat shows its white bow, ropes, and a fender in the foreground, with dark water and a rocky, tree-covered shoreline beyond. Text reads \"GREECE SARONIKOS.\"",
+                "alt_max_140_chars": "View from a boat toward a rocky, wooded coast in the Saronikos Gulf.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "154": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Lake Plastira, Greece, showing a hiker on a rocky path in a forested mountain landscape.",
+                "depiction_max_240_chars": "A person walks along a rocky path through dense vegetation, backed by forested hills and a mountain ridge under bright sunlight. Text reads \"GREECE LAKE PLASTIRA,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Person walking on a rocky path through a forested mountain landscape at Lake Plastira.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "155": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Posar, Greece, showing a village and mountain landscape beyond a concrete bridge.",
+                "depiction_max_240_chars": "A soft-focus view looks over a concrete bridge barrier toward cars, red-roofed buildings, and steep rocky mountains. Text reads \"GREECE POSAR,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Village buildings and steep mountains viewed beyond a concrete bridge in Posar, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "156": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Thessaloniki, Greece, showing a rooftop view of the city and surrounding hills.",
+                "depiction_max_240_chars": "A vertical rooftop view shows weathered concrete walls, solar water heaters, satellite dishes, utility wires, and hazy hills. Text reads \"GREECE THESSALONIKI,\" with Burn Out branding near the bottom.",
+                "alt_max_140_chars": "Rooftops and weathered walls with hazy hills in Thessaloniki, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "157": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout carousel cover for Athens, Greece, showing a man seated on a dry hillside with trees and distant mountains.",
+                "depiction_max_240_chars": "A vertical photograph shows a man in sunglasses, black shirt, and light shorts seated outdoors on dry grass, with a white cup in front and wooded hills behind. Text reads \"GREECE ATHENS.\"",
+                "alt_max_140_chars": "Man seated on a dry hillside overlooking wooded hills near Athens, Greece.",
+                "associated_posts": [
+                    "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip"
+                ]
+            },
+            "171": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a black tank top lit against a deep blue background.",
+                "depiction_max_240_chars": "A centered close-up portrait shows a person in a black tank top, with warm light on one side of the face and blue light on the other. The title appears at the bottom.",
+                "alt_max_140_chars": "Close-up portrait of a person in a black tank top under blue and warm light.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "172": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a gray T-shirt against a blue background with split warm and blue lighting.",
+                "depiction_max_240_chars": "A centered portrait shows a person in a gray T-shirt facing the camera. The face is lit warmly on the left and blue on the right, with Burn Out branding along the bottom.",
+                "alt_max_140_chars": "Portrait of a person in a gray T-shirt with warm and blue split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "173": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a gray tank top against a blue background, facing the camera with parted lips.",
+                "depiction_max_240_chars": "A close-up portrait shows a person in a gray tank top with blue light behind them and warm light across the left side of the face. Burn Out branding appears below.",
+                "alt_max_140_chars": "Close-up portrait of a person in a gray tank top under blue and warm light.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "174": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a white T-shirt with furrowed brows under blue and warm lighting.",
+                "depiction_max_240_chars": "A centered close-up shows a person in a white T-shirt with furrowed brows. Blue light fills the background and right side of the image, while warm light falls from the left.",
+                "alt_max_140_chars": "Close-up portrait of a person in a white T-shirt with blue and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "175": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a white tank top against a blue background with split lighting.",
+                "depiction_max_240_chars": "A centered close-up portrait shows a person in a white tank top facing the camera. Warm light falls across the left side of the face while blue light outlines the right side.",
+                "alt_max_140_chars": "Close-up portrait of a person in a white tank top under blue and warm light.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "176": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bare-shouldered person with closed eyes under blue and warm lighting.",
+                "depiction_max_240_chars": "A close-up portrait shows a bare-shouldered person with eyes closed against a dark blue background. Warm light illuminates the left side of the face and blue light the right.",
+                "alt_max_140_chars": "Close-up portrait of a bare-shouldered person with eyes closed under blue and warm light.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "177": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a black shirt against a blue background with warm and blue split lighting.",
+                "depiction_max_240_chars": "A centered portrait shows a person in a black shirt facing the camera. Warm light falls on the left side of the face and blue light fills the background and right side.",
+                "alt_max_140_chars": "Portrait of a person in a black shirt with warm and blue split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "178": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a white tank top with blue light covering the right side of the face.",
+                "depiction_max_240_chars": "A close-up portrait shows a person in a white tank top against a dark background. Warm light illuminates the left side of the face while saturated blue light covers the right.",
+                "alt_max_140_chars": "Close-up portrait of a person in a white tank top with blue light on one side.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "179": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a person in a gray T-shirt with blue light covering the right side of the face.",
+                "depiction_max_240_chars": "A centered close-up portrait shows a person in a gray T-shirt against a dark background. Warm light falls on the left side of the face and blue light covers the right.",
+                "alt_max_140_chars": "Close-up portrait of a person in a gray T-shirt with blue light on one side.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "180": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a man in a gray tank top under split blue and warm lighting.",
+                "depiction_max_240_chars": "A close-up portrait shows a dark-haired man with short facial hair facing the camera in a gray tank top. Warm light illuminates the left side of his face and blue light covers the right. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Close-up portrait of a man in a gray tank top with blue and warm split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "181": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a dark-haired man in a black shirt under split blue and warm lighting.",
+                "depiction_max_240_chars": "A close-up portrait shows a dark-haired man with short facial hair facing the camera in a black shirt. Warm light falls on the left side of his face and blue light covers the right. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Close-up portrait of a dark-haired man in a black shirt with blue and warm split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "182": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a dark-haired man in a black tank top under split blue and warm lighting.",
+                "depiction_max_240_chars": "A close-up portrait shows a dark-haired man with short facial hair facing the camera in a black tank top. Warm light illuminates the left side of his face and blue light covers the right. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Close-up portrait of a man in a black tank top with blue and warm split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "183": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a man in a white shirt with a furrowed brow under blue and warm lighting.",
+                "depiction_max_240_chars": "A close-up portrait shows a dark-haired man with short facial hair and a furrowed brow in a white shirt. Warm light illuminates the left side of his face and blue light covers the right. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Close-up portrait of a man in a white shirt with blue and warm split lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "184": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black beanie and tank top against red and black lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and black tank top faces the camera. Red light glows on the left side of the dark background while the right side is nearly black. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and tank top against red and black lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "185": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black beanie and gray shirt under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and gray shirt faces the camera. Red light fills the left background, while warm light illuminates the right side of his face and the shirt. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and gray shirt with red and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "186": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black beanie and gray tank top under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and gray tank top faces the camera with a slight smile. Red light fills the left background, while warm light illuminates his face and shoulders. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and gray tank top with red and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "187": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black beanie and white shirt under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and white shirt faces the camera. Red light fills the left background, while warm light illuminates the right side of his face and shirt. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and white shirt with red and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "188": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black beanie and white tank top under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and white tank top faces the camera. Red light fills the left background, while warm light illuminates the right side of his face and chest. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and white tank top with red and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "189": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man with closed eyes under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man faces the camera with his eyes closed and bare shoulders visible. Red light fills the left background, while warm light illuminates the right side of his face and chest. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man with closed eyes against red and black lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "190": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out portrait of a bearded man in a black shirt and beanie under red and warm lighting.",
+                "depiction_max_240_chars": "A bearded man wearing a black beanie and black shirt faces the camera. Red light glows on the left side of the dark background, with warm light on the right side of his face. Text reads \"BURN OUT.\"",
+                "alt_max_140_chars": "Bearded man in a black beanie and shirt with red and warm lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            }
+        }
+    }
+}

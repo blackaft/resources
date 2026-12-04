@@ -1,0 +1,48 @@
+{
+    "meta": {
+        "cover_key": 191,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 441
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "A snapshot of Burnout's unified Substack About page, which frames the story, reader experience and multidisciplinary project as three connected acts of one meta-experience.",
+            "key_takeaways_max_5_140_chars": [
+                "The About page presents Burnout as a story, an AI-supported experience and a build-in-public project.",
+                "The project grew from a 2025 backpacking trip into a Substack publication and client-facing creative practice.",
+                "Its core premise is deconstruction across travel, conflict and identity layers.",
+                "The page also points visitors to the podcast, store, creator, AI companion and raw materials."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "Act 1 is Understand Burnout.",
+                "Act 2 is Explore Burnout with AI.",
+                "Act 3 is the multidisciplinary project.",
+                "The plot twist is tied to the project's manifestation."
+            ],
+            "conclusion_max_240_chars": "The About page turns navigation into narrative, steadily peeling back the story's travel surface to reveal conflict, identity and the project behind it."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What does the snapshot of Substack’s About page document?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It captures a version of BURNOUT’s About page as part of the project’s ongoing page and positioning work.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-28-10k-on-substack",
+                "reason_to_use": "Provides the original post celebrating the 10,000-view milestone referenced here."
+            },
+            {
+                "slug": "2026-10-09-changelog-migration",
+                "reason_to_use": "Explains the Studio changelog move listed among the project updates."
+            },
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Provides the Superego character context for the scheduled materials."
+            },
+            {
+                "slug": "2026-10-10-sitemap-updates",
+                "reason_to_use": "Adds context for the site architecture work summarized in this update."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 98,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has maintained a changelog on its about page on Substack, but the introduction of the studio newsletter now brings more flexibility. Moving forward, additions, fixes, removals and even intentional temporary experimental features will be collected and posted with these type of posts. The first paragraph will simply summarise what happened, always starting, of course, with the word BURNOUT.",
+                            "code|",
+                            "20261009 - Added new s/studio/",
+                            "20260926 - Upgraded footer template for posts with audience-specific content, added placeholder green cards for upcoming video summaries on posts",
+                            "20260925 - Fix broken links across posts & pages",
+                            "20260924 - Changed layout of updates/, authors-notes/ and behind-the-scenes/",
+                            "20260918 - Updated cover images, titles, descriptions, URLs, audio snippets, content structure and footer section across all posts",
+                            "20260917 - Deprecated 301 pages previously merged into about/",
+                            "20260916 - Updated about/ and simplified logline, updated pages for parts",
+                            "20260915 - Updated logline to \"Burnout is a story about a guy who backpacked to fix burnout. But he failed. So, a massive meta-experience was born.\"",
+                            "20260914 - Introduced status updates, added promo card for ChatGPT on the homepage, added new status/feature tags and homepage sections, updated navigation under project/",
+                            "20260913 - Completed first iteration of audience-specific content",
+                            "20260912 - Updated standardised footer template for posts",
+                            "20260909 - Introduced \"unlock free video & audio snippets\" subscription prompt and logic on posts",
+                            "20260907 - Updated watermark from \"an experimental project\" to \"a multidisciplinary experiment\" for better keyword matching (SEO)",
+                            "20260906 - Added gallery/",
+                            "20260905 - Updated layout for home, updated pages for the story's parts",
+                            "20260904 - Updated story/, performed SEO actions, re-introduced prologue/ draft",
+                            "20260903 - Updated about/, Substack summary/intro/email/address",
+                            "20260902 - Moved project/ to about/, deprecated project/, tidied up navigation",
+                            "20260901 - Updated about/, moved log/ to about/, deprecated log/, moved links/ to about/, deprecated links/",
+                            "20260817 - Recalibrated audio tracks/project for voice, added schedule",
+                            "20260816 - Moved log from p/project/ to p/log/, merged materials and guides with behind the scenes, updated titles of posts to match new positioning strategy focusing around the word “Burnout”",
+                            "20260815 - Completed chapter covers, available under p/story/",
+                            "20260814 - Completed page layouts for the story and the three parts under p/story/, organised entire collection of audiovisual assets and created case study composites",
+                            "20260813 - Updated Linktree and public loglines",
+                            "20260812 - Organised content under sections/newsletters, simplified layout of homepage, simplified Substack navigation across menu, pages and posts",
+                            "|code"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

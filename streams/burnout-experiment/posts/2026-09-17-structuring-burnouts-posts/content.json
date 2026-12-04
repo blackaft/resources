@@ -1,0 +1,90 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 60,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT follows a build-in-public approach, but that also means doing notes and ideas in public, as well. As part of its ongoing refreshment in anticipation of the release of video summaries, the project has been undergoing specific and very intentional updates.",
+                            "All revolving around templates, repeatability and ease of production."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Titles",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Generally speaking, titles should be 3 or 4 words.",
+                            "Author’s Notes and Behind the Scenes must include the word Burnout or Burnout’s in their title.",
+                            "Titles for Behind the Scenes must additionally start with a verb.\ni.e. Upgrading Burnout’s covers, Cleaning up Burnout’s mess",
+                            "Status updates (newly published and upcoming posts) should generally follow an X new posts, Y scheduled format and must include the month + year in the subtitle (i.e. August 2026).",
+                            "Feature updates must strictly follow an X, now available format. The word available can be replaced, if needed (i.e. live)."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Header",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Always the audio welcome, first.",
+                            "Cover image in wide width, next. Strict Canva template.",
+                            "Introductory paragraph always starting with the word Burnout or Burnout’s, should generally include a conflicting part (but/however) in the first sentence, the first sentence should be less than 250 characters and the paragraph itself should span a minimum of 4 lines.",
+                            "Optional mini-paragraphs or conflicting one-liner to create curiosity.",
+                            "Audience-specific video/audio unlock + video summary. Always use one of the templates."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Content",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "All headings are H3. No periods. Preferably one word.",
+                            "Links should be kept at the minimum inside the body, if none at all.",
+                            "Authors should generally be tagged once inside the body.",
+                            "Audience-specific audio thoughts always at the end of a part, just above the heading of the next part. Always use one of the templates.",
+                            "Photos, graphics, mockups, videos and flowcharts must also be placed at the end of a part, below any audience-specific audio thoughts.",
+                            "Flowcharts and mockups always in wide width. Per case normal or width for the rest of the visuals.",
+                            "Excluding videos, the rest of the materials must include a caption. Captions must always start with Mockup/photo/flowchart/graphic showcasing Burnout’s X […]."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Footer",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Always use the footer template.",
+                            "Curated related link may be skipped."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

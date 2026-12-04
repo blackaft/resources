@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-07-24-github-now-available",
+                "reason_to_use": "Explains the repository workflow and AI-agnostic distribution model introduced here."
+            },
+            {
+                "slug": "2026-07-24-augmenting-burnout-with-ai",
+                "reason_to_use": "Shows how AI is used for audience context and exploration without generating the creative work."
+            },
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Describes the ecosystem and CMS workflow that operationalise the human-plus-AI approach."
+            },
+            {
+                "slug": "2026-08-16-cleaning-up-burnouts-mess",
+                "reason_to_use": "Reflects on the practical lessons from building the human-led production system."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 7,
+                "reason_to_use": "Repository/workstation cover visually supports the technical workflow discussion."
+            },
+            {
+                "key": 46,
+                "reason_to_use": "Mockup illustrates the project's effort to turn production work into a presentable system."
+            },
+            {
+                "key": 49,
+                "reason_to_use": "Cover-system mockup supports the continuous, iterative production process."
+            }
+        ],
+        "external_max_5": [
+            {
+                "url": "https://github.com/blackaft",
+                "reason_to_use": "The post explicitly identifies the Blackaft GitHub organisation as the project's repository home."
+            }
+        ]
+    }
+}

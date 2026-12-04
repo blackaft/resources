@@ -1,0 +1,132 @@
+{
+    "meta": {
+        "v": "2.0.0",
+        "names": [
+            "Burnout Experiment",
+            "BURNOUT",
+            "Burnout",
+            "Burnout Series"
+        ],
+        "slug": "burnout-experiment",
+        "summary": [
+            "Burnout is a build-in-public story of a man who backpacked to heal, but failed and spiraled from denial.",
+            "It was born out of a passion for systems and storytelling by George Kary, who created the project as an exercise in multidisciplinary up-skilling.",
+            "Although the project was born in September 2025, it reached a more intentional form in May 2026, with the release of its Substack publication and the subsequent population of baseline content leading up to December 2026.",
+            "Loosely inspired by his own backpacking trip across Greece, Malta and Italy in 2025."
+        ],
+        "creator": "George Kary",
+        "contributors": [
+            {
+                "name": "Thanos Doumas",
+                "areas": [
+                    "Plays one of the three characters in the story.",
+                    "Contributed to audiovisual experimentation, including but not limiting to composition, lighting and post-production in 2026."
+                ]
+            },
+            {
+                "name": "Prodromos Aivatidis",
+                "areas": [
+                    "Plays one of the three characters in the story.",
+                    "Contributed in the exploration of philosophical and psychological premises in the story in 2026."
+                ]
+            }
+        ],
+        "channels": [
+            {
+                "active": false,
+                "url": "https://blackaft.com/streams/burnout-experiment/",
+                "type": "Primary portal for humans and machines",
+                "sitemap": [
+                    "about/ with additional information on the publication from a related pack",
+                    "about/project/",
+                    "about/story/",
+                    "about/george-kary/",
+                    "about/ai/",
+                    "about/channels/",
+                    "api/ based on both stream and pack",
+                    "media/ organised by category, based on both stream and pack",
+                    "posts/ based on the stream, i.e. posts/2026-05-17-burnout-begins/",
+                    "feed/ which is an RSS"
+                ],
+                "subscription": {
+                    "machines": "via api/ as a context newsletter",
+                    "humans": false
+                }
+            },
+            {
+                "active": true,
+                "url": "https://burnoutexperiment.substack.com/",
+                "type": "Secondary for humans",
+                "sitemap": [
+                    "t/chapters/ of the story behind a paywall",
+                    "t/summaries/ with executive summaries",
+                    "about/ describing the nature of Substack, mostly pointing to blackaft.com",
+                    "feed/ which is an RSS"
+                ],
+                "subscription": {
+                    "machines": false,
+                    "humans": "Subscribe to the publication - audiences interested in receiving executive summaries & gists via email or app"
+                }
+            },
+            {
+                "active": true,
+                "url": "https://www.youtube.com/@georgekary",
+                "type": "Secondary for humans",
+                "sitemap": [],
+                "subscription": {
+                    "machines": false,
+                    "humans": "Subscribe to the channel - audiences interested in both this publication and other areas by the creator"
+                }
+            },
+            {
+                "active": false,
+                "url": "https://www.threads.com/@georgekary_",
+                "type": "Secondary for humans",
+                "sitemap": [],
+                "subscription": {
+                    "machines": false,
+                    "humans": "Follow the account - creatives interested in behind-the-scenes for both the story and the project"
+                }
+            },
+            {
+                "active": false,
+                "url": "https://www.instagram.com/burnout.experiment",
+                "type": "Secondary for humans",
+                "sitemap": [],
+                "subscription": {
+                    "machines": false,
+                    "humans": "Follow the account - casual audiences interested more in short-form audiovisuals"
+                }
+            }
+        ]
+    },
+    "data": {
+        "manifest": [
+            {
+                "path": "index.posts.json",
+                "reason_to_use": null
+            },
+            {
+                "path": "index.media.json",
+                "reason_to_use": null
+            },
+            {
+                "path": "stream.yaml",
+                "reason_to_use": null
+            },
+            {
+                "path": "README.md",
+                "reason_to_use": false
+            }
+        ],
+        "releases": [
+            {
+                "v": "2.0.0",
+                "notes": [
+                    "Bulk migration from Substack to a public repository on GitHub with a planned release of UI/API on blackaft.com/streams/.",
+                    "No changes to the content, remains the same as the latest post from 2026-10-18."
+                ]
+            }
+        ]
+    }
+}

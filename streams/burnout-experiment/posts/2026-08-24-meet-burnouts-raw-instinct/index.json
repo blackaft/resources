@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 33,
+        "estimated_reading_time_in_minutes": 4,
+        "total_number_of_words": 658
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Introduces the Id, BURNOUT’s primal supporting character, and explains its dramatic function, misdirection and blue-toned visual identity.",
+            "key_takeaways_max_5_140_chars": [
+                "The Id represents pleasure, instinct and the unconscious past.",
+                "It opposes the Ego’s denial and Superego’s judgement.",
+                "Its interventions protect the Ego from pain."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Id is a red herring.",
+                "Clothing layers and blue tint express vulnerability and inner dream state."
+            ],
+            "conclusion_max_240_chars": "The Id makes BURNOUT’s identity crisis tangible while misdirecting audiences from the deeper cause."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Who is the Id?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Id is a primal, instinctual character seeking pleasure and gratification, played by Thanos Doumas.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How does the Id oppose the other characters?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It stands against the Ego’s denial and the Superego’s pursuit of pain as a moral judge.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why does the Id interfere with the Ego?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Ego’s confident recollection exposes discomfort, awakening the Id’s drive to return to safety and pleasure.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What narrative function does the Id serve?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is a red herring that offers clues while distracting audiences from the true source of the identity crisis.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the Id visually blue?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The blue tint distinguishes its dreamy, internal quality and contrasts it with the Superego’s visual treatment.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "meta": {
+        "cover_key": 22,
+        "estimated_reading_time_in_minutes": 7,
+        "total_number_of_words": 1327
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Explains how a backpacking route was dramatised into BURNOUT’s three-act, mostly reverse-chronological journey.",
+            "key_takeaways_max_5_140_chars": [
+                "The real trip became 103 story days plus Day 104’s interview.",
+                "Dissonance, Resonance and Convergence shape the acts.",
+                "Locations carry emotional and plot meaning."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Ego’s recollection conflicts with events.",
+                "The epilogue shares the prologue’s interview setting and reveals the twist."
+            ],
+            "conclusion_max_240_chars": "The odyssey maps memory and denial rather than simply travel, leading the Ego back to the lie at the story’s origin."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How is the story’s 103-day journey related to George Kary’s trip?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is loosely based on his backpacking trip but dramatised into a consecutive 103-day journey, followed by Day 104’s interview.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the journey mostly shown in reverse?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The reverse order symbolises the project’s deconstruction-construct process and acts as a hint toward the plot twist.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the Day 104 interview represent?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It is the Ego’s retrospective celebration of supposedly defeating burnout, framing the story through his unreliable recollection.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is distinctive about the Greece section?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It focuses on Greece’s overlooked mountainous interior rather than the expected islands, beaches and tavernas.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How was the journey planned?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Planning was limited to map pins; actual destinations were often chosen spontaneously on the day.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What are the prologue and epilogue for?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Both occur during the Day 104 interview. The prologue sets it up, while the epilogue reveals the twist and reframes earlier chapters.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

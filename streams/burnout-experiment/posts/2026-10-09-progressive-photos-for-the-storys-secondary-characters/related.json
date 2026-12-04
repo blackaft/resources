@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Defines the Superego portrayed in the photo studies."
+            },
+            {
+                "slug": "2026-08-24-meet-burnouts-raw-instinct",
+                "reason_to_use": "Defines the Id, the other supporting character portrayed in the studies."
+            },
+            {
+                "slug": "2026-05-26-burnouts-characters",
+                "reason_to_use": "Sets out the character roles and visual language for the full cast."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

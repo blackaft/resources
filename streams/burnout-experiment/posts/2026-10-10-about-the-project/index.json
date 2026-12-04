@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "cover_key": 196,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 292
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5",
+            "scope_max_240_chars": "The stable project blurb for Burnout's About page, describing how a backpacking trip became a build-in-public experiment in storytelling, videography and multidisciplinary delivery.",
+            "key_takeaways_max_5_140_chars": [
+                "Burnout grew from a 2025 trip across Malta, Italy and Greece and the purchase of a DJI Neo.",
+                "The project evolved from sporadic social posts into an intentional Substack publication in May 2026.",
+                "Its premise deconstructs a journey through travel, conflict and identity layers.",
+                "The project's creation is itself part of the story and its central plot twist."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The project uses a build-in-public focus.",
+                "Each layer is revealed progressively.",
+                "The new collage marks a stable version of the summary."
+            ],
+            "conclusion_max_240_chars": "Burnout uses its own production history as narrative material, turning an evolving creative experiment into the subject of the story it is building."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "How does BURNOUT combine the story with the project documenting its creation?",
+                "question_by_llm": "GPT-6 Luna",
+                "answer_max_240_chars": "It layers the protagonist’s account, the backpacking journey, and the project’s identity and making. Each layer is revealed progressively, building toward a plot twist tied to the project’s existence.",
+                "answer_by_llm": "GPT-6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

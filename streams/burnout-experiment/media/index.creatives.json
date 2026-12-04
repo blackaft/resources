@@ -1,0 +1,261 @@
+{
+    "meta": {
+        "summary": "Index of available media of creatives for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "50": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout project update graphic with audio snippets and video summary labels.",
+                "depiction_max_240_chars": "A dark, blurred studio scene with a silhouetted person and a warm lamp at left carries the Burnout logo, \"Project update\" in white script, and Audio Snippets and Video Summary labels.",
+                "alt_max_140_chars": "Burnout project update graphic over a dark, blurred studio scene.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "51": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Author's Note graphic showing a man speaking beside a microphone.",
+                "depiction_max_240_chars": "A blurred close-up shows a man in a white shirt beside a black microphone in a warmly lit room. The graphic reads \"Author's note\" and includes Audio Thoughts and Video Summary labels.",
+                "alt_max_140_chars": "Blurred man beside a microphone in a Burnout Author's Note graphic.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "52": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Behind the Scenes graphic showing a close-up of a man in a white shirt.",
+                "depiction_max_240_chars": "A blurred close-up shows a man in a white shirt with one hand near his chest in a warmly lit room. Large white script reads \"Behind the Scenes\" above Audio Snippets and Video Summary labels.",
+                "alt_max_140_chars": "Blurred close-up of a man in a white shirt in a Behind the Scenes graphic.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "54": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Author's Note graphic showing a person outdoors against a hazy hillside.",
+                "depiction_max_240_chars": "A blurred outdoor scene shows a person in sunglasses and dark clothing standing in a dry field with trees and distant mountains; white \"Author's note\" text overlays the image.",
+                "alt_max_140_chars": "Blurred person in sunglasses standing in a dry field with hills behind.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "55": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Behind the Scenes graphic showing a person holding a blue globe.",
+                "depiction_max_240_chars": "A blurred dark scene shows a person in black holding a blue globe at left and looking upward. White \"Behind the Scenes\" script sits above Audio Snippets and Video Summary labels.",
+                "alt_max_140_chars": "Blurred person in black holds a blue globe in a Behind the Scenes graphic.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "56": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout project update graphic showing a person resting their cheek on one hand beside a blue globe.",
+                "depiction_max_240_chars": "A blurred close-up shows a person resting their cheek on one hand beside a blue globe. White \"Project update\" script overlays the dark scene above Audio Snippets and Video Summary labels.",
+                "alt_max_140_chars": "Blurred person rests their cheek on one hand beside a blue globe.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "57": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Behind the Scenes graphic showing a blurred video and audio workstation.",
+                "depiction_max_240_chars": "A blurred desk holds a laptop, monitor, microphone arm, and vertical light. The graphic reads \"Behind the Scenes\" and includes Audio Thoughts and Video Summary labels.",
+                "alt_max_140_chars": "Blurred desk workstation with laptop, monitor, microphone arm, and light.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "58": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout project update graphic showing a globe, plant, softbox, and laptop in a studio setup.",
+                "depiction_max_240_chars": "A blurred studio setup includes a blue globe, leafy plant, softbox, and laptop displaying a dark webpage. White \"Project update\" script overlays the scene.",
+                "alt_max_140_chars": "Blurred studio setup with a globe, plant, softbox, and laptop.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "74": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Note title card with a man and a blue globe.",
+                "depiction_max_240_chars": "A dark title graphic shows a close-up man partly hidden behind a blue globe; navigation labels run across the top and the Burn Out logo appears below.",
+                "alt_max_140_chars": "Dark Author's Note title card with a man's face and blue globe.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "75": {
+                "filetype": "png",
+                "caption_max_240_chars": "Project Update title card showing a man with a drone and globe.",
+                "depiction_max_240_chars": "A close-up man holds a white quadcopter in one hand and a blue globe at the right; navigation labels, the title and Burn Out logo overlay a warm-lit studio background.",
+                "alt_max_140_chars": "Project Update card with a man holding a white drone and blue globe.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "76": {
+                "filetype": "png",
+                "caption_max_240_chars": "Content title card featuring a close-up portrait.",
+                "depiction_max_240_chars": "A close-up man faces the camera in a dark studio with warm shelf lighting and red light in the background; navigation labels and the title Content overlay the image.",
+                "alt_max_140_chars": "Content title card with a close-up portrait in a dim studio.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "79": {
+                "filetype": "png",
+                "caption_max_240_chars": "Author's Note graphic showing a man holding a blue globe.",
+                "depiction_max_240_chars": "A close-up man faces the camera while holding a blue globe; the large Burn Out logo and handwritten Author's Note title overlay a dim studio scene.",
+                "alt_max_140_chars": "Author's Note graphic with a man holding a blue globe.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "81": {
+                "filetype": "png",
+                "caption_max_240_chars": "Teaser graphic for the Burnout Superego character.",
+                "depiction_max_240_chars": "A heavily blurred portrait fills the center against red and black lighting; white text reads Superego character and Coming up..., with the Burn Out logo below.",
+                "alt_max_140_chars": "Blurred red-and-black teaser for the Superego character.",
+                "associated_posts": [
+                    "2026-09-23-7-new-7-scheduled-production-revamp-and-the-moral-judge"
+                ]
+            },
+            "82": {
+                "filetype": "png",
+                "caption_max_240_chars": "Teaser graphic announcing a visual overhaul.",
+                "depiction_max_240_chars": "A blurred close-up man sits behind a blue globe in a dim studio; centered white text reads A visual overhaul, with Ready to go... and the Burn Out logo below.",
+                "alt_max_140_chars": "Blurred teaser with a man and globe announcing a visual overhaul.",
+                "associated_posts": [
+                    "2026-09-23-7-new-7-scheduled-production-revamp-and-the-moral-judge"
+                ]
+            },
+            "120": {
+                "filetype": "webp",
+                "caption_max_240_chars": "Burnout Part One: \"Dissonance\" graphic with two close-up male portraits.",
+                "depiction_max_240_chars": "Two male faces fill the left and right sides of a dark graphic, lit blue on the left and red on the right. Center text reads \"PART ONE DISSONANCE,\" with a Burn Out logo below.",
+                "alt_max_140_chars": "Two close-up male portraits flank the title \"Part One: Dissonance.\"",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "121": {
+                "filetype": "webp",
+                "caption_max_240_chars": "Burnout Part Two: \"Resonance\" graphic with two close-up male portraits.",
+                "depiction_max_240_chars": "Two male faces fill the left and right sides of a dark graphic, lit blue on the left and red on the right. Center text reads \"PART TWO RESONANCE,\" with a Burn Out logo below.",
+                "alt_max_140_chars": "Two close-up male portraits flank the title \"Part Two: Resonance.\"",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "122": {
+                "filetype": "webp",
+                "caption_max_240_chars": "Burnout Part Three: \"Convergence\" graphic with two close-up male portraits.",
+                "depiction_max_240_chars": "Two male faces fill the left and right sides of a dark graphic, lit blue on the left and red on the right. Center text reads \"PART THREE CONVERGENCE,\" with a Burn Out logo below.",
+                "alt_max_140_chars": "Two close-up male portraits flank the title \"Part Three: Convergence.\"",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "123": {
+                "filetype": "webp",
+                "caption_max_240_chars": "Burnout Convergence teaser graphic showing a smartphone-style post labeled \"COMING SOON.\"",
+                "depiction_max_240_chars": "A black smartphone-style social media interface sits over blue and red background fragments. The screen reads \"COMING SOON\"; \"CONVERGENCE TEASER\" appears at lower left and Burn Out branding at lower right.",
+                "alt_max_140_chars": "Smartphone-style graphic reading \"Coming Soon\" for the Convergence teaser.",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "124": {
+                "filetype": "webp",
+                "caption_max_240_chars": "Burnout Convergence trailer graphic showing a smartphone-style post labeled \"COMING SOON.\"",
+                "depiction_max_240_chars": "A black smartphone-style social media interface sits over a dark green background. The screen reads \"COMING SOON\"; \"CONVERGENCE TRAILER\" appears at lower left and Burn Out branding at lower right.",
+                "alt_max_140_chars": "Smartphone-style graphic reading \"Coming Soon\" for the Convergence trailer.",
+                "associated_posts": [
+                    "2026-10-09-graphics-for-the-storys-three-parts-on-substack"
+                ]
+            },
+            "194": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic announcing a coming-soon video summary.",
+                "depiction_max_240_chars": "A dark green title card reads “This post’s video summary is coming soon,” with smaller text mentioning scope, key takeaways, highlights, and conclusion.",
+                "alt_max_140_chars": "Green title card announcing a video summary coming soon.",
+                "associated_posts": [
+                    "2026-10-09-teaser-graphics-for-video-summaries-on-substack"
+                ]
+            },
+            "195": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic for a video summary intended for Burnout audiences.",
+                "depiction_max_240_chars": "A dark green title card reads “This post’s video summary is intended for Burnout audiences,” followed by text about scope, takeaways, highlights, and conclusion.",
+                "alt_max_140_chars": "Green title card describing a video summary for Burnout audiences.",
+                "associated_posts": [
+                    "2026-10-09-teaser-graphics-for-video-summaries-on-substack"
+                ]
+            },
+            "200": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic announcing the upcoming “Building the baseline” segment.",
+                "depiction_max_240_chars": "A blurred close-up shows a person behind two large microphones, with blue and red lights in the background. White text reads “Building the baseline” and “Coming up…”",
+                "alt_max_140_chars": "Blurred person behind two microphones with text about building the baseline.",
+                "associated_posts": [
+                    "2026-10-11-16-new-10-scheduled-superego-studio-and-10k"
+                ]
+            },
+            "201": {
+                "filetype": "png",
+                "caption_max_240_chars": "Graphic reading “Superego character.” over a blurred portrait.",
+                "depiction_max_240_chars": "A blurred, dark portrait is split by a deep red area at left; centered white text reads “Superego character.” and script text below reads “Catch up…”",
+                "alt_max_140_chars": "Blurred dark portrait with text reading “Superego character.”",
+                "associated_posts": [
+                    "2026-10-11-16-new-10-scheduled-superego-studio-and-10k"
+                ]
+            },
+            "203": {
+                "filetype": "png",
+                "caption_max_240_chars": "Creator cover with a half-lit close-up portrait.",
+                "depiction_max_240_chars": "A dramatic close-up portrait shows one side of a person’s face illuminated and the other in shadow, with the title “Creator” over the lower center.",
+                "alt_max_140_chars": "Half-lit close-up portrait of a person labeled Creator.",
+                "associated_posts": [
+                    "2026-10-11-snapshot-of-the-creators-page"
+                ]
+            },
+            "211": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Materials creative showing a person with a globe in a dark studio.",
+                "depiction_max_240_chars": "A dark studio portrait shows a person holding a blue globe at lower left and a white object at upper right. White “BURN OUT” and script “Materials” text overlay the image, with George Kary above.",
+                "alt_max_140_chars": "Dark Burn Out Materials creative with a person holding a globe.",
+                "associated_posts": [
+                    "2026-10-13-covers-for-youtube-playlists"
+                ]
+            },
+            "212": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Materials title card with the boxed BURN OUT logo on a dark green background.",
+                "depiction_max_240_chars": "A dark green title card centers the white boxed “BURN OUT” logo above script “Materials.” “George Kary” appears at top and “A BUILD-IN-PUBLIC STORY” appears below.",
+                "alt_max_140_chars": "Dark green Burn Out Materials title card with a boxed white logo.",
+                "associated_posts": [
+                    "2026-10-13-covers-for-youtube-playlists"
+                ]
+            },
+            "213": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out Soundtrack creative with two close-up faces under blue and red lighting.",
+                "depiction_max_240_chars": "A split-screen close-up shows one face lit blue on the left and a bearded face lit red on the right. The centered boxed “BURN OUT” logo sits above script “Soundtrack,” with George Kary and a build-in-public tagline.",
+                "alt_max_140_chars": "Split portrait creative with blue and red lighting, labeled Burn Out Soundtrack.",
+                "associated_posts": [
+                    "2026-10-13-covers-for-youtube-playlists"
+                ]
+            },
+            "231": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out creative reading “Multimedia time.” over a blurred four-panel montage.",
+                "depiction_max_240_chars": "A heavily blurred four-panel image shows people and media scenes in warm, cool, and dark tones. Large white text reads “Multimedia time.” with script “Catch up…” and Burn Out branding below.",
+                "alt_max_140_chars": "Blurred four-panel multimedia montage with “Multimedia time.” text.",
+                "associated_posts": [
+                    "2026-10-18-6-new-videos-calendar-and-logo"
+                ]
+            }
+        }
+    }
+}

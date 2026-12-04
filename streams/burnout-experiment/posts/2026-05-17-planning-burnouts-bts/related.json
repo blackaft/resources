@@ -1,0 +1,40 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-16-cleaning-up-burnouts-mess",
+                "reason_to_use": "Provides a concrete behind-the-scenes retrospective with project lessons."
+            },
+            {
+                "slug": "2026-09-17-scripting-burnouts-welcome",
+                "reason_to_use": "Shows how recurring BTS and author-note material is structured for publication."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Defines repeatable editorial and layout rules for the planned content."
+            },
+            {
+                "slug": "2026-09-14-releasing-burnout-jointly",
+                "reason_to_use": "Maps audiovisual production roles across pre-production, production and post-production."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 19,
+                "reason_to_use": "DIY studio photo provides concrete production context for BTS material."
+            },
+            {
+                "key": 20,
+                "reason_to_use": "Id-character setup photo connects BTS coverage to character, lighting and equipment work."
+            },
+            {
+                "key": 41,
+                "reason_to_use": "Phase diagram supports the planned content and production-cycle overview."
+            }
+        ],
+        "external_max_5": []
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 7,
+        "estimated_reading_time_in_minutes": 2,
+        "total_number_of_words": 349
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Presents BURNOUT’s GitHub repository as an AI-agnostic workflow for distributing current project context.",
+            "key_takeaways_max_5_140_chars": [
+                "AI supports analysis and distribution, not content generation.",
+                "The repository was tested with several AI setups.",
+                "A publishing script updates connected AI consumers."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The workflow resembles rudimentary RAG.",
+                "Substack ingestion still begins manually because of access limits."
+            ],
+            "conclusion_max_240_chars": "The repository makes BURNOUT’s evolving context portable while preserving human authorship."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What is BURNOUT’s GitHub repository for?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It distributes project context to AI systems so they can interact with the human-facing content without generating that content.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Is the repository tied to one AI tool?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "No. It was tested with ChatGPT, Codex, Claude and a BYOK setup using VS Code and Cline.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the repository’s workflow?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Humans publish on Substack, append the updated RSS and media context, then humans or AIs run a publishing script to update connected AI streams.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Why is the first workflow step manual?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Substack’s RSS and image delivery created firewall and CDN barriers to fully programmatic retrieval.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "Can others experiment with the repository?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Yes. The repository and its manifest are presented as forkable resources for building another stream of the series.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

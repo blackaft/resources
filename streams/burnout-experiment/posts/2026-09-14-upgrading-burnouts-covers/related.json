@@ -1,0 +1,44 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-12-mockups-now-available",
+                "reason_to_use": "Documents the broader move toward reusable, professional presentation templates."
+            },
+            {
+                "slug": "2026-08-16-cleaning-up-burnouts-mess",
+                "reason_to_use": "Provides the production-learning and DIY context behind iterative asset work."
+            },
+            {
+                "slug": "2026-08-08-making-burnout-audiovisual",
+                "reason_to_use": "Explains the audiovisual expansion whose materials the cover system presents."
+            },
+            {
+                "slug": "2026-09-17-structuring-burnouts-posts",
+                "reason_to_use": "Defines the placement, sizing and caption rules that covers and visuals must fit."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 49,
+                "reason_to_use": "Mockup directly supports the graphic-design and cover-system redesign."
+            },
+            {
+                "key": 19,
+                "reason_to_use": "DIY studio photo supports the behind-the-scenes visual concept."
+            },
+            {
+                "key": 20,
+                "reason_to_use": "Id setup photo supports the lighting, cables and equipment motif."
+            },
+            {
+                "key": 7,
+                "reason_to_use": "Features cover supports the laptop-and-screens concept for feature updates."
+            }
+        ],
+        "external_max_5": []
+    }
+}

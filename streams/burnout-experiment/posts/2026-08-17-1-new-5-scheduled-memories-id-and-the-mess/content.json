@@ -1,0 +1,52 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 21,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT comes packing with author’s notes on this round, but the goal is more BTS on making the story. This phase is important, as it offers a much needed opportunity to dissect materials created from months and months before the project became intentional by George Kary."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Scheduled 🗓️",
+                "elements": [
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Odyssey of Burnout, AN on the locations and their impact on the storyline, with plenty of hints on the plot twist.",
+                            "Burnout’s memories are a lie, AN on how memory’s deceptive trait is visualised in videos and artwork.",
+                            "Burnout experience, BTS of Substack’s sitemap and the user experience principles behind it.",
+                            "Burnout’s raw instinct, AN featuring Thanos Doumas."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New ☕",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Burnout is a mess, BTS take on figuring it out and the five lessons, so far."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

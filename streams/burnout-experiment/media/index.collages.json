@@ -1,0 +1,270 @@
+{
+    "meta": {
+        "summary": "Index of available media of collages for the Burnout Experiment"
+    },
+    "data": {
+        "files": {
+            "26": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage comparing original and post-production visual assets.",
+                "depiction_max_240_chars": "Four vertical panels show a color portrait of a man in sunglasses, a distorted monochrome portrait, a coastal town view, and a blurred processed version of the view.",
+                "alt_max_140_chars": "Four-panel collage of portraits and coastal town images, including distorted edits.",
+                "associated_posts": [
+                    "2026-08-20-burnouts-memories-are-lies"
+                ]
+            },
+            "34": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage comparing initial and final states of the Id character in Part One.",
+                "depiction_max_240_chars": "Two blue-lit portraits of the same beanie-wearing person appear side by side: the left wears a black shirt, while the right wears a black tank top and has a more tense expression.",
+                "alt_max_140_chars": "Side-by-side blue-lit portraits compare two states of the Id character in Part One.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "35": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage comparing initial and final states of the Id character in Part Two.",
+                "depiction_max_240_chars": "Two blue-lit portraits of the same beanie-wearing person appear side by side: the left wears a gray T-shirt, while the right wears a gray tank top with mouth slightly open.",
+                "alt_max_140_chars": "Side-by-side blue-lit portraits compare two states of the Id character in Part Two.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "36": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showing Thanos Doumas's initial and final emotional states as the Id character in Part Three.",
+                "depiction_max_240_chars": "Two side-by-side close-up portraits show Thanos Doumas in a white T-shirt and a white tank top against a blue-lit background, with different serious expressions and Burnout branding below.",
+                "alt_max_140_chars": "Two blue-lit close-up portraits of Thanos Doumas show different serious expressions.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "37": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showing Thanos Doumas's changing emotional states as the Id character across the Burnout story.",
+                "depiction_max_240_chars": "A two-row grid presents fourteen blue-lit head-and-shoulders portraits of Thanos Doumas in different shirts and expressions, ranging from neutral to tense and closed-eyed.",
+                "alt_max_140_chars": "Grid of fourteen blue-lit portraits showing Thanos Doumas in varied expressions and shirts.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "38": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showing Burnout's DIY setup for the Id character with Thanos Doumas and George Kary.",
+                "depiction_max_240_chars": "Three vertical panels show a seated man in black, a cardboard box beside a chair and blue light, and another seated man beside a camera mount in a dim room.",
+                "alt_max_140_chars": "Three-panel collage of people and a blue-lit DIY filming setup with a box and chair.",
+                "associated_posts": [
+                    "2026-08-24-meet-burnouts-raw-instinct"
+                ]
+            },
+            "53": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage of a man speaking into a microphone during a Burnout recording session.",
+                "depiction_max_240_chars": "Four vertical panels show a man in a white Adidas shirt speaking and gesturing beside a black microphone at a desk, with warm lighting and Burnout branding below.",
+                "alt_max_140_chars": "Four-panel collage of a man speaking into a microphone in a warmly lit studio.",
+                "associated_posts": [
+                    "2026-09-14-upgrading-burnouts-covers"
+                ]
+            },
+            "66": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage comparing an earlier desk portrait with newer studio photos used for Burnout covers.",
+                "depiction_max_240_chars": "A multi-panel collage shows an earlier portrait of a man in a white shirt at a desk beside newer studio photos of him holding a fan, globe, and other objects under blue and warm lighting.",
+                "alt_max_140_chars": "Collage comparing an earlier desk portrait with newer studio cover photos.",
+                "associated_posts": [
+                    "2026-09-22-covers-now-updated"
+                ]
+            },
+            "71": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showcasing Burnout’s initial concept for covers.",
+                "depiction_max_240_chars": "A four-panel collage presents a blue globe photographed against dark blue and red backgrounds; the final panel includes a close-up of a man leaning beside the globe.",
+                "alt_max_140_chars": "Four-panel collage of a blue globe, ending with a man leaning beside it.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "72": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage showing an open wooden box of cables and drone equipment beside close-ups of a man's face and hand.",
+                "depiction_max_240_chars": "Four dark, warm-lit panels show an open wooden case containing white cables, a gray device, a cloth pouch and drone parts; a man appears in two panels.",
+                "alt_max_140_chars": "Four-panel collage of an open case with cables and drone equipment, with a man's face and hand.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "73": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage of Burnout scenes featuring a man with an open equipment box and a blue globe.",
+                "depiction_max_240_chars": "Eight dark studio panels show a man examining an open wooden case with cables, then leaning toward or touching a blue globe.",
+                "alt_max_140_chars": "Eight-panel collage of a man with an equipment case and blue globe.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "78": {
+                "filetype": "png",
+                "caption_max_240_chars": "Four-panel vertical social carousel collage for Burnout.",
+                "depiction_max_240_chars": "Four tall panels show a blurred figure with Burn Out branding, a blue-lit face with text, a man speaking beside a microphone, and an open equipment box; swipe arrows appear below.",
+                "alt_max_140_chars": "Four-panel Burnout carousel with portraits, text and an open equipment box.",
+                "associated_posts": [
+                    "2026-09-22-producing-burnouts-covers"
+                ]
+            },
+            "84": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Superego, part one: two close-up portraits of Prodromos Aivatidis against a red-and-black background.",
+                "depiction_max_240_chars": "A two-panel portrait collage shows a bearded man in a black beanie, first in a black shirt and then in a sleeveless top, lit against deep red.",
+                "alt_max_140_chars": "Two close-up portraits of a bearded man in a black beanie against a red background.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "85": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Superego, part two: two close-up portraits of Prodromos Aivatidis against a red-and-black background.",
+                "depiction_max_240_chars": "A two-panel portrait collage shows a bearded man in a black beanie, first in a gray shirt and then in a gray sleeveless top, under red and black lighting.",
+                "alt_max_140_chars": "Two close-up portraits of a bearded man in a black beanie wearing gray tops.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "86": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Superego, part three: two close-up portraits of Prodromos Aivatidis against a red-and-black background.",
+                "depiction_max_240_chars": "A two-panel portrait collage shows a bearded man in a black beanie, first in a white shirt and then in a white sleeveless top, under red and black lighting.",
+                "alt_max_140_chars": "Two close-up portraits of a bearded man in a black beanie wearing white tops.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "87": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout secondary characters across all parts: Thanos Doumas and Prodromos Aivatidis shown in a grid of portraits with changing expressions and clothing.",
+                "depiction_max_240_chars": "Fourteen portrait panels are arranged in two rows, with a clean-shaven man above and a bearded man below, under blue or red lighting.",
+                "alt_max_140_chars": "Fourteen portraits show two men in varied clothing and expressions under blue and red lighting.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "88": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Superego samples: close-up portraits of George Kary, Thanos Doumas and Prodromos Aivatidis.",
+                "depiction_max_240_chars": "Three tightly cropped faces appear side by side, each lit dramatically against a dark background with warm or red highlights.",
+                "alt_max_140_chars": "Three close-up male portraits are lit against a dark background with warm and red highlights.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "89": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout Superego emotional states across the story, featuring George Kary in varied clothing and expressions.",
+                "depiction_max_240_chars": "A twelve-panel grid shows the same clean-shaven man in shirts across the top row and bare-chested in a beanie below, with changing expressions.",
+                "alt_max_140_chars": "Twelve portraits show the same clean-shaven man in varied clothing and expressions.",
+                "associated_posts": [
+                    "2026-09-26-meet-burnouts-moral-judge"
+                ]
+            },
+            "169": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out collage of four portraits of a person in a white T-shirt under changing dramatic lighting.",
+                "depiction_max_240_chars": "Four vertical portrait panels show the same person facing the camera in a white T-shirt, with neutral, shadowed, and blue-lit treatments. Burn Out branding appears below.",
+                "alt_max_140_chars": "Four-panel portrait collage of a person in a white T-shirt with varied lighting.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "170": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out collage of four portraits of a bearded person in a white T-shirt under neutral and red lighting.",
+                "depiction_max_240_chars": "Four vertical panels show the same bearded person facing the camera: brightly lit, red-backlit, side-lit, and shadowed views. Burn Out branding appears below.",
+                "alt_max_140_chars": "Four-panel portrait collage of a bearded person in a white T-shirt.",
+                "associated_posts": [
+                    "2026-10-09-progressive-photos-for-the-storys-secondary-characters"
+                ]
+            },
+            "197": {
+                "filetype": "png",
+                "caption_max_240_chars": "Collage of Burnout project portraits, recordings, and interface imagery.",
+                "depiction_max_240_chars": "A multi-panel collage shows a person in varied studio scenes with microphones, headphones, a globe, a smartphone analytics screen, and a question-mark silhouette.",
+                "alt_max_140_chars": "Collage of studio portraits, microphones, a globe, phone analytics, and a question-mark silhouette.",
+                "associated_posts": [
+                    "2026-10-10-about-the-project"
+                ]
+            },
+            "204": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out collage of six outdoor portraits of George Kary in varied locations.",
+                "depiction_max_240_chars": "Six vertical photographs show George Kary seated on a dry hillside, holding sunglasses, speaking to the camera, standing at a marina, and posing by a waterfront with a mountain behind him. Burn Out branding appears below.",
+                "alt_max_140_chars": "Six outdoor portraits of George Kary, including a hillside, marina, and waterfront.",
+                "associated_posts": [
+                    "2026-10-11-snapshot-of-the-creators-page"
+                ]
+            },
+            "215": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burn Out collage of four film-poster designs: 1200 Kilometres, Magellan, The Next Three Days, and Annihilation.",
+                "depiction_max_240_chars": "Four vertical posters show a person by a bridge titled “1200 Kilometres,” a monochrome portrait titled “Magellan,” a bright portrait titled “The Next Three Days,” and a blue scene titled “Annihilation.”",
+                "alt_max_140_chars": "Collage of four film posters titled 1200 Kilometres, Magellan, The Next Three Days, and Annihilation.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "216": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout collection collage featuring posters for Malta to Lisbon, The Pursuit of Magnets, and The Italian Job.",
+                "depiction_max_240_chars": "Four vertical panels show a green collection title card, a Malta to Lisbon poster, a grayscale Pursuit of Magnets poster, and a red The Italian Job poster, with Burnout branding below.",
+                "alt_max_140_chars": "Collage of Burnout collection title cards and three film-style posters.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "217": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout poster collage featuring The Introduction, Creator, and Interwar.",
+                "depiction_max_240_chars": "Three vertical film-style panels show a man in a beanie, a split close-up portrait titled Creator, and a silhouetted man before a church under a dark sky.",
+                "alt_max_140_chars": "Three Burnout posters show portraits and a silhouetted man before a church.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "218": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout teaser collage featuring Teasers 01, 06, 04, and 03.",
+                "depiction_max_240_chars": "Four black Burnout teaser panels use geometric image fragments and play buttons; labels include Teaser 01, Teaser 06, Teaser 04, and Teaser 03.",
+                "alt_max_140_chars": "Four dark Burnout teaser panels with geometric photo collages and play icons.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "219": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout reel collage showing a series recap, a waterfront journey, a plaza scene, and a happiness quote.",
+                "depiction_max_240_chars": "Four episodic-reel panels show a red recap card with popcorn, a man by a waterfront, a person crossing a plaza below a mountain, and a close-up microphone in a dim room.",
+                "alt_max_140_chars": "Four Burnout reel panels show popcorn, a traveler, a plaza, and a microphone.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "220": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout reel collage about running away, travel, changing direction, and the risks of false knowledge.",
+                "depiction_max_240_chars": "Four reel panels show a red backpacking message with photos, a man in a forest, an airplane wing above clouds, and a grayscale waterfront scene with a quotation.",
+                "alt_max_140_chars": "Four Burnout reel panels show travel photos, a man outdoors, an airplane wing, and a waterfront.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            },
+            "221": {
+                "filetype": "png",
+                "caption_max_240_chars": "Burnout chapter collage featuring Chapters 04, 09, 15, and 19 in Instagram-style phone layouts.",
+                "depiction_max_240_chars": "Four black chapter panels each frame a white social-media post mockup: a building and portrait, a glitched portrait, people at a beach, and an abstract red-black figure.",
+                "alt_max_140_chars": "Four Burnout chapter covers with Instagram-style post mockups and photo collages.",
+                "associated_posts": [
+                    "2026-10-13-evolution-of-covers"
+                ]
+            }
+        }
+    }
+}

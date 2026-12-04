@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 3,
+        "estimated_reading_time_in_minutes": 3,
+        "total_number_of_words": 524
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Defines BURNOUT’s Ego, Id and Superego as dramatic characters and narrative devices, including their emotional states and visual language.",
+            "key_takeaways_max_5_140_chars": [
+                "The Ego narrates while rationalising victory over burnout.",
+                "The Id seeks pleasure and represents the past.",
+                "The Superego judges, pushes forward and represents the future."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The Ego is an unreliable narrator and MacGuffin.",
+                "The Id is a red herring; the Superego foreshadows."
+            ],
+            "conclusion_max_240_chars": "The character system turns Freud’s model into a visual conflict whose misdirection points toward the final realisation."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "Who is BURNOUT’s primary character?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The primary character is the Ego, played by George Kary. He narrates the story and initially believes he has defeated burnout.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the Id represent?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Id represents the primal, sensual side seeking pleasure, comfort and the past. It also serves as a red herring.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What does the Superego represent?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Superego is a judgmental moral compass demanding forward motion, and it functions as a foreshadowing device.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What narrative role does the Ego play?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The Ego is both a MacGuffin and an unreliable narrator, driving the story through a skewed recollection of events.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How do the characters’ states map onto the story?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "Their states move through Dissonance, Resonance and Convergence, corresponding to the series’ three parts and escalating conflict.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}

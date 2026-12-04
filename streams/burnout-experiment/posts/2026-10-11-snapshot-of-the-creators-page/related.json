@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-10-10-about-the-project",
+                "reason_to_use": "Summarizes the project whose creator and multidisciplinary path this page presents."
+            },
+            {
+                "slug": "2026-10-09-graphics-of-locations-from-the-creators-backpacking-trip",
+                "reason_to_use": "Connects the creator’s travel background to the locations behind the story."
+            },
+            {
+                "slug": "2026-05-17-burnout-begins",
+                "reason_to_use": "Provides the original project premise and its creator context."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

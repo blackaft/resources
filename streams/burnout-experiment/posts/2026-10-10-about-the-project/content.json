@@ -1,0 +1,72 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 196,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT has undergone multiple iterations regarding the description of its project nature, but it has settled on the build-in-public focus. Since this part is rather secondary, or auxiliary to the story itself, the blurb for the project remains on the About page towards the end.",
+                            "With the new collage added, this marks a stable version for the summary."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Snapshot",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It was born out of George Kary’s own 3-month backpacking trip across Malta, Italy and Greece back in the summer of 2025, when he bought the DJI Neo and began messing around with videography.",
+                            "Over the course of a year, it steadily transitioned from random and sporadic posts on social media to the intentional project it is today, launching on Substack in May 2026. At the same time, videography and creative disciplines had embedded into actual cross-functional services delivered to clients.",
+                            "Turns out, making the story was the actual story."
+                        ]
+                    },
+                    {
+                        "key": 197,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The core premise is deconstruction.",
+                            "Looking back on a journey, constructing assumptions from memories of the past and shocking them with the reality of the present."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "A travel layer at the surface ~ the story. A guy backpacking and a journey that’s admittedly not your average holiday break.",
+                            "A conflict layer in the middle ~ the storyline. As raw, authentic and sometimes uncomfortable as possible to effectively merge the story and the project into a unified meta-experience of deconstruction.",
+                            "An identity layer at the core ~ the project. And a plot twist to the story tied explicitly to the project’s manifestation through this layer."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "So, each layer is peeled back as both project and story progress, with points revealed steadily as part of the storyline’s intentional build-up.",
+                            "But the entire thing is built on a massive plot twist.",
+                            "Meet the creator >",
+                            "In association with Flownest >",
+                            "By Blackaft >"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

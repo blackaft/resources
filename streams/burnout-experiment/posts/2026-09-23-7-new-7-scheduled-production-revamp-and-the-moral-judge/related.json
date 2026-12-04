@@ -1,0 +1,36 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-09-26-meet-burnouts-moral-judge",
+                "reason_to_use": "Publishes the scheduled introduction to the Superego mentioned in this update."
+            },
+            {
+                "slug": "2026-09-22-producing-burnouts-covers",
+                "reason_to_use": "Covers one of the new behind-the-scenes items listed in this post."
+            },
+            {
+                "slug": "2026-09-18-reviewing-burnouts-content",
+                "reason_to_use": "Provides context for the evolving publication phases summarized here."
+            }
+        ],
+        "media_max_5": [
+            {
+                "key": 80,
+                "reason_to_use": "Cover image for the production and publishing update."
+            },
+            {
+                "key": 81,
+                "reason_to_use": "Creative image accompanying the scheduled items."
+            },
+            {
+                "key": 82,
+                "reason_to_use": "Creative image accompanying the newly published items."
+            }
+        ],
+        "external_max_5": []
+    }
+}

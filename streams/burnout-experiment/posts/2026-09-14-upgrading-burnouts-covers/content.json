@@ -1,0 +1,145 @@
+{
+    "meta": {
+        "summary": "Sections and elements of the post"
+    },
+    "data": {
+        "sections": [
+            {
+                "heading": false,
+                "elements": [
+                    {
+                        "key": 48,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "cover"
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "BURNOUT is a project that’s inherently - and intentionally - in continuous improvement, with iterations constantly replacing materials. Thus, the progression of audiovisual assets is part of the case study showcase of taking a multidisciplinary creative project from ideation to delivery.",
+                            "But, as always, intent remains at the core of all efforts."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "New concepts",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "It was important to design and develop concepts that would be reusable, or at the very least easy to capture.",
+                            "All new cover images feature George Kary circling, observing and interacting with various props."
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Author’s Notes focus on the plastic globe, used heavily in the story as the main character’s curious little obsession. One exception to this rule are the three posts introducing the story’s three characters.",
+                            "Behind the Scenes focus on the same prop, but also include the lighting equipment and cables as part of the composition."
+                        ]
+                    },
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Updates come in three forms:"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "ordered": false,
+                        "items": [
+                            "Project updates focus on the changelog, featuring a box that contains the DJI Neo drone, sticky notes, cables and other crafting material.",
+                            "Status updates are strictly limited to notifying audiences of newly published and upcoming posts, featuring a watch and/or a pen.",
+                            "Feature updates include announcements on a specific area, featuring a laptop or a desk with screens."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Graphic design",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "Of the notable changes to the graphic elements of the cover images are the toning down of the blur effect, as well as the relocation of the audio thoughts / video summary notices to the top (above the fold)."
+                        ]
+                    },
+                    {
+                        "key": 49,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "mockup"
+                    }
+                ]
+            },
+            {
+                "heading": "Archives 🤖",
+                "elements": [
+                    {
+                        "type": "paragraphs",
+                        "items": [
+                            "The following images, used in posts on Substack up to this point, have intentionally been added to this post.",
+                            "They will automatically be scanned and stored on Blackaft’s public repository of multidisciplinary assets and resources for AI agents on Github, thus becoming part of Burnout’s library for LLMs, including its dedicated ChatGPT."
+                        ]
+                    },
+                    {
+                        "key": 50,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 51,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 52,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 53,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "collage"
+                    },
+                    {
+                        "key": 54,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 55,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 56,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 57,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    },
+                    {
+                        "key": 58,
+                        "type": "media",
+                        "variation": "image",
+                        "category": "creative"
+                    }
+                ]
+            }
+        ]
+    }
+}

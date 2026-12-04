@@ -1,0 +1,19 @@
+{
+    "meta": {
+        "summary": "Related links for the post"
+    },
+    "data": {
+        "posts_max_5": [
+            {
+                "slug": "2026-08-22-digitising-burnouts-experience",
+                "reason_to_use": "Explains Substack’s role as the project’s publishing and distribution hub."
+            },
+            {
+                "slug": "2026-10-11-16-new-10-scheduled-superego-studio-and-10k",
+                "reason_to_use": "Returns to the 10,000-view milestone in a later project construction update."
+            }
+        ],
+        "media_max_5": [],
+        "external_max_5": []
+    }
+}

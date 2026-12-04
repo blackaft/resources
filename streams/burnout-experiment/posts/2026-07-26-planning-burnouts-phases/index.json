@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "cover_key": 8,
+        "estimated_reading_time_in_minutes": 4,
+        "total_number_of_words": 754
+    },
+    "data": {
+        "changelog": [
+            {
+                "date": "2026-12-03",
+                "summary": "Migration of content from Substack publication to github.com and blackaft.com"
+            },
+            {
+                "date": "2026-12-04",
+                "summary": "Post migration ETL process for preparing to release version 2"
+            }
+        ],
+        "summary": {
+            "by_llm": "GPT-5 (Codex)",
+            "scope_max_240_chars": "Maps BURNOUT’s four phases—Setup, Build-up, Story and Retrospective—and their content, formats and learning goals.",
+            "key_takeaways_max_5_140_chars": [
+                "Setup turns chaos into an ecosystem.",
+                "Build-up adds characters, video and audiovisual work.",
+                "Retrospective documents craft, tools and lessons."
+            ],
+            "highlights_for_takeaways_max_10_140_chars": [
+                "The phases mirror the story’s acts.",
+                "Substack, Amazon, TikTok, Instagram and YouTube have defined roles."
+            ],
+            "conclusion_max_240_chars": "The plan gives BURNOUT a deliberate architecture: organise, build the media language, release the story, then expose its making."
+        },
+        "faq_max_20": [
+            {
+                "question_max_140_chars": "What are BURNOUT’s four project phases?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The phases are setup, build-up, release of the story and a retrospective focused on behind-the-scenes material.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What happens during the setup phase?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "The project turns an initially unorganised attempt into a coherent ecosystem, introducing its architecture, characters, tools, channels and story premise.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the build-up phase focused on?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It shifts attention toward the story and its multimedia elements, including character introductions, logo symbolism, videos and short-form distribution.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "How can audiences consume the story?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "They can buy the complete digital book or follow the chapter-by-chapter Substack release, with chapters becoming paid after 48 hours.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            },
+            {
+                "question_max_140_chars": "What is the retrospective phase about?",
+                "question_by_llm": "GPT-5.6 Luna",
+                "answer_max_240_chars": "It focuses on BTS analysis, including narrative structure, production techniques, materials, guides, travel information and the project’s evolving knowledge base.",
+                "answer_by_llm": "GPT-5.6 Luna"
+            }
+        ],
+        "manifest": [
+            "content.json",
+            "related.json"
+        ]
+    }
+}
