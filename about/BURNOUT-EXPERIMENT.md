@@ -1,6 +1,6 @@
 # Burnout Experiment @Blackaft
 
-![George Kary playing around with the DJI Neo and the globe, the story's most important prop](readme.png)
+![George Kary playing around with the DJI Neo and the globe, the story's most important prop](imgs/burnout-experiment.png)
 
 Burnout is a build-in-public story of a man who backpacked to heal, but failed and spiraled from denial. It was born out of a passion for systems and storytelling by [George Kary](https://www.linkedin.com/in/georgekary/), who created the project as an exercise in multidisciplinary up-skilling.
 
@@ -12,8 +12,8 @@ Loosely inspired by his own backpacking trip across Greece, Malta and Italy in 2
 
 Goodies that work with any LLM, AI tool and setup.
 
-- A portable package of context available under `burnout-experiment/pack/`, called a Blackpack (by [Blackaft Associates](https://github.com/blackaft)). Instead of producing artifacts for humans - who will hand them to their AI anyway - the team creates artifacts for AI directly.
-- A context newsletter for LLMs under `burnout-experiment/stream/`, called a Blackstream. Instead of humans subscribing to a content newsletter, they can prompt their AI assistant to personalise their feed, as they wish.
+- A portable package of context available under `packs/burnout-experiment/`, called a Blackpack (by [Blackaft Associates](https://github.com/blackaft)). Instead of producing artifacts for humans - who will hand them to their AI anyway - the team creates artifacts for AI directly.
+- A context newsletter for LLMs under `streams/burnout-experiment/`, called a Blackstream. Instead of humans subscribing to a content newsletter, they can prompt their AI assistant to personalise their feed, as they wish.
 
 Humans create content for humans; AI generates context for AI.
 
